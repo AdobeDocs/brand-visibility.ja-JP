@@ -15,7 +15,7 @@ ht-degree: 3%
 
 Adobe Brand Visibilityの各ブランドプレゼンス、プロンプト戦略、プロンプトライブラリ、商談は、企業に関連付けられます。
 
-アクティブなブランドと保留中のブランドを一覧表示する![ ブランド管理ページ ](/help/dashboards/assets/brands-management-overview.png)
+アクティブなブランドと保留中のブランドを一覧表示する![&#x200B; ブランド管理ページ &#x200B;](/help/dashboards/assets/brands-management-overview.png)
 
 ## ブランドを作成 {#create-a-brand}
 
@@ -35,7 +35,7 @@ Adobe Brand Visibilityの各ブランドプレゼンス、プロンプト戦略�
 
 追加のレビューが必要な場合は、ブランドをアクティベートする前に&#x200B;**保留中**&#x200B;として保存することもできます。
 
-![ ブランド名、説明、業界を含む基本ステップを表示するブランドウィザードを追加](/help/dashboards/assets/brands-management-create-brand.png)
+![&#x200B; ブランド名、説明、業界を含む基本ステップを表示するブランドウィザードを追加](/help/dashboards/assets/brands-management-create-brand.png)
 
 ## 市場の設定 {#configure-markets}
 
@@ -116,7 +116,7 @@ URLを追加すると、Adobe Brand Visibilityは、ブランドプレゼンス�
 
 ![接続を管理ボタンがハイライト表示されたオンボーディング URL行](/help/dashboards/assets/brands-management-manage-connections-button.png)
 
-![CDN Configuration、Google Search Console、Analytics タブを含む接続を管理ダイアログ ](/help/dashboards/assets/brands-management-manage-connections-modal.png)
+![CDN Configuration、Google Search Console、Analytics タブを含む接続を管理ダイアログ &#x200B;](/help/dashboards/assets/brands-management-manage-connections-modal.png)
 
 ### CDN 設定 {#cdn-configuration}
 
@@ -153,7 +153,7 @@ Adobe Analyticsとの統合により、AIが生成したトラフィックに起
 
 例えば、略語、製品名、よく使用されるブランドバリエーションなどをエイリアスとして設定できます。 これらのエイリアスの言及は、ブランドプレゼンスを計算する際に親ブランドに起因します。
 
-![ ブランドエイリアス タブに、エイリアスが設定されていないことが表示されている](/help/dashboards/assets/brands-management-aliases.png)
+![&#x200B; ブランドエイリアス タブに、エイリアスが設定されていないことが表示されている](/help/dashboards/assets/brands-management-aliases.png)
 
 ## カテゴリの管理 {#manage-categories}
 
@@ -186,7 +186,7 @@ Adobe Analyticsとの統合により、AIが生成したトラフィックに起
 >
 >カテゴリーは、体験版と強化されたエクスペリエンスの両方で利用できます。 拡張エクスペリエンスでは、**トピック**&#x200B;の名前が&#x200B;**サブカテゴリ**&#x200B;に変更されます。 既存のトピックは保持され、アップグレード後に対応するカテゴリ内のサブカテゴリとして表示されます。
 
-![ カテゴリー、プロンプト数、および市場のリストを表示して、「カテゴリー」タブを管理します](/help/dashboards/assets/brands-management-categories.png)
+![&#x200B; カテゴリー、プロンプト数、および市場のリストを表示して、「カテゴリー」タブを管理します](/help/dashboards/assets/brands-management-categories.png)
 
 ## ブランド情報の追跡 {#track-other-brands}
 

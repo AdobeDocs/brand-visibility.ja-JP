@@ -4,11 +4,18 @@ description: ブランドプレゼンスダッシュボードの体験版エク�
 feature: Brand Presence
 autotag-review: '2026-07-15T17:44:10.254Z'
 TQID: 'https://experienceleague.adobe.com/XBRLNcs-1flf9qdYI93NAwqusTP8i8-1ulTfz-iLD-4'
-product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2: id: ab7fdb62-bd53-4cfd-8c2c-169f7e47f20e
-subfeature_v2: id: f718ad75-b1df-4dc1-89bf-0c3167e83b33
-role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2: id: aa2f3246-cb95-4b30-8899-fdf7d73550ccid: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+product_v2:
+  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2:
+  - id: ab7fdb62-bd53-4cfd-8c2c-169f7e47f20e
+subfeature_v2:
+  - id: f718ad75-b1df-4dc1-89bf-0c3167e83b33
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2:
+  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
+  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 3a900863d910f33dc277bdf2b4c6686337913014
 workflow-type: tm+mt
 source-wordcount: 1364
@@ -75,7 +82,7 @@ ht-degree: 89%
 
 「市場の追跡」セクションでは、他の最大5つのブランドを選択し、ブランドに対する言及と引用を比較できます。 これにより、その他のブランドと比較して、自分のブランドのパフォーマンスを表示およびベンチマークできます。
 
-![ マーケットトラッキング ](/help/dashboards/assets/other-comparison.png)
+![&#x200B; マーケットトラッキング &#x200B;](/help/dashboards/assets/other-comparison.png)
 
 その他のブランドはドロップダウンリストから選択され、「**フィルターを適用**」をクリックするとグラフが更新されます。 グラフには、毎週のブランド言及と毎週のブランド引用が並べて表示されます。 また、グラフに沿ってマウスポインタを合わせると、週次時間枠をまたいでデータの変化を確認することもできます。
 

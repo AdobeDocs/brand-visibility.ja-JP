@@ -46,7 +46,7 @@ Semrushのレコメンデーション機能と、Google Search Consoleのレコ�
 * 関連するカスタマージャーニーをまたいでカバー範囲を拡大。
 * より包括的なプロンプト戦略の構築。
 
-カバレッジ ギャップとトピックカードを含む![ プロンプト戦略提案キュー。ソース別にフィルタリング可能](/help/dashboards/assets/prompt-management-suggestions-queue.png)
+カバレッジ ギャップとトピックカードを含む![&#x200B; プロンプト戦略提案キュー。ソース別にフィルタリング可能](/help/dashboards/assets/prompt-management-suggestions-queue.png)
 
 ### 仕組み {#prompt-strategy-how-it-works}
 
@@ -69,7 +69,7 @@ Semrushのレコメンデーション機能と、Google Search Consoleのレコ�
 
 提案に基づいて行動するには、推奨事項に関するプロンプトまたはトピックを確認し、**トラック**&#x200B;を選択します。 特定のプロンプトを選択して、レコメンデーション全体を一度に追加または追跡できます。 確認ダイアログは、選択したプロンプトをプロンプトライブラリに追加します。
 
-新しく追加されたプロンプトは、ブランドプレゼンスへのコントリビューションを開始する前に処理する必要があります。詳しくは、[ プロンプトライブラリ ](#prompt-library)を参照してください。
+新しく追加されたプロンプトは、ブランドプレゼンスへのコントリビューションを開始する前に処理する必要があります。詳しくは、[&#x200B; プロンプトライブラリ &#x200B;](#prompt-library)を参照してください。
 
 ## プロンプトライブラリ {#prompt-library}
 
@@ -127,7 +127,7 @@ Semrushのレコメンデーション機能と、Google Search Consoleのレコ�
 * インポートとエクスポートのプロンプト：
 * 市場と言語をまたいでプロンプトを管理。
 
-![ ヘルスインジケータータイル、検索、フィルター、プロンプトテーブルを含むプロンプトライブラリのフラットリストビュー](/help/dashboards/assets/prompt-management-library-paid.png)
+![&#x200B; ヘルスインジケータータイル、検索、フィルター、プロンプトテーブルを含むプロンプトライブラリのフラットリストビュー](/help/dashboards/assets/prompt-management-library-paid.png)
 
 ### プロンプトライブラリ（体験版） {#prompt-library-trial}
 
@@ -141,7 +141,7 @@ Semrushのレコメンデーション機能と、Google Search Consoleのレコ�
 
 ヘルスインジケーター、戦略的レコメンデーション、検索、フィルタリング、読み込み、書き出し、プロンプトの追加など、残りのプロンプトライブラリ機能は、有料エクスペリエンスと一致しています。
 
-![ トピック グループ化されたプロンプト、アクティブおよび削除済みのプロンプト タブを使用したプロンプトライブラリ体験版のエクスペリエンス ](/help/dashboards/assets/prompt-management-library-trial.png)
+![&#x200B; トピック グループ化されたプロンプト、アクティブおよび削除済みのプロンプト タブを使用したプロンプトライブラリ体験版のエクスペリエンス &#x200B;](/help/dashboards/assets/prompt-management-library-trial.png)
 
 ## 体験版から強化版への移行 {#transitioning-trial-to-paid}
 

@@ -72,4 +72,4 @@ Adobe Brand Visibilityは、カバーされていない部分ごとに、ペー�
 
 この理由は、Adobe Brand Visibilityがプロンプト生成用にターゲット URLを選択した理由を説明するのに役立ちます。
 
-![ プロンプト戦略キューが引用の試みによってフィルタリングされ、ターゲティング URLと推論列を含むカバーギャップ カードが表示されます](/help/dashboards/assets/citation-attempt-suggestions.png)
+![&#x200B; プロンプト戦略キューが引用の試みによってフィルタリングされ、ターゲティング URLと推論列を含むカバーギャップ カードが表示されます](/help/dashboards/assets/citation-attempt-suggestions.png)

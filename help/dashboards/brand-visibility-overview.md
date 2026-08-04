@@ -60,7 +60,7 @@ Semrush Enterprise AIOのAI プロンプトデータベースを活用して、�
 
 ### ブランドプレゼンス体験 {#brand-presence-experiences}
 
-ブランドプレゼンスエクスペリエンスは、Adobe Brand Visibilityエディションによって異なります。 [ブランドプレゼンス（Semrushを利用） ](/help/dashboards/brand-presence-semrush.md)および[ブランドプレゼンス（体験版） ](/help/dashboards/brand-presence-trial.md)を参照してください。
+ブランドプレゼンスエクスペリエンスは、Adobe Brand Visibilityエディションによって異なります。 [ブランドプレゼンス（Semrushを利用） &#x200B;](/help/dashboards/brand-presence-semrush.md)および[ブランドプレゼンス（体験版） &#x200B;](/help/dashboards/brand-presence-trial.md)を参照してください。
 
 ### 体験版から強化版への移行 {#transitioning-trial-to-enhanced}
 

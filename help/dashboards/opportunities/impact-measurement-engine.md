@@ -25,7 +25,7 @@ Impact Measurement Engineは、Opportunity Workspaceを通じてデプロイさ�
 
 商談Workspaceの![戦略カードに、完了したリカバリコンテンツの可視性戦略の主要成果と最適化プロセスが表示されている](/help/dashboards/opportunities/assets/impact-measurement-engine-overview.png)
 
-![ ベースライン、最適化後、および変更値を引用レートのトレンドチャートと共に表示するパフォーマンスの概要](/help/dashboards/opportunities/assets/impact-measurement-engine-performance-summary.png)
+![&#x200B; ベースライン、最適化後、および変更値を引用レートのトレンドチャートと共に表示するパフォーマンスの概要](/help/dashboards/opportunities/assets/impact-measurement-engine-performance-summary.png)
 
 ![コンテンツの可視性指標とプロンプトパフォーマンスの内訳を示す詳細な分析](/help/dashboards/opportunities/assets/impact-measurement-engine-detailed-analysis.png)
 

@@ -40,7 +40,7 @@ AI Visibilityを使用：{#use-ai-visibility-to}
 AIの可視性カテゴリには、次の3つのセクションがあります。
 
 * [可視性の概要](#visibility-overview) - AIを利用した検索全体で、ブランドがどのように表示されるかをベンチマークします。AIの可視性、メンション、月次オーディエンス、引用ページ、および経時的な傾向を追跡します。
-* [ プロンプト調査](#prompt-research) – 市場におけるAIの可視性を形成するプロンプト、質問、トピックを発見し、どのブランドやドメインが既に表示されているかを確認します。
+* [&#x200B; プロンプト調査](#prompt-research) – 市場におけるAIの可視性を形成するプロンプト、質問、トピックを発見し、どのブランドやドメインが既に表示されているかを確認します。
 * [市場比較](#market-comparison) – 自社ブランドのAIによる可視性を他の企業と比較し、競合他社が強い点を特定します。
 
 ## 可視性の概要 {#visibility-overview}
@@ -93,7 +93,7 @@ AIの可視性カテゴリには、次の3つのセクションがあります�
 
 単一のエンジンまたは単一の市場にフィルターを適用する場合、一致する内訳は非表示になります。比較する必要は残っていません。
 
-![表示の概要の分類（モデルおよびマーケット別） ](/help/dashboards/assets/ai-visibility-breakdowns.png)
+![表示の概要の分類（モデルおよびマーケット別） &#x200B;](/help/dashboards/assets/ai-visibility-breakdowns.png)
 
 ### 詳細を見る {#visibility-overview-explore-detail}
 
@@ -125,7 +125,7 @@ AIの可視性カテゴリには、次の3つのセクションがあります�
 
 プロンプト調査を利用すれば、AI 検索の需要を調査し、ビジネスに関連するプロンプトを特定して、AI会話にどのようなブランドやドメインが現在表示されているのかを把握できます。 独自のドメインから始めるのではなく、トピックから始めます。入力すると、プロンプトリサーチが関連トピックを表示し、人々が尋ねるプロンプトと、既にAIの回答に表示されているブランドとソースが表示されます。
 
-![ トピック、マーケット、モデルのフィルターを含む空の状態の調査を促す](/help/dashboards/assets/ai-visibility-prompt-research-empty-state.png)
+![&#x200B; トピック、マーケット、モデルのフィルターを含む空の状態の調査を促す](/help/dashboards/assets/ai-visibility-prompt-research-empty-state.png)
 
 以下のような質問に答えるために、プロンプト調査を利用します。
 
@@ -138,7 +138,7 @@ AIの可視性カテゴリには、次の3つのセクションがあります�
 
 プロンプトリサーチはトピック主導なので、分析すべき内容を伝えるまでページは空白のままです。 フィルターバーの&#x200B;**トピック** フィールドに件名（製品カテゴリ、サービス、質問テーマなど）を入力し、Enter キーを押します。 そのトピックの結果が読み込まれ、最新のトピックが記憶されるので、次回セクションを開いたときに再度表示されます。
 
-![調査トピックフィールドのプロンプト ](/help/dashboards/assets/ai-visibility-prompt-research-topic.png)
+![調査トピックフィールドのプロンプト &#x200B;](/help/dashboards/assets/ai-visibility-prompt-research-topic.png)
 
 ### 表示される内容を選択する {#prompt-research-filters}
 
@@ -163,7 +163,7 @@ AIの可視性カテゴリには、次の3つのセクションがあります�
 
 カードの下には、**関連トピックの意図**&#x200B;の内訳が表示され、関連トピックが検索意図カテゴリ（情報、タスク、ナビゲーション、商用、トランザクション）でどのように分割されているかを示しています。これにより、ユーザーが学習、比較、または行動する準備ができているかどうかを確認できます。
 
-![ プロンプトリサーチの概要の指標と関連トピックの意図](/help/dashboards/assets/ai-visibility-prompt-research-metrics.png)
+![&#x200B; プロンプトリサーチの概要の指標と関連トピックの意図](/help/dashboards/assets/ai-visibility-prompt-research-metrics.png)
 
 ### 結果を見る {#prompt-research-explore-results}
 
@@ -177,7 +177,7 @@ AIの可視性カテゴリには、次の3つのセクションがあります�
 
 **関連性**&#x200B;は、**ベスト**、**ハイ**、**Medium**、**ロー**&#x200B;と表示された、検索したトピックと密接に一致する関連トピックを評価するため、最初に最も関連性の高いトピックに集中できます。
 
-![ プロンプトリサーチで結果テーブルを探す](/help/dashboards/assets/ai-visibility-prompt-research-results.png)
+![&#x200B; プロンプトリサーチで結果テーブルを探す](/help/dashboards/assets/ai-visibility-prompt-research-results.png)
 
 ### 見つかったものに対応する {#prompt-research-take-action}
 
@@ -192,7 +192,7 @@ AIの可視性カテゴリには、次の3つのセクションがあります�
 
 市場比較を使用して、自社ブランドと他社ブランドとの比較におけるパフォーマンス、他社との認知度の向上、競合他社とのギャップを表しているプロンプトやトピックを把握します。 そして、自社が選択した他のブランドと並行して、それらのブランドがどこで言及や引用を受け取っているのかを正確に把握できます。
 
-![ マーケット比較](/help/dashboards/assets/ai-visibility-market-comparison.png)
+![&#x200B; マーケット比較](/help/dashboards/assets/ai-visibility-market-comparison.png)
 
 市場比較を利用して、次のような質問に回答します。
 

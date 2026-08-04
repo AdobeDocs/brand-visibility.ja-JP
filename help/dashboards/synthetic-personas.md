@@ -78,5 +78,5 @@ Adobe Brand Visibilityでは、実際のAI 検索行動を反映するために�
 
 ペルソナ別にプロンプトをグループ化することで、どのオーディエンスセグメントがすでにカバーされているか、またどこで追加モニタリングが有益かを把握できます。
 
-合成ペルソナでフィルタリングされた![ プロンプト戦略キュー。オーディエンスペルソナ別にグループ化されたカバレッジギャップカードが表示される](/help/dashboards/assets/synthetic-personas-suggestions.png)
+合成ペルソナでフィルタリングされた![&#x200B; プロンプト戦略キュー。オーディエンスペルソナ別にグループ化されたカバレッジギャップカードが表示される](/help/dashboards/assets/synthetic-personas-suggestions.png)
 

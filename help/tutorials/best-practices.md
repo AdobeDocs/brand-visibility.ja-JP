@@ -4,11 +4,22 @@ description: AI 検索でブランドの可視性を高める LLM 最適化の�
 feature: Best Practices, Agentic Traffic, Brand Presence
 autotag-review: '2026-07-15T17:43:32.482Z'
 TQID: 'https://experienceleague.adobe.com/-6jlC0LzPlLvJwhl07pgeT3BDbzeP-K7LrfyhepJ5UA'
-product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2: id: c898dfb2-0885-42fb-b2af-b2d756752646id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2: id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bdid: f8a45b24-4be7-4f1b-909b-60d06b483a20id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2: id: aa2f3246-cb95-4b30-8899-fdf7d73550ccid: cc72dcf1-72e1-48cc-b434-e7c27d62d67cid: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+product_v2:
+  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2:
+  - id: c898dfb2-0885-42fb-b2af-b2d756752646
+  - id: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2:
+  - id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2:
+  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+  - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2:
+  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
+  - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
+  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 0bdb46552db4e3762f4e5389bf5384ca1ac066fa
 workflow-type: tm+mt
 source-wordcount: 1725
@@ -177,7 +188,7 @@ AI 生成回答にブランドがどのように表示されるかを理解す�
    * アトリビューション機能を使用して、可視性の向上をトラフィック、エンゲージメント、コンバージョンに結び付けます。 Adobe Brand Visibilityのアトリビューション機能は、web サイトのトラフィック、ユーザーエンゲージメント、コンバージョンなどの成果に対する可視性の指標（言及数、引用、センチメント）の改善を結びつけるのに役立ちます。 これにより、最適化の取り組みに対する ROI が証明されます。
    * エージェントトラフィックとリファラルトラフィックの変化を追跡して、最適化の ROI を検証します。
 1. コンテンツを改善します。
-   * Adobe Brand Visibilityの[商談ダッシュボード ](/help/dashboards/opportunities-overview.md)を使用して、サイトに対する特に推奨される変更を即座に特定して実行します。 詳しくは、[オポチュニティ](/help/dashboards/opportunities-overview.md)を参照（次に、結果を測定）してください。 オポチュニティの節を定期的に参照し、指定されたレコメンデーションに基づいて行動します。
+   * Adobe Brand Visibilityの[商談ダッシュボード &#x200B;](/help/dashboards/opportunities-overview.md)を使用して、サイトに対する特に推奨される変更を即座に特定して実行します。 詳しくは、[オポチュニティ](/help/dashboards/opportunities-overview.md)を参照（次に、結果を測定）してください。 オポチュニティの節を定期的に参照し、指定されたレコメンデーションに基づいて行動します。
    * 可視性が低下しているページを優先します。
    * Web サイトやその他のコンテンツを更新して、ターゲットにするプロンプトとの関連性を高めます。
    * 人物からよく尋ねられる質問に回答する FAQ をページに追加します。

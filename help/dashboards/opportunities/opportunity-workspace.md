@@ -59,7 +59,7 @@ Opportunity Workspaceは、最適化が進むにつれて、戦略を自動的�
 * 影響を測定中
 * 実験完了
 
-十分な導入後のデータが収集されると、Impact Measurement Engineは最適化結果を測定し、コンテンツの可視性や引用レートなどの指標の改善など、戦略内で主要な結果を直接表示します。 この測定の仕組みについて詳しくは、[影響測定エンジン ](/help/dashboards/opportunities/impact-measurement-engine.md)を参照してください。
+十分な導入後のデータが収集されると、Impact Measurement Engineは最適化結果を測定し、コンテンツの可視性や引用レートなどの指標の改善など、戦略内で主要な結果を直接表示します。 この測定の仕組みについて詳しくは、[影響測定エンジン &#x200B;](/help/dashboards/opportunities/impact-measurement-engine.md)を参照してください。
 
 ### 戦略の手作業での作成と管理
 
