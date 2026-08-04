@@ -18,10 +18,10 @@ role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: cd6e1b8e3b3c77933ec79da49fb81f459ad528f1
+source-git-commit: a078d71b94db7f81b4aa702c11be587f95fefc51
 workflow-type: tm+mt
-source-wordcount: 797
-ht-degree: 67%
+source-wordcount: 1170
+ht-degree: 46%
 
 ---
 
@@ -38,11 +38,57 @@ Akamai プロパティマネージャールールを設定する前に、次の�
 * Adobe Brand Visibility UIから取得したEdge Optimize API キー。 手順について詳しくは、[API キーの取得](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key)を参照してください。
 * （オプション）ステージングルーティングをテストするには、[Staging API キー](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional)を参照してください。
 
+## 設定オプション
+
+EdgeでAkamai for Optimizeを設定するには、次の2つの方法があります。
+
+* [**オプション 1: Adobe Brand Visibilityでのガイド付き設定（推奨）**](#option-1-guided-setup-in-adobe-brand-visibility) — Adobe Brand Visibilityを使用してルーティング設定をデプロイします。
+* [**オプション 2：手動セットアップ**](#option-2-manual-setup) — Akamai Property Managerでルーティングを設定します。
+
+## 選択肢1:Adobe Brand Visibilityでのガイド付き設定
+
+ガイド付きの設定には、独自のAkamai アカウントでAkamai EdgeGrid API クライアントが必要です。このクライアントには、**プロパティマネージャー（PAPI） – ターゲットプロパティのグループへの読み取り/書き込み** アクセスと、Akamai ステージングおよび実稼動環境でプロパティバージョンをアクティブ化するための契約と権限が必要です。 Adobe Brand Visibilityでは、これらの資格情報は設定にのみ使用され、保存されません。
+
+### Akamai EdgeGrid API クライアントの準備
+
+適切なAPI クライアントがない場合は、Akamai Control Centerで作成します。
+
+1. **管理 / IDとアクセス**&#x200B;を開きます。
+2. **ユーザーとAPI クライアント**&#x200B;で、**API クライアントの作成**&#x200B;を選択します。
+3. 「**自分**」、「**詳細**」の順に選択します。 クライアントを&#x200B;**Property Manager （PAPI） — READ-WRITE**&#x200B;に制限し、ターゲットグループと契約のみを保持し、ステージングと実稼動でアクティブ化する権限を確認します。
+4. クライアントを作成し、すぐに資格情報ファイルをダウンロードまたはコピーします。 クライアントシークレット、API ホスト、アクセストークン、クライアントトークンが必要です。 クライアントシークレットは1回だけ表示されます。
+
+![Akamai Identity and Access ManagementでAPI クライアントを作成](/help/assets/optimize-at-edge/akamai-iam-create-api-client.png)
+
+![API クライアントをProperty Manager （PAPI）の読み取り/書き込みに制限](/help/assets/optimize-at-edge/akamai-iam-advanced-papi.png)
+
+>[!NOTE]
+>
+>資格情報ファイルを組織で承認されたシークレットマネージャーに保存します。 Adobe Brand Visibilityはこれらの資格情報を保存しません。これらの資格情報はブラウザーセッションに残り、デプロイメントダッシュボードを閉じるとクリアされます。
+
+### ルーティング設定のデプロイ
+
+1. 設定するURLの&#x200B;**CDN設定**&#x200B;を開きます。
+2. **AI エージェントに最適化をデプロイ**&#x200B;で、必要に応じて&#x200B;**有効**&#x200B;を選択します。
+3. 「**Akamai （Beta）**&#x200B;でルーティングをデプロイ」を選択します。
+4. EdgeGrid資格情報ファイルを貼り付けるか、クライアントシークレット、API ホスト、アクセストークン、クライアントトークンを個別に入力してから接続します。
+5. Akamai プロパティを選択し、提案された変更を確認し、ガイド付きの手順に従ってデプロイします。 新しいプロパティバージョンをアクティブ化する前に、承認を取得します。
+
+![Adobe Brand VisibilityからAkamaiにルーティングをデプロイ &#x200B;](/help/assets/optimize-at-edge/akamai-llmo-ui-deploy-via-automation.png)
+
+>[!NOTE]
+>
+>ガイド付き設定は、対象アカウントの早期アクセス機能として利用できます。 オンボーディングに関するサポートについては、Adobeのアカウントチームにお問い合わせいただくか、[llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com)まで電子メールでお問い合わせください。
+
+## オプション 2：手動設定
+
+以下の手順を使用して、Akamai プロパティマネージャールールを手動で設定します。
+
 **設定**
 
 次の Akamai Property Manager ルールでは、エージェント型 HTML ページトラフィックを Edge での最適化にルーティングします。 設定には、次の手順が含まれます。
 
-## &#x200B;1. ルーティング条件の設定（User-AgentとHTMLのトラフィックマッチング）
+### &#x200B;1. ルーティング条件の設定（User-AgentとHTMLのトラフィックマッチング）
 
 次のユーザーエージェントのルーティングを設定します。
 
@@ -64,7 +110,7 @@ Akamai プロパティマネージャールールを設定する前に、次の�
 
 ![ルーティング条件を設定](/help/assets/optimize-at-edge/akamai-step1-routing.png)
 
-## &#x200B;2. オリジンとSSL動作の設定
+### &#x200B;2. オリジンとSSL動作の設定
 
 オリジンを `live.edgeoptimize.net` として設定し、SAN を `*.edgeoptimize.net` に一致させます。
 
@@ -74,17 +120,17 @@ Akamai プロパティマネージャールールを設定する前に、次の�
 
 ![オリジンと SSL の動作を設定](/help/assets/optimize-at-edge/akamai-step2-origin.png)
 
-## &#x200B;3. キャッシュキー変数の設定
+### &#x200B;3. キャッシュキー変数の設定
 
 キャッシュキー変数 `PMUSER_EDGE_OPTIMIZE_CACHE_KEY` を `LLMCLIENT=TRUE;X_FORWARDED_HOST={{builtin.AK_HOST}}` に設定します。
 
 ![キャッシュキー変数を設定](/help/assets/optimize-at-edge/akamai-step3-cachekey.png)
 
-## &#x200B;4. キャッシングルール
+### &#x200B;4. キャッシングルール
 
 ![キャッシュルール](/help/assets/optimize-at-edge/akamai-step4-rules.png)
 
-## &#x200B;5. 受信リクエストヘッダーの変更
+### &#x200B;5. 受信リクエストヘッダーの変更
 
 次の受信リクエストヘッダーを設定します。
 `x-edgeoptimize-api-key` を LLMO から取得した API キーに
@@ -93,7 +139,7 @@ Akamai プロパティマネージャールールを設定する前に、次の�
 
 ![受信リクエストヘッダーを変更](/help/assets/optimize-at-edge/akamai-step5-request.png)
 
-## ファイアウォールルールによるEdgeでの最適化を許可する（オプション）
+### ファイアウォールルールによるEdgeでの最適化を許可する（オプション）
 
 {{waf-allowlist-setup}}
 
@@ -103,25 +149,25 @@ Akamai プロパティマネージャールールを設定する前に、次の�
 >
 >また、Akamai Bot Manager で `*AdobeEdgeOptimize/1.0*` ユーザーエージェントと `x-edgeoptimize-fetcher-key` ヘッダーを許可リストに追加します。
 
-## &#x200B;6. 受信レスポンスヘッダーの変更
+### &#x200B;6. 受信レスポンスヘッダーの変更
 
 ![受信応答ヘッダーを変更](/help/assets/optimize-at-edge/akamai-step6-response.png)
 
-## &#x200B;7. キャッシュ IDの変更
+### &#x200B;7. キャッシュ IDの変更
 
 ![キャッシュ ID の変更](/help/assets/optimize-at-edge/akamai-step7-cacheid.png)
 
-## &#x200B;8. 送信リクエストヘッダーの変更
+### &#x200B;8. 送信リクエストヘッダーの変更
 
 `x-forwarded-host` ヘッダーを `{{builtin.AK_HOST}}` に設定します。
 
 ![送信リクエストヘッダーを変更](/help/assets/optimize-at-edge/akamai-step8-outgoing-request.png)
 
-## &#x200B;9. サイト フェールオーバー
+### &#x200B;9. サイト フェールオーバー
 
 サイト フェールオーバー設定には、メインのOptimize at Edge ルーティング ルール内のフェールオーバー動作と、フォールバックが発生したときにレスポンス ヘッダーを追加する兄弟ルールの2つの部分があります。
 
-### 9a. サイト フェールオーバー動作の設定
+#### 9a. サイト フェールオーバー動作の設定
 
 Edgeのメインの最適化ルーティングルール内で、**Site Failover Behavior**&#x200B;という名前の子ルールを作成します。 **Match Any**&#x200B;に設定し、次の条件を追加します。
 
@@ -132,7 +178,7 @@ Edgeのメインの最適化ルーティングルール内で、**Site Failover 
 
 ![&#x200B; サイト フェールオーバー動作の設定](/help/assets/optimize-at-edge/akamai-step9-failover-settings.png)
 
-### 9b. フェールオーバー応答ヘッダールールの設定
+#### 9b. フェールオーバー応答ヘッダールールの設定
 
 >[!IMPORTANT]
 >

@@ -19,10 +19,10 @@ role_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: cd6e1b8e3b3c77933ec79da49fb81f459ad528f1
+source-git-commit: a078d71b94db7f81b4aa702c11be587f95fefc51
 workflow-type: tm+mt
-source-wordcount: 2345
-ht-degree: 84%
+source-wordcount: 2557
+ht-degree: 78%
 
 ---
 
@@ -40,7 +40,34 @@ CloudFront 設定を指定する前に、次を確認します。
 * Adobe Brand Visibility UIから取得したEdge Optimize API キー。 手順について詳しくは、[API キーの取得](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key)を参照してください。
 * （オプション）ステージングルーティングをテストするには、[Staging API キー](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional)を参照してください。
 
-## 手順1:Edge Optimize Originの作成
+## 設定オプション
+
+EdgeでCloudFront for Optimizeを設定するには、次の2つの方法があります。
+
+* [**オプション 1: Adobe Brand Visibilityでのガイド付き設定（推奨）**](#option-1-guided-setup-in-adobe-brand-visibility) — Adobe Brand Visibilityを使用してルーティング設定をデプロイします。
+* [**オプション 2：手動セットアップ**](#option-2-manual-setup) — AWS コンソールでルーティングを設定します。
+
+## 選択肢1:Adobe Brand Visibilityでのガイド付き設定
+
+1. 設定するURLの&#x200B;**CDN設定**&#x200B;を開きます。
+2. **AI エージェントに最適化をデプロイ**&#x200B;で、必要に応じて&#x200B;**有効**&#x200B;を選択します。
+3. 「**CloudFrontでルーティングをデプロイ （Beta）**」を選択します。
+4. CloudFront ディストリビューションを含む12桁のAWS アカウント IDを入力します。
+5. Adobe Brand Visibilityで生成されたリンクを使用して、コネクタロールを作成します。 AWS管理者でない場合は、リンクをコピーして、ロールを作成できるユーザーと共有します。
+6. 設定するCloudFront ディストリビューション、既存のオリジン、およびキャッシュ動作を選択します。
+7. 提案された変更を確認し、ガイド付きの手順に従って設定をデプロイして検証します。
+
+![Adobe Brand VisibilityからCloudFrontでルーティングをデプロイ &#x200B;](/help/assets/optimize-at-edge/cloudfront-llmo-ui-deploy-via-automation.png)
+
+>[!NOTE]
+>
+>ガイド付き設定は、対象アカウントの早期アクセス機能として利用できます。 オンボーディングに関するサポートについては、Adobeのアカウントチームにお問い合わせいただくか、[llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com)まで電子メールでお問い合わせください。
+
+## オプション 2：手動設定
+
+CloudFrontを手動で設定するには、次の手順を使用します。
+
+### 手順1:Edge Optimize Originの作成
 
 **ナビゲーション：** AWS コンソール／CloudFront／配布／[配布]／オリジンタブ
 
@@ -66,7 +93,7 @@ CloudFront 設定を指定する前に、次を確認します。
 
 ![Cloudfront オリジンの作成](/help/assets/optimize-at-edge/cloudfront-origin-creation.png)
 
-## 手順2：ビューアリクエスト関数の作成
+### 手順2：ビューアリクエスト関数の作成
 
 **ナビゲーション：** AWS コンソール／CloudFront／関数
 
@@ -88,7 +115,7 @@ CloudFront 設定を指定する前に、次を確認します。
 ![Cloudfront 関数の作成](/help/assets/optimize-at-edge/cloudfront-function-creation.png)
 
 
-## 手順3：キャッシュポリシーの設定
+### 手順3：キャッシュポリシーの設定
 
 **ナビゲーション：** AWS コンソール／CloudFront／配分／[配分]／動作
 
@@ -98,7 +125,7 @@ CloudFront 設定を指定する前に、次を確認します。
 * **シナリオ B （カスタムポリシー）：**&#x200B;**キャッシュポリシー**&#x200B;が選択されている状態が表示され、そのポリシー名は、自分または自分のチームが作成した名前（AWS が提供したポリシーではない）です。
 * **シナリオ C （管理ポリシー）：**&#x200B;**キャッシュポリシー**&#x200B;が選択されている状態が表示され、その AWS が提供した名前は `CachingOptimized`、`CachingDisabled` または `CachingOptimizedForUncompressedObjects` などですが、これらは編集できません。
 
-### シナリオ A：従来のキャッシュ設定
+#### シナリオ A：従来のキャッシュ設定
 
 動作でレガシーキャッシュ設定を使用している場合は、次の手順に従います。
 
@@ -119,7 +146,7 @@ CloudFront 設定を指定する前に、次を確認します。
 
 4. 「**変更を保存**」をクリックします。
 
-### シナリオ B：カスタムキャッシュポリシーを使用したレガシー以外
+#### シナリオ B：カスタムキャッシュポリシーを使用したレガシー以外
 
 動作で既にカスタムキャッシュポリシー（AWS が管理するポリシーではなく、作成したポリシー）を使用している場合は、次の手順に従います。
 
@@ -129,7 +156,7 @@ CloudFront 設定を指定する前に、次を確認します。
 
 2. 「**編集**」をクリックします。
 
-3. **最小TTL**&#x200B;を`0`に設定することをお勧めします。ただし、現在の最小TTLがすでに非常に短い場合は、変更する必要がない可能性があります。
+3. **最小 TTL** を `0` に設定することをお勧めします。 ただし、現在の最小 TTL が既に非常に短い場合、変更する必要はありません。
    ![キャッシュポリシー TTL 設定](/help/assets/optimize-at-edge/cloudfront-cache-policy-ttl.png)
 
 4. **キャッシュキー設定**／**ヘッダー**&#x200B;の下に、既存のインクルージョンと共に、`x-edgeoptimize-config` と `x-edgeoptimize-url` を追加します。
@@ -137,7 +164,7 @@ CloudFront 設定を指定する前に、次を確認します。
 
 5. 「**変更を保存**」をクリックします。
 
-### シナリオ C：管理対象（AWS）キャッシュポリシーを使用したレガシー以外
+#### シナリオ C：管理対象（AWS）キャッシュポリシーを使用したレガシー以外
 
 動作で AWS が管理するキャッシュポリシー（例：`CachingOptimized`）を使用している場合、編集できません。 既存の管理するポリシー設定をレプリケートし、上部に Edge での最適化ヘッダーを追加する新しいカスタムキャッシュポリシーを作成する必要があります。
 
@@ -185,12 +212,12 @@ CloudFront 設定を指定する前に、次を確認します。
    3. ドロップダウンから `edgeoptimize-cache` を選択します。
    4. 「**変更を保存**」をクリックします。
 
-## ステップ 4: Lambda@Edge関数を作成する（オリジンのリクエストとレスポンス）
+### ステップ 4: Lambda@Edge関数を作成する（オリジンのリクエストとレスポンス）
 
 >[!IMPORTANT]
 >Lambda@Edge 関数は、**`us-east-1`（バージニア北部）地域**&#x200B;で作成する必要があります。 これは AWS の要件です。 関数を `us-east-1` で作成したとしても、AWS は世界中のすべての CloudFront Edge の場所に自動的にレプリケートするので、ビューアに最も近い Edge の場所で実行されます。 先に進む前に、AWS コンソールで `us-east-1` 地域にいることを確認してください。
 
-### Lambda関数の作成
+#### Lambda関数の作成
 
 **ナビゲーション：** AWS コンソール／Lambda
 
@@ -210,7 +237,7 @@ CloudFront 設定を指定する前に、次を確認します。
 
 7. **設定**／**権限**&#x200B;の下に表示される&#x200B;**実行役割名**&#x200B;をメモします（例：`edgeoptimize-origin-role-xxxxx`）。 これは、次の手順で必要になります。
 
-### 実行ロールの信頼ポリシーの更新
+#### 実行ロールの信頼ポリシーの更新
 
 自動作成された役割は、`lambda.amazonaws.com` のみを信頼します。 Lambda@Edge の場合は、`edgelambda.amazonaws.com` も追加する必要があります。
 
@@ -225,7 +252,7 @@ CloudFront 設定を指定する前に、次を確認します。
 >[!WARNING]
 >Lambda@Edge には、`edgelambda.amazonaws.com` サービスプリンシパルが&#x200B;**必須**&#x200B;です。 これがないと、CloudFront は Edge の場所で関数を呼び出すことができません。
 
-### CloudWatch Logs権限ポリシーの修正
+#### CloudWatch Logs権限ポリシーの修正
 
 通常の Lambda 用に設定された `AWSLambdaBasicExecutionRole` ポリシーが含まれますが、Lambda@Edge に対して地域とロググループ名が間違っています。 これを更新する必要があります。
 
@@ -242,7 +269,7 @@ CloudFront 設定を指定する前に、次を確認します。
 >[!WARNING]
 >ARN の地域は `*` にする必要があります - Lambda@Edge はビューアに最も近い Edge の場所で実行されるので、ログは必ずしも `us-east-1` ではなく、Edge の場所の地域（例：`ap-south-1`、`eu-west-1`）の CloudWatch に書き込まれます。 ロググループは、地域名を接頭辞とした名前（`/aws/lambda/us-east-1.FUNCTION_NAME`）を使用します。ここで、`us-east-1` は常にその関数のホーム地域です。
 
-### CloudWatch ログリンクの修正
+#### CloudWatch ログリンクの修正
 
 デフォルトでは、Lambda コンソールの&#x200B;**View CloudWatch logs** ショートカットは、`us-east-1`の`/aws/lambda/FUNCTION_NAME`にリンクします。これは、Lambda@Edgeに対して間違ったロググループです。 リンクが正しいパスを指すように、カスタムロググループを設定します。
 
@@ -263,7 +290,7 @@ CloudFront 設定を指定する前に、次を確認します。
 >[!NOTE]
 >この修正を行った後でも、**View CloudWatch logs** リンクは正しいロググループ名を開きますが、間違った地域に存在する場合はデータが表示されない場合があります。 Lambda@Edge ログは、`us-east-1`ではなく、リクエストを配信したエッジ領域（例：`eu-west-1`、`ap-south-1`）に書き込まれます。 引き続き、CloudWatchの正しいリージョンに切り替えて、ログを確認する必要があります。
 
-### バージョンの公開
+#### バージョンの公開
 
 1. 関数ページで、**アクション**（右上）／**新しいバージョンを公開**&#x200B;をクリックします。
 
@@ -275,7 +302,7 @@ CloudFront 設定を指定する前に、次を確認します。
 4. **関数 ARN** をコピーまたはメモします。これは、次の手順で必要になります。
    ![Lambda ARN](/help/assets/optimize-at-edge/cloudfront-lambda-arn.png)
 
-## 手順5：関数とキャッシュポリシーを動作に関連付ける
+### 手順5：関数とキャッシュポリシーを動作に関連付ける
 
 **ナビゲーション：** AWS コンソール／CloudFront／配分／[配分]／動作
 
@@ -294,11 +321,11 @@ CloudFront 設定を指定する前に、次を確認します。
 
 4. 「**変更を保存**」をクリックします。
 
-## ファイアウォールルールによるEdgeでの最適化を許可する（オプション）
+### ファイアウォールルールによるEdgeでの最適化を許可する（オプション）
 
 {{waf-allowlist-setup}}
 
-## 手順6：設定のテスト
+### 手順6：設定のテスト
 
 **1. ボットトラフィックをテスト（最適化する必要があります）**
 
