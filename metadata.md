@@ -8,7 +8,7 @@ type: Documentation
 description: LLM Optimizerのドキュメント。
 mini-toc-levels: 2
 feature-set: LLM Optimizer
-git-repo: https://github.com/AdobeDocs/brand-visibility.en
+git-repo: https://github.com/AdobeDocs/brand-visibility.ja-JP
 index: true
 recommendations: noDisplay
 source-git-commit: f00f000667054b1cf1b76c79cc84e691b9a40c95
