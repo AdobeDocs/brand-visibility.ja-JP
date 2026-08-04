@@ -4,26 +4,15 @@ description: Adobe Brand VisibilityのEdgeでCloudflare BYOCDN for Optimizeを�
 feature: Opportunities
 autotag-review: '2026-07-15T17:46:02.378Z'
 TQID: 'https://experienceleague.adobe.com/ZgOX0yC8qyb13Y7YNCg3Y1A6Q3TSk9-mUQ8gthzQvLM'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e0828736-236a-487b-a478-5a635455eadc
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: c1579802-ddd4-4214-8a91-97b2066abe11
-  - id: d095671a-1355-40aa-8b5f-06c33c68080b
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: cd6e1b8e3b3c77933ec79da49fb81f459ad528f1
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e0828736-236a-487b-a478-5a635455eadcid: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: c1579802-ddd4-4214-8a91-97b2066abe11id: d095671a-1355-40aa-8b5f-06c33c68080bid: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+source-git-commit: a078d71b94db7f81b4aa702c11be587f95fefc51
 workflow-type: tm+mt
-source-wordcount: 1921
-ht-degree: 91%
+source-wordcount: 1706
+ht-degree: 75%
 
 ---
 
@@ -70,46 +59,27 @@ Edge での最適化バックエンドへのリクエストでは、次のヘッ
 
 ## 設定オプション
 
-Edge での最適化用の Cloudflare Worker を設定する方法には、次の 2 つがあります。
+EdgeでCloudflare for Optimizeを設定するには、次の2つの方法があります。
 
-* [**オプション 1：Cloudflare にデプロイ（推奨）**](#option-1-deploy-to-cloudflare) - 新しいワーカーが自動的に作成され、必要な環境変数と秘密鍵の入力を求められます。 このドメインに既存の Cloudflare Worker がない場合は、このオプションを使用します。
-* [**オプション 2：手動設定**](#option-2-manual-setup) - ワーカーを自分で作成および設定するための段階的な手順。 ドメインに既存の Cloudflare Worker が既に設定されている場合（既存のワーカーに Edge での最適化コードを結合する必要があります（[手順 2：Worker コードを追加](#option-2-manual-setup)を参照））またはデプロイメントを完全に制御する場合は、このオプションを使用します。
+* [**オプション 1: Adobe Brand Visibilityでのガイド付き設定（推奨）**](#option-1-guided-setup-in-adobe-brand-visibility) — Adobe Brand Visibilityを使用してワーカーをデプロイし、ルートを追加し、設定を検証します。
+* [**オプション 2：手動セットアップ**](#option-2-manual-setup) — ワーカーを自分で作成および設定するための手順を説明します。 このオプションは、既にドメインのCloudflare Workerがあり、Edge Optimize コードをそのドメインにマージする必要がある場合、またはデプロイメントを完全に制御したい場合に使用します。
 
-どちらのオプションを選択した場合でも、ワーカーをドメインに手動でリンクする必要があります。[手順：ドメインにルートを追加](#add-a-route-to-your-domain)を参照してください。
+手動で設定するには、Workerをドメインに手動でリンクする必要があります。 「[ ドメインへのルートの追加](#add-a-route-to-your-domain)」を参照してください。
 
-## オプション 1：Cloudflare にデプロイ
+## 選択肢1:Adobe Brand Visibilityでのガイド付き設定
 
-このオプションでは、「**Cloudflare にデプロイ**」ボタンを使用して、ワーカーを自動的に作成し、Cloudflare アカウントに必要な環境変数と秘密鍵を設定します。 新しいワーカーを設定する場合、これが最も簡単に開始できる方法です。
+1. 設定するURLの&#x200B;**CDN設定**&#x200B;を開きます。
+2. **AI エージェントに最適化をデプロイ**&#x200B;で、必要に応じて&#x200B;**有効**&#x200B;を選択します。
+3. 「**Cloudflare**&#x200B;でルーティングをデプロイ」を選択します。
+4. 「**Cloudflare OAuthとの接続**」を選択します。 ワーカーとワーカーのルートを管理できるCloudflare ユーザーでログインし、適切なアカウントとゾーンへのアクセスを承認します。 Adobe Brand VisibilityにAPI トークンを入力する必要はありません。
+5. サイトのCloudflare ゾーンを選択します。 ターゲットホスト名にプロキシ化されたDNS レコードがあり、既存のカスタムワーカーまたは重複するワーカーのルートで処理されていないことを確認します。
+6. ガイド付きの手順に従って、専用ワーカーをデプロイし、ルートを追加し、設定を確認します。
 
->[!IMPORTANT]
+![Adobe Brand VisibilityからCloudflareにルーティングをデプロイ ](/help/assets/optimize-at-edge/cloudflare-llmo-ui-deploy-via-automation.png)
+
+>[!NOTE]
 >
->このオプションは、ドメインに既存の Cloudflare Worker が&#x200B;**ない**&#x200B;場合にのみ使用します。 既にワーカーがある場合は、[オプション 2：手動設定](#option-2-manual-setup)を使用して、既存のワーカーに Edge での最適化のルーティングロジックを追加します。
-
-### 手順1：ワーカーのデプロイ
-
-以下のボタンをクリックして、Edge での最適化ワーカーを Cloudflare アカウントにデプロイします。
-
-[![Cloudflare にデプロイ](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/adobe/llmo-code-samples/tree/main/optimize-at-edge/cloudflare/automation)
-
-### 手順2：デプロイメントフォームへの入力
-
-ボタンをクリックすると、Worker の設定ページが開きます。 フォームを次のように入力します。
-
-![Cloudflare Worker 設定ページ](/help/assets/optimize-at-edge/cloudflare-deploy-form.png)
-
-1. **Git アカウント** - ドロップダウンメニューから GitHub または GitLab アカウントを選択します。 Cloudflare は、ワーカーコードをアカウントのリポジトリに分岐します。 アカウントがリストにない場合は、ドロップダウンメニューから「**+ 新規 GitHub 接続**」または「**+ 新規 GitLab 接続**」を選択して、新しい接続を直接追加できます。 詳しくは、[Cloudflare Git 統合ガイド](https://developers.cloudflare.com/workers/ci-cd/builds/git-integration/github-integration/)を参照してください。
-
-   ![「新規 GitHub 接続」と「新規 GitLab 接続」のオプションを示す Git アカウントのドロップダウン](/help/assets/optimize-at-edge/cloudflare-git-connection.png)
-2. **プライベート Git リポジトリを作成** - オンのままにしておきます（デフォルト）。
-3. **プロジェクト名** - `edge-optimize-router` のままにしておくか、任意の名前を入力します。
-4. **EDGE_OPTIMIZE_API_KEY** - アドビ提供の Edge Optimize API キーをペーストします。 この値は暗号化された秘密鍵として保存されます。
-5. **EDGE_OPTIMIZE_TARGET_HOST** - プロトコルを除いたサイトのドメイン名を入力します（例：`www.example.com`）。
-6. **ビルドコマンド** - 空のままにしておきます。
-7. **デプロイコマンド** - `npm run deploy`（事前入力済み）のままにしておきます。
-8. **本番以外の分岐のビルド** - オフのままにしておきます。 これは開発者のワークフロー機能で、このデプロイメントには必要ありません。
-9. 「**作成してデプロイ**」をクリックします。
-
-ワーカーがデプロイされたら、[ドメインにルートを追加](#add-a-route-to-your-domain)に進み、ワーカーをドメインにリンクさせます。 ルーティングは自動的に設定されないので、手動で設定する必要があります。
+>ガイド付き設定は、対象アカウントの早期アクセス機能として利用できます。 オンボーディングに関するサポートについては、Adobeのアカウントチームにお問い合わせいただくか、[llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com)まで電子メールでお問い合わせください。
 
 ## オプション 2：手動設定
 
@@ -123,7 +93,7 @@ Edge での最適化用の Cloudflare Worker を設定する方法には、次�
 4. ワーカーに名前を付けます（例：`edge-optimize-router`）。
 5. 「**デプロイ**」をクリックし、デフォルトのコードでワーカーを作成します。
 
-![Cloudflare ワーカーダッシュボード &#x200B;](/help/assets/optimize-at-edge/cloudflare-workers-dashboard.png)
+![Cloudflare ワーカーダッシュボード ](/help/assets/optimize-at-edge/cloudflare-workers-dashboard.png)
 
 ### 手順2：ワーカーコードの追加
 
@@ -151,7 +121,7 @@ Edge での最適化用の Cloudflare Worker を設定する方法には、次�
 
 ## ドメインにルートを追加 {#add-a-route-to-your-domain}
 
-どの設定オプションを使用した場合でも、ワーカーをドメインに手動でリンクする必要があります。 この手順で、トラフィック上でワーカーがアクティブ化されます。
+手動セットアップを使用した場合は、手動でワーカーをドメインにリンクします。 このステップは、トラフィックのワーカーをアクティブにします。
 
 1. ワーカーの&#x200B;**設定**／**トリガー**&#x200B;に移動します。
 2. **ルート**&#x200B;の下にある「**ルートを追加**」をクリックします。
