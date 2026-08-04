@@ -2,8 +2,8 @@
 user-guide-title: Adobe Brand Visibility
 breadcrumb-title: Adobe Brand Visibility
 user-guide-description: Adobe Brand Visibilityでブランドを向上。 言及を追跡し、インサイトを明らかにし、AI 駆動型の検索を活用できます。 可視性を制御して、今すぐ最適化を開始しましょう。
-nudge: prod
-source-git-commit: 298beffb28570abcd06cc760fa624826d8a6809d
+nudge: all
+source-git-commit: be14d1f0be4f41f508899a5a91d0ccdf88ddef8b
 workflow-type: tm+mt
 source-wordcount: '211'
 ht-degree: 64%
