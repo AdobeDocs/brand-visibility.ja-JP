@@ -3,26 +3,15 @@ title: Adobe Brand Visibility
 description: Adobe Brand Visibility （旧LLM Optimizer）でブランドを向上。 メンションを追跡し、インサイトを明らかにし、AIを活用した検索を実現します。 今すぐ最適化を開始しましょう。
 autotag-review: '2026-07-15T17:53:08.251Z'
 TQID: 'https://experienceleague.adobe.com/75QCJ6I-rVCzPHJgzuRrgSC8EG-zwyx7TgAEoADZVqQ'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
 usetq: true
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-  - id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-  - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: ecc41f157b55964e9983288085c17098b17507e4
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3aid: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bdid: f8a45b24-4be7-4f1b-909b-60d06b483a20id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: aa2f3246-cb95-4b30-8899-fdf7d73550ccid: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+source-git-commit: 5c3ed055865948f0764f1fc085a53da3fb75f606
 workflow-type: tm+mt
-source-wordcount: 377
-ht-degree: 16%
+source-wordcount: 702
+ht-degree: 55%
 
 ---
 
@@ -79,7 +68,7 @@ CARDS
                     <p class="is-size-6">Adobe Brand Visibilityが、AIを活用した検索でブランドの可視性をどのように向上させるかをご確認ください。</p>
                 </div>
                 <a href="./overview/overview.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
-                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
+                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
                 </a>
             </div>
         </div>
@@ -102,7 +91,7 @@ CARDS
                     <p class="is-size-6">Adobe Brand Visibilityの基本を学ぶ。</p>
                 </div>
                 <a href="./overview/quick-start.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
-                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
+                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
                 </a>
             </div>
         </div>
@@ -125,7 +114,7 @@ CARDS
                     <p class="is-size-6">Adobe Brand VisibilityにおけるLLM Optimizerの進化を紹介します。</p>
                 </div>
                 <a href="./overview/whats-new.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
-                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
+                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
                 </a>
             </div>
         </div>
@@ -178,7 +167,7 @@ CARDS
                     <p class="is-size-6">Adobe Brand Visibilityが、カスタマイズされたブランドモニタリングと戦略的なコンテンツ分析に役立つように設定する方法について説明します。</p>
                 </div>
                 <a href="./overview/best-practices-topics-prompts.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
-                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
+                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
                 </a>
             </div>
         </div>
@@ -201,7 +190,7 @@ CARDS
                     <p class="is-size-6">Adobe Brand Visibilityが、AI 検索と発見における企業の権威をどのように高めることができるのかをご確認ください。</p>
                 </div>
                 <a href="./tutorials/best-practices.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
-                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
+                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
                 </a>
             </div>
         </div>
@@ -224,7 +213,7 @@ CARDS
                     <p class="is-size-6">ダッシュボードを使用して、サイトのインサイトを取得し、レコメンデーションを取得する方法について説明します。</p>
                 </div>
                 <a href="./dashboards/dashboards-overview.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
-                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
+                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
                 </a>
             </div>
         </div>
@@ -264,7 +253,7 @@ CARDS
                     <p class="is-size-6">Adobe Brand Visibilityで、オーサリングを変更することなく最適化する方法をご紹介します。</p>
                 </div>
                 <a href="./dashboards/optimize-at-edge/overview.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
-                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
+                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
                 </a>
             </div>
         </div>
