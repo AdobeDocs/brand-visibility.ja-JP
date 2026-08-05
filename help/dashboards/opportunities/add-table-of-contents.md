@@ -4,31 +4,20 @@ description: Adobe Brand Visibilityが、AI エージェントの明確なナビ
 feature: Opportunities
 autotag-review: '2026-07-15T16:47:42.882Z'
 TQID: 'https://experienceleague.adobe.com/x-7FiZKCLMmEfm1x2lQNtfOd4su1MyGLrcAtLnjpaqw'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: cd6e1b8e3b3c77933ec79da49fb81f459ad528f1
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+source-git-commit: 9b80e909c713f8103988743ed3e0bb2181e44d6b
 workflow-type: tm+mt
-source-wordcount: 659
+source-wordcount: 626
 ht-degree: 9%
 
 ---
 
 
 # 目次を追加
-
->[!NOTE]
->
-> **早期アクセス** – この機能は早期アクセスで利用できます。 能力の成熟度が高まるにつれて、ワークフローの可用性、適格性、部分が変化する可能性があります。 アクセスについて質問がある場合は、Adobe アカウントチームにお問い合わせください。
 
 目次を追加の機会では、明確な&#x200B;**目次**&#x200B;と構造ガイドが不足しているトラフィックの多いページを特定するため、AI エージェントがページを解析し、ユーザークエリを適切なセクションにマッピングすることが難しくなります。 ページの主なセクションを反映した&#x200B;**アンカーでリンクされた見出し**&#x200B;を持つ構造化された目次が導入されます。 この構造は、エージェントが関連する通路をより確実に抽出、マッピング、引用するのに役立ちます。
 
