@@ -25,7 +25,7 @@ ht-degree: 59%
 # Adobe Brand Visibilityの概要
 
 <!--
->[!VIDEO](https://video.tv.adobe.com/v/3492471/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3492472/?captions=jpn&learn=on){transcript=true}
 
 -->
 
