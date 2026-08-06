@@ -4,18 +4,12 @@ description: Adobe Brand Visibilityが、YouTubeの動画やコメントを分�
 feature: Opportunities
 autotag-review: '2026-07-15T18:00:20.630Z'
 TQID: 'https://experienceleague.adobe.com/qWlMzK13noSQULxakuUKHlDGZ-307yJjGJ4vsru2W6M'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-subfeature_v2:
-  - id: fe92ae96-fc87-4fea-96a0-adc06310d4f4
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
-source-git-commit: 55d7496358dc4a51cd65480ba22b893fdfd99635
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+subfeature_v2: id: fe92ae96-fc87-4fea-96a0-adc06310d4f4
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
+source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
 workflow-type: tm+mt
 source-wordcount: 1257
 ht-degree: 95%

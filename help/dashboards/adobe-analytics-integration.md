@@ -4,20 +4,12 @@ description: Adobe AnalyticsとAdobe Brand Visibilityを連携して、AIを活�
 feature: Referral Traffic
 autotag-review: '2026-07-15T16:46:49.693Z'
 TQID: 'https://experienceleague.adobe.com/H0p8HV2bf1KuKYqF1ByAF2BpGlb4YScsWDQU5mMkTRY'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-subfeature_v2:
-  - id: e69d5a42-0217-4ca5-9396-a9a826a170da
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 55d7496358dc4a51cd65480ba22b893fdfd99635
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72
+subfeature_v2: id: e69d5a42-0217-4ca5-9396-a9a826a170da
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: c2be0313-b3ae-45e0-b454-d20bf54b23f2id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
 workflow-type: tm+mt
 source-wordcount: 958
 ht-degree: 64%
@@ -89,7 +81,7 @@ AIによる可視化は、ストーリーの一部にすぎません。 最適�
 
 このビデオでは、Adobe Brand VisibilityとAdobe Analyticsを組み合わせた&#x200B;**ビジネス インパクト** ビューを紹介します。このビューでは、AIが参照したトラフィックがどのようにエンゲージメント、コンバージョン、収益に変換されるのかを示し、AI プレゼンスの真の価値を測定するのに役立ちます。
 
->[!VIDEO](https://video.tv.adobe.com/v/3492506/?captions=jpn&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3492503/?learn=on){transcript=true}
 
 ## 仕組み {#how-it-works}
 
@@ -149,7 +141,7 @@ Q：Adobe Analytics との統合は、体験版期間中も使用できますか
 
 Q：収集または保存されるデータは何ですか？
 
-上記の[取り込まれたデータ &#x200B;](#data-ingested)の章を参照してください。 Adobe Brand Visibilityは、生のヒットレベルのデータではなく、自社が承認したAdobe Analytics APIから集約された指標で動作します。
+上記の[取り込まれたデータ ](#data-ingested)の章を参照してください。 Adobe Brand Visibilityは、生のヒットレベルのデータではなく、自社が承認したAdobe Analytics APIから集約された指標で動作します。
 
 Q：データはどのように取り込まれますか？
 

@@ -4,23 +4,12 @@ description: ImpervaからAdobeにCDN ログを転送する方法を説明しま
 feature: Agentic Traffic
 autotag-review: '2026-07-15T17:57:30.264Z'
 TQID: 'https://experienceleague.adobe.com/l-DYz7pXzFDqZn1rnZWUOG9PpRqosq00LmGrlsOMqNk'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: dd952468-5202-43af-a365-6e0d2e67a703
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: d3cdead0-685a-4489-9250-4bb709942f66
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 55d7496358dc4a51cd65480ba22b893fdfd99635
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3aid: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: dd952468-5202-43af-a365-6e0d2e67a703id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: d3cdead0-685a-4489-9250-4bb709942f66id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
 workflow-type: tm+mt
 source-wordcount: 360
 ht-degree: 72%
@@ -70,7 +59,7 @@ Adobe Brand Visibility ページ [https://abv.adobe.com/](https://abv.adobe.com/
    | フィールド | 説明 | メモ |
    |---|---|---|
    | **接続名** | 接続のわかりやすい名前（例：本番 S3 ログ）。 デフォルトの名前を変更できます。 | |
-   | **パス** | ログファイルが保存されるフォルダーの場所。 `<Amazon S3 bucket name>/<log folder>` の形式を使用します。 例：`MyBucket/MyImpervaLogFolder`。 | `Amazon S3 bucket name`は、Adobe Brand Visibility設定ページの&#x200B;**バケット名**&#x200B;です。 ![&#x200B; バケット名](/help/overview/assets/log-forwarding/imperva/imperva-bucket-name.png) ログフォルダーは、Adobe Brand Visibility設定ページの&#x200B;**パス**&#x200B;です。 ![パス](/help/overview/assets/log-forwarding/imperva/imperva-path.png) |
+   | **パス** | ログファイルが保存されるフォルダーの場所。 `<Amazon S3 bucket name>/<log folder>` の形式を使用します。 例：`MyBucket/MyImpervaLogFolder`。 | `Amazon S3 bucket name`は、Adobe Brand Visibility設定ページの&#x200B;**バケット名**&#x200B;です。 ![ バケット名](/help/overview/assets/log-forwarding/imperva/imperva-bucket-name.png) ログフォルダーは、Adobe Brand Visibility設定ページの&#x200B;**パス**&#x200B;です。 ![パス](/help/overview/assets/log-forwarding/imperva/imperva-path.png) |
 
 5. 「**接続をテスト**」をクリックします。 Imperva は、テストファイル（実際のデータなし）を指定されたフォルダーに送信し、転送が完了したらそのファイルを削除するという、完全なテストを実行します。
 

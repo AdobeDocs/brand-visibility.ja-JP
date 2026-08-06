@@ -4,21 +4,12 @@ description: AkamaiからAdobeのS3 バケットにCDN ログを転送して、A
 feature: Agentic Traffic
 autotag-review: '2026-07-15T17:40:31.728Z'
 TQID: 'https://experienceleague.adobe.com/I-FHVzjiUvTwncGnfR2aAV2lOgtyltvac8aRN5LEQoE'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: d3cdead0-685a-4489-9250-4bb709942f66
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 55d7496358dc4a51cd65480ba22b893fdfd99635
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: d3cdead0-685a-4489-9250-4bb709942f66id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
 workflow-type: tm+mt
 source-wordcount: 624
 ht-degree: 65%
@@ -64,7 +55,7 @@ Akamai コントロールパネル（[https://control.akamai.com/](https://contr
 
 ストリームを作成した後、Akamai コントロールパネルで「**次へ**」をクリックして「**データセット**」タブに進みます。 Akamai 公式ドキュメントの手順に従って、[データパラメーター](https://techdocs.akamai.com/datastream2/docs/choose-data-parameters)を選択します。 Adobe Brand Visibility設定の次のフィールドが必要になります。
 
-![Adobe Brand Visibility設定フィールド &#x200B;](/help/overview/assets/log-forwarding/akamai/akamai-llmo-config-fields.png)
+![Adobe Brand Visibility設定フィールド ](/help/overview/assets/log-forwarding/akamai/akamai-llmo-config-fields.png)
 
 マッピングは、次のように設定する必要があります。
 
@@ -115,7 +106,7 @@ Akamai データセットフィールド（ID を含む）は次のとおりで�
 
 4. **フォルダーのパス**&#x200B;で、Adobe Brand Visibilityの設定ページから&#x200B;**パス**&#x200B;をコピーします。
 
-   ![&#x200B; パス設定](/help/overview/assets/log-forwarding/akamai/akamai-path-config.png)
+   ![ パス設定](/help/overview/assets/log-forwarding/akamai/akamai-path-config.png)
 
 5. **Region**&#x200B;で、**Region**&#x200B;をAdobe Brand Visibility設定ページからコピーします。
 

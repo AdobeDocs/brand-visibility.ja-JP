@@ -4,22 +4,14 @@ description: Adobe Brand Visibilityが、機械読み取り可能なテキスト
 feature: Opportunities
 autotag-review: '2026-07-15T16:47:13.112Z'
 TQID: 'https://experienceleague.adobe.com/lsMTVS4cFaGnhZonULQE4MB31bMdkzxoKA62o4IBcz0'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: 55d7496358dc4a51cd65480ba22b893fdfd99635
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87cid: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
 workflow-type: tm+mt
-source-wordcount: 773
+source-wordcount: 779
 ht-degree: 9%
 
 ---
@@ -33,7 +25,7 @@ ht-degree: 9%
 
 「マルチメディア文字起こし要約を追加」オポチュニティは、AI エージェントが読むことができる文字起こしや短いテキストの要約なしに、重要な情報が動画やその他のメディアに存在するページを特定します。 メディアと周囲のページのコンテキストに基づいて&#x200B;**AIが生成した文字起こしサマリー**&#x200B;が導入されます。 AI エージェントがマルチメディアコンテンツを理解できるようにすることで、見落としていた主要なブランド情報を回復することができます。
 
-影響を受けるURLごとに、提案された&#x200B;**Content Patch**、**実装**&#x200B;の詳細（例：対象のCSS セレクターと操作）および&#x200B;**Rationale**&#x200B;を確認し、Edge[&#128279;](/help/dashboards/optimize-at-edge/overview.md)でOptimizeを使用してデプロイすると、エージェンティック トラフィックがコンテンツ管理システム（CMS）の変更を必要とせずに強化されたHTMLを受け取ることができます。
+影響を受けるURLごとに、提案された&#x200B;**Content Patch**、**実装**&#x200B;の詳細（例：対象のCSS セレクターと操作）および&#x200B;**Rationale**&#x200B;を確認し、Edge](/help/dashboards/optimize-at-edge/overview.md)で[Optimizeを使用してデプロイすると、エージェンティック トラフィックがコンテンツ管理システム（CMS）の変更を必要とせずに強化されたHTMLを受け取ることができます。
 
 ## 課題の解決方法
 
@@ -69,11 +61,11 @@ Adobe Brand Visibilityは、設定とページ構造に基づいて、埋め込�
 
 エッジで公開する準備ができたら、**最適化をデプロイ**&#x200B;をクリックします。 **Edgeにデプロイ** ダイアログには、実行しようとしているURL、セレクター、操作が一覧表示されます。 リストを確認し、**デプロイ**&#x200B;または&#x200B;**キャンセル**&#x200B;を選択します。
 
-![&#x200B; マルチメディアトランスクリプトの概要コンテンツパッチのEdgeへのデプロイダイアログ &#x200B;](/help/dashboards/opportunities/assets/add-multimedia-transcript-summaries-deploy-dialog.png)
+![ マルチメディアトランスクリプトの概要コンテンツパッチのEdgeへのデプロイダイアログ ](/help/dashboards/opportunities/assets/add-multimedia-transcript-summaries-deploy-dialog.png)
 
 デプロイが正常に完了すると、**デプロイメント完了**&#x200B;は、本番環境に公開された最適化の数を確認します。 ダイアログを閉じ、**修正候補**&#x200B;を開いてステータスを確認します。
 
-![&#x200B; デプロイメント完了の確認](/help/dashboards/opportunities/assets/add-multimedia-transcript-summaries-deploy-confirm.png)
+![ デプロイメント完了の確認](/help/dashboards/opportunities/assets/add-multimedia-transcript-summaries-deploy-confirm.png)
 
 >[!NOTE]
 >
@@ -87,7 +79,7 @@ Adobe Brand Visibilityは、設定とページ構造に基づいて、埋め込�
 
 一括でロールバックするには、チェックボックスを使用して最適化された行を選択し、ヘッダーで&#x200B;**ロールバック**&#x200B;を使用します。
 
-![&#x200B; ロールバック前に行が選択された修正済みの提案](/help/dashboards/opportunities/assets/add-multimedia-transcript-summaries-select-in-fixed.png)
+![ ロールバック前に行が選択された修正済みの提案](/help/dashboards/opportunities/assets/add-multimedia-transcript-summaries-select-in-fixed.png)
 
 ## ロールバック
 
@@ -95,12 +87,12 @@ Adobe Brand Visibilityは、設定とページ構造に基づいて、埋め込�
 
 **ロールバック** ダイアログには、ロールバックされる候補が一覧表示され、展開された最適化がエージェント型トラフィックのライブパスから削除されることを警告します。 確認し、**ロールバック**&#x200B;または&#x200B;**キャンセル**&#x200B;をクリックします。
 
-![&#x200B; ロールバックダイアログに、元に戻す候補が一覧表示されます](/help/dashboards/opportunities/assets/add-multimedia-transcript-summaries-rollback-dialog.png)
+![ ロールバックダイアログに、元に戻す候補が一覧表示されます](/help/dashboards/opportunities/assets/add-multimedia-transcript-summaries-rollback-dialog.png)
 
 操作が完了すると、**正常にロールバックされました**&#x200B;の概要が表示されます。ダッシュボードに戻るには、この概要を閉じます。
 
-![&#x200B; ロールバック完了 – ロールバックが完了しました](/help/dashboards/opportunities/assets/add-multimedia-transcript-summaries-rollback-confirm.png)
+![ ロールバック完了 – ロールバックが完了しました](/help/dashboards/opportunities/assets/add-multimedia-transcript-summaries-rollback-confirm.png)
 
 ## デモで試す
 
-[Frescopa デモ &#x200B;](https://play.bv.now/org/demo-org)の「マルチメディア文字起こし概要を追加」ワークフローを確認します。
+[Frescopa デモ ](https://play.bv.now/org/demo-org)の「マルチメディア文字起こし概要を追加」ワークフローを確認します。
