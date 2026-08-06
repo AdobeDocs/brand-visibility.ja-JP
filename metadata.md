@@ -5,13 +5,13 @@ product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
 usetq: true
 type: Documentation
-description: LLM Optimizerのドキュメント。
+description: ブランドの可視性ドキュメント：
 mini-toc-levels: 2
 feature-set: LLM Optimizer
 git-repo: https://github.com/AdobeDocs/brand-visibility.ja-JP
 index: true
 recommendations: noDisplay
-source-git-commit: f00f000667054b1cf1b76c79cc84e691b9a40c95
+source-git-commit: 5c3ed055865948f0764f1fc085a53da3fb75f606
 workflow-type: tm+mt
 source-wordcount: 72
 ht-degree: 0%
