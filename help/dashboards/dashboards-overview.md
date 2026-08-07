@@ -15,10 +15,10 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: 85daef31175075abbc8f3f63c09912730e01c8d3
+source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
 workflow-type: tm+mt
-source-wordcount: 328
-ht-degree: 48%
+source-wordcount: 715
+ht-degree: 76%
 
 ---
 
@@ -107,7 +107,7 @@ CARDS
                     <p class="is-size-6">SEMRUSHのAIを利用した可視性により、瞬時に基準値を設定し、ブランドを中心とした実際の需要を確認することができます。</p>
                 </div>
                 <a href="./ai-visibility.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
-                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
+                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
                 </a>
             </div>
         </div>
@@ -130,7 +130,7 @@ CARDS
                     <p class="is-size-6">プロンプト戦略ダッシュボードではプロンプトが推奨され、プロンプトライブラリダッシュボードではプロンプトを管理できます。</p>
                 </div>
                 <a href="./prompt-management.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
-                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
+                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
                 </a>
             </div>
         </div>
@@ -153,7 +153,7 @@ CARDS
                     <p class="is-size-6">センチメント分析やその他のブランドのベンチマークなど、LLM 検索プラットフォームをまたいでブランドがどのように表示されるかを追跡します。</p>
                 </div>
                 <a href="./brand-visibility-overview.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
-                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
+                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
                 </a>
             </div>
         </div>
@@ -176,7 +176,7 @@ CARDS
                     <p class="is-size-6">従来の分析では見逃されていた LLM からのトラフィックを明らかにし、AI による検出をエンゲージメントと売上高に結び付けるのに役立ちます。</p>
                 </div>
                 <a href="./agentic-traffic.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
-                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
+                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
                 </a>
             </div>
         </div>
@@ -199,7 +199,7 @@ CARDS
                     <p class="is-size-6">AI 生成の引用から発生した人間の訪問を測定し、実際の AI ユーザーエンゲージメントを検出できます。</p>
                 </div>
                 <a href="./referral-traffic.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
-                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
+                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
                 </a>
             </div>
         </div>
@@ -222,7 +222,7 @@ CARDS
                     <p class="is-size-6">AI 駆動型検索環境で所有コンテンツの URL のパフォーマンスを可視化します。</p>
                 </div>
                 <a href="./url-inspector.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
-                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
+                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
                 </a>
             </div>
         </div>
@@ -245,7 +245,7 @@ CARDS
                     <p class="is-size-6">AI を活用した検索プラットフォームをまたいでブランドの可視性と引用パフォーマンスを向上させる実用的なインサイトを明らかにし、優先順位を付けます。</p>
                 </div>
                 <a href="./opportunities-overview.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
-                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
+                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
                 </a>
             </div>
         </div>
@@ -268,7 +268,7 @@ CARDS
                     <p class="is-size-6">同僚を共有ワークスペースに招待することで、部門横断的なチームワークを実現できます。</p>
                 </div>
                 <a href="./collaboration.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
-                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
+                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
                 </a>
             </div>
         </div>
@@ -291,7 +291,7 @@ CARDS
                     <p class="is-size-6">Adobe Brand Visibilityでブランドを管理し、CDNと統合を設定できます。</p>
                 </div>
                 <a href="./customer-configuration.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
-                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
+                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
                 </a>
             </div>
         </div>

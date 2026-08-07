@@ -1,19 +1,19 @@
 ---
-user-guide-title: Adobe Brand Visibility
-breadcrumb-title: Adobe Brand Visibility
+user-guide-title: アドビブランドの可視性
+breadcrumb-title: アドビブランドの可視性
 user-guide-description: Adobe Brand Visibilityでブランドを向上。 言及を追跡し、インサイトを明らかにし、AI 駆動型の検索を活用できます。 可視性を制御して、今すぐ最適化を開始しましょう。
-nudge: all
-source-git-commit: be14d1f0be4f41f508899a5a91d0ccdf88ddef8b
+nudge: purple
+source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
 workflow-type: tm+mt
 source-wordcount: '211'
-ht-degree: 64%
+ht-degree: 70%
 
 ---
 
 
-# Adobe Brand Visibility {#using}
+# アドビブランドの可視性 {#using}
 
-+ [Adobe Brand Visibility](/help/home.md)
++ [アドビブランドの可視性](/help/home.md)
 + Adobe Brand Visibility Essentials{#essentials}
   + [Adobe Brand Visibilityの新機能](/help/overview/whats-new.md)
   + [Adobe Brand Visibilityの概要](/help/overview/overview.md)

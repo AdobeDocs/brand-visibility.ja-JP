@@ -21,10 +21,10 @@ topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: c23d1a55ec58a9285d12d39d362610c2a13e72d3
+source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
 workflow-type: tm+mt
-source-wordcount: 822
-ht-degree: 80%
+source-wordcount: 843
+ht-degree: 84%
 
 ---
 
@@ -37,9 +37,9 @@ ht-degree: 80%
 
 この機能にアクセスするには：
 
-- 有料のお客様は、**Adobe LLM Optimizer Users** IMS Product Profileにアクセスできる必要があります。アクセスをリクエストするには、組織の管理者にお問い合わせください。
+- 有料のお客様は、**Adobe LLM Optimizer ユーザー** IMS 製品プロファイルへのアクセス権が必要です。 アクセス権をリクエストするには、組織の管理者にお問い合わせください。
   ![製品プロファイルにユーザーを追加](/help/assets/optimize-at-edge/cs-fastly-user-product-profiles.png)
-- 体験版のお客様は、**LMO Admin** IMS グループに参加している必要があります。グループが存在しない場合は、組織の管理者がグループを作成して追加できます。
+- 体験版のユーザーは、**LLMO 管理者** IMS グループに参加している必要があります。 グループが存在しない場合は、組織の管理者がグループを作成して追加できます。
   ![LLMO 管理者 IMS グループを作成](/help/assets/optimize-at-edge/cs-fastly-create-ims-group.png)
 
 >[!NOTE]

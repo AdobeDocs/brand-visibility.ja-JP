@@ -20,10 +20,10 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
   - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
-source-git-commit: 55d7496358dc4a51cd65480ba22b893fdfd99635
+source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
 workflow-type: tm+mt
-source-wordcount: 3954
-ht-degree: 49%
+source-wordcount: 3966
+ht-degree: 50%
 
 ---
 
@@ -235,7 +235,7 @@ Google Search Console アカウントを LLM Optimizer と統合すると、Sear
 1. 「Google Search Console」タブで、Search Console から取得したトピックとプロンプトのリストを確認します。
    ![プロンプトリスト](/help/dashboards/assets/prompts-list.png)
 1. 目的のトピック／プロンプトカテゴリをクリックして、リストを展開します。
-1. リストからプロンプトを追加するには、**追加** ボタンを使用します。**すべて追加**&#x200B;を使用して、プロンプトとカテゴリを一括追加することもできます。
+1. 「**追加**」ボタンを使用して、リストからプロンプトを追加します。 また、「**すべて追加**」を使用すると、プロンプトとカテゴリを一括で追加することもできます。
    ![プロンプトを追加](/help/dashboards/assets/add-prompts.png)
 1. 選択が完了したら、通知メッセージの「**保存**」をクリックします。
 
