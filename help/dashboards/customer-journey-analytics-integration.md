@@ -58,7 +58,7 @@ Adobe Developer Console プロジェクトを作成する、サーバー間の�
 
 1. 提案された&#x200B;**データビュー**&#x200B;を確認します。 Adobe Brand Visibilityでは、可能な限り、推奨されるデータビューが事前に選択されます。別のデータビューを選択することもできます。
 
-   CJA接続でグループ化された![ データビューピッカー](/help/dashboards/assets/brands-management-cja-select-data-view.png)
+   CJA接続でグループ化された![&#x200B; データビューピッカー](/help/dashboards/assets/brands-management-cja-select-data-view.png)
 
 1. 提案された&#x200B;**フィールドマッピング**&#x200B;を確認します。 CJA コンポーネント IDはデータビューによって異なるため、Adobe Brand Visibilityは選択したデータビューのディメンションと指標をBusiness Impactで使用されるフィールドにマッピングします。 必要なすべてのマッピングを確認します。
 
@@ -66,7 +66,7 @@ Adobe Developer Console プロジェクトを作成する、サーバー間の�
    * 必要な指標：**ページビュー**、**訪問**、**訪問者**。
    * 必要に応じて、収益、注文、単位、カート、チェックアウト、滞在時間、エントリ、離脱、バウンスなど、データビューで使用可能な追加フィールドを含めます。
 
-   ![ ビジネス影響フィールドとCJA コンポーネント間の必須フィールドマッピング ](/help/dashboards/assets/brands-management-cja-review-required-mapping.png)
+   ![&#x200B; ビジネス影響フィールドとCJA コンポーネント間の必須フィールドマッピング &#x200B;](/help/dashboards/assets/brands-management-cja-review-required-mapping.png)
 
 1. 「**保存して有効にする**」を選択します。 保存後、設定に&#x200B;**Connected** ステータスが表示されます。 「**リファラルトラフィックダッシュボード**」を選択して、**リファラルトラフィック/ ビジネスインパクト**&#x200B;に戻ります。
 
@@ -185,7 +185,7 @@ Q：提案されたフィールドマッピングを変更できますか？
 
 Q：どのようなデータが収集または保存されますか？
 
-上記の[取り込まれたデータ ](#data-ingested)を参照してください。 Adobe Brand Visibilityは、設定中に選択したディメンションと指標に関するCJA レポートの集計結果を取得します。この統合では、生のイベントレベルの行はリクエストされません。
+上記の[取り込まれたデータ &#x200B;](#data-ingested)を参照してください。 Adobe Brand Visibilityは、設定中に選択したディメンションと指標に関するCJA レポートの集計結果を取得します。この統合では、生のイベントレベルの行はリクエストされません。
 
 Q: ユーザーIDは取り込まれますか？
 
