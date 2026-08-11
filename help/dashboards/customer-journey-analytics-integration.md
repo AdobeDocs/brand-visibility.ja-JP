@@ -2,9 +2,9 @@
 title: Customer Journey Analyticsとの連携
 description: Customer Journey Analytics（CJA）とAdobe Brand Visibilityを連携して、AIを活用してサイトの発見、エンゲージメント、ビジネス成果を測定する方法を、リファラルトラフィックダッシュボードで説明します。
 feature: Referral Traffic
-source-git-commit: 5ea9619702cb802a84c74e990990fa03b545e9d9
+source-git-commit: 5fbf99d1003739eb239cd7ad725c858ba5d7c853
 workflow-type: tm+mt
-source-wordcount: '1525'
+source-wordcount: '1534'
 ht-degree: 9%
 
 ---
@@ -54,9 +54,11 @@ Adobe Developer Console プロジェクトを作成する、サーバー間の�
 
 1. プロンプトが表示されたら、「**ログイン**」を選択し、サイトのIMS組織内のCJA アクセス権を持つAdobe IDで認証してから、「**接続**」を選択します。 Adobe Brand Visibilityは、既存のAdobe アクセスを通じて利用可能なCJA データビューを検出し、そのデータが利用可能になるとCJA接続でグループ化します。
 
+   ![Connect ボタンを使用したCustomer Journey Analyticsの接続手順](/help/dashboards/assets/brands-management-cja-connect.png)
+
 1. 提案された&#x200B;**データビュー**&#x200B;を確認します。 Adobe Brand Visibilityでは、可能な限り、推奨されるデータビューが事前に選択されます。別のデータビューを選択することもできます。
 
-   CJA接続でグループ化された![&#x200B; データビューピッカー](/help/dashboards/assets/brands-management-cja-select-data-view.png)
+   CJA接続でグループ化された![ データビューピッカー](/help/dashboards/assets/brands-management-cja-select-data-view.png)
 
 1. 提案された&#x200B;**フィールドマッピング**&#x200B;を確認します。 CJA コンポーネント IDはデータビューによって異なるため、Adobe Brand Visibilityは選択したデータビューのディメンションと指標をBusiness Impactで使用されるフィールドにマッピングします。 必要なすべてのマッピングを確認します。
 
@@ -64,7 +66,7 @@ Adobe Developer Console プロジェクトを作成する、サーバー間の�
    * 必要な指標：**ページビュー**、**訪問**、**訪問者**。
    * 必要に応じて、収益、注文、単位、カート、チェックアウト、滞在時間、エントリ、離脱、バウンスなど、データビューで使用可能な追加フィールドを含めます。
 
-   ![&#x200B; ビジネス影響フィールドとCJA コンポーネント間の必須フィールドマッピング &#x200B;](/help/dashboards/assets/brands-management-cja-review-required-mapping.png)
+   ![ ビジネス影響フィールドとCJA コンポーネント間の必須フィールドマッピング ](/help/dashboards/assets/brands-management-cja-review-required-mapping.png)
 
 1. 「**保存して有効にする**」を選択します。 保存後、設定に&#x200B;**Connected** ステータスが表示されます。 「**リファラルトラフィックダッシュボード**」を選択して、**リファラルトラフィック/ ビジネスインパクト**&#x200B;に戻ります。
 
@@ -183,7 +185,7 @@ Q：提案されたフィールドマッピングを変更できますか？
 
 Q：どのようなデータが収集または保存されますか？
 
-上記の[取り込まれたデータ &#x200B;](#data-ingested)を参照してください。 Adobe Brand Visibilityは、設定中に選択したディメンションと指標に関するCJA レポートの集計結果を取得します。この統合では、生のイベントレベルの行はリクエストされません。
+上記の[取り込まれたデータ ](#data-ingested)を参照してください。 Adobe Brand Visibilityは、設定中に選択したディメンションと指標に関するCJA レポートの集計結果を取得します。この統合では、生のイベントレベルの行はリクエストされません。
 
 Q: ユーザーIDは取り込まれますか？
 
