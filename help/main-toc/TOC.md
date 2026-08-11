@@ -3,10 +3,10 @@ user-guide-title: アドビブランドの可視性
 breadcrumb-title: アドビブランドの可視性
 user-guide-description: Adobe Brand Visibilityでブランドを向上。 言及を追跡し、インサイトを明らかにし、AI 駆動型の検索を活用できます。 可視性を制御して、今すぐ最適化を開始しましょう。
 nudge: purple
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 3877e274f257e284b62a9623202f0d5b3d5cf059
 workflow-type: tm+mt
-source-wordcount: '211'
-ht-degree: 70%
+source-wordcount: '215'
+ht-degree: 80%
 
 ---
 
@@ -37,17 +37,17 @@ ht-degree: 70%
     + [エージェントトラフィックエラー](/help/dashboards/opportunities/agentic-traffic-errors.md)
     + [robots.txt によってブロックされたトラフィック](/help/dashboards/opportunities/traffic-blocked-by-robots.md)
     + [コンテンツの可視性を回復](/help/dashboards/opportunities/recover-content-visibility.md)
-    + [LLMに適した要約の追加](/help/dashboards/opportunities/add-llm-friendly-summaries.md)
+    + [LLM に対応した概要を追加](/help/dashboards/opportunities/add-llm-friendly-summaries.md)
     + [関連する FAQ の追加](/help/dashboards/opportunities/add-relevant-faqs.md)
-    + [マルチメディア文字起こしサマリーの追加](/help/dashboards/opportunities/add-multimedia-transcript-summaries.md)
-    + [目次を追加](/help/dashboards/opportunities/add-table-of-contents.md)
+    + [マルチメディアトランスクリプト要約の追加](/help/dashboards/opportunities/add-multimedia-transcript-summaries.md)
+    + [目次の追加](/help/dashboards/opportunities/add-table-of-contents.md)
     + [複雑なコンテンツの簡素化](/help/dashboards/opportunities/simplify-complex-content.md)
     + [Wikipedia 分析](/help/dashboards/opportunities/wikipedia-analysis.md)
     + [YouTube のセンチメント分析](/help/dashboards/opportunities/youtube-sentiment-analysis.md)
     + [Reddit のセンチメント分析](/help/dashboards/opportunities/reddit-sentiment-analysis.md)
     + [引用されたセンチメント分析](/help/dashboards/opportunities/cited-sentiment-analysis.md)
-    + [商品カタログを拡充](/help/dashboards/opportunities/enrich-product-catalog.md)
-    + [製品詳細ページの充実](/help/dashboards/opportunities/enrich-product-detail-pages.md)
+    + [商品カタログを強化](/help/dashboards/opportunities/enrich-product-catalog.md)
+    + [製品詳細ページのエンリッチメント](/help/dashboards/opportunities/enrich-product-detail-pages.md)
   + [ブランド管理](/help/dashboards/brands-management.md)
   + [顧客設定](/help/dashboards/customer-configuration.md)
   + [コラボレーション](/help/dashboards/collaboration.md)
@@ -69,12 +69,13 @@ ht-degree: 70%
     + [Akamai（BYOCDN）](/help/dashboards/optimize-at-edge/akamai-byocdn.md)
     + [Cloudflare（BYOCDN）](/help/dashboards/optimize-at-edge/cloudflare-byocdn.md)
     + [CloudFront（BYOCDN）](/help/dashboards/optimize-at-edge/cloudfront-byocdn.md)
-    + [Azure正面玄関（BYOCDN）](/help/dashboards/optimize-at-edge/azure-front-door-byocdn.md)
+    + [Azure Front Door（BYOCDN）](/help/dashboards/optimize-at-edge/azure-front-door-byocdn.md)
     + [Apache HTTP サーバー](/help/dashboards/optimize-at-edge/apache-http-server.md)
   + [影響測定エンジン](/help/dashboards/opportunities/impact-measurement-engine.md)
   + [アクセス制御](/help/dashboards/access-control.md)
   + [Adobe Analytics との統合](/help/dashboards/adobe-analytics-integration.md)
-  + [Google Analyticsとの連携](/help/dashboards/google-analytics-integration.md)
+  + [Google Analytics との統合](/help/dashboards/google-analytics-integration.md)
+  + [Customer Journey Analyticsとの連携](/help/dashboards/customer-journey-analytics-integration.md)
   + [Semrushの候補](/help/dashboards/semrush-suggestions.md)
   + [引用試行](/help/dashboards/citation-attempt.md)
   + [合成ペルソナ](/help/dashboards/synthetic-personas.md)
