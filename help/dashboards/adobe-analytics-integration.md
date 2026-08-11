@@ -4,23 +4,15 @@ description: Adobe AnalyticsとAdobe Brand Visibilityを連携して、AIを活�
 feature: Referral Traffic
 autotag-review: '2026-07-15T16:46:49.693Z'
 TQID: 'https://experienceleague.adobe.com/H0p8HV2bf1KuKYqF1ByAF2BpGlb4YScsWDQU5mMkTRY'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-subfeature_v2:
-  - id: e69d5a42-0217-4ca5-9396-a9a826a170da
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72
+subfeature_v2: id: e69d5a42-0217-4ca5-9396-a9a826a170da
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: c2be0313-b3ae-45e0-b454-d20bf54b23f2id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+source-git-commit: 080ca6ca28d213a151ce524f7fb4056ea0e57c9e
 workflow-type: tm+mt
-source-wordcount: 958
-ht-degree: 64%
+source-wordcount: 1175
+ht-degree: 43%
 
 ---
 
@@ -47,6 +39,15 @@ Adobe Brand Visibilityは、分析データとAIの可視化インサイトを�
 
 接続フローは、[リファラルトラフィック](/help/dashboards/referral-traffic.md)ダッシュボードから次のように開始されます。
 
+### 開始する前に {#before-you-start}
+
+* Adobe Analyticsとの連携には、有料のAdobe Brand Visibility オファーが必要です。
+* 設定しているサイトと同じIMS組織内のAdobe AnalyticsにアクセスできるAdobe アカウントでログインします。
+* Adobe Analytics製品へのアクセスには、接続するレポートスイートを含める必要があります。
+* Adobe Brand Visibilityで設定を管理するには、権限が必要です。
+
+Adobe Developer Console プロジェクトを作成したり、テクニカルアカウント、クライアント ID、またはクライアントシークレットを指定したりする必要はありません。 Adobe Brand Visibilityでは、既存のAdobe ログインを使用して、既にアクセスできるAdobe Analytics会社とレポートスイートを見つけます。
+
 1. [リファラルトラフィック](/help/dashboards/referral-traffic.md)ダッシュボードを開きます。 デフォルトのビューは&#x200B;**トラフィックインサイト**&#x200B;です。
 
 1. 「**ビジネスへの影響**」タブを選択します。 Analytics プロバイダーが接続されていない場合は、**ビジネスへの影響を確認に接続**&#x200B;というバナーが **Analytics に接続**&#x200B;と共に表示されます。
@@ -57,22 +58,33 @@ Adobe Brand Visibilityは、分析データとAIの可視化インサイトを�
 
    ![Adobe Analytics、Google Analytics 4およびCustomer Journey Analyticsを含むBrands ManagementのAnalytics Provider ピッカー](/help/dashboards/assets/brands-management-analytics-provider-picker.png)
 
-1. **資格情報**&#x200B;で、**クライアント ID** と&#x200B;**クライアント秘密鍵**&#x200B;を入力し、「**検証して続行**」を選択します。 次の点に注意してください。
+1. 「**Adobe Analyticsと接続**」を選択します。 プロンプトが表示されたら、サイトのIMS組織およびAdobe Analytics レポートスイートにアクセスできるAdobe アカウントでログインします。
 
-   * **検証して続行**&#x200B;は、両方のフィールドが入力された場合にのみ使用できます。
-   * 検証が成功すると、レポートスイートが読み込まれます。
-   * 必要なレポートスイートに対するアクセス権を持つ[テクニカルアカウント](https://developer.adobe.com/developer-console/docs/guides/authentication/ServerToServerAuthentication/)の&#x200B;**クライアント ID** と&#x200B;**クライアント秘密鍵**&#x200B;を使用します。
+   ![Adobe Analyticsへの接続ステップと「Adobe Analyticsに接続」ボタン ](/help/dashboards/assets/brands-management-analytics-connect.png)
 
-1. **設定**&#x200B;の下で、「**レポートスイート**」を選択します。
+1. アカウントを通じて複数のAdobe Analytics会社を利用できる場合は、必要なレポートスイートを所有する会社を選択し、**続行**&#x200B;を選択します。 対象となる企業が1社しかない場合、Adobe Brand Visibilityはこの手順をスキップします。
 
-   レポートスイートを選択すると、Adobe Brand Visibilityはそのスイートで使用可能な&#x200B;**ページ URL Dimension**&#x200B;のオプションを読み込みます。
+   ![使用可能な企業を表示するAdobe Analyticsの会社選択](/help/dashboards/assets/brands-management-analytics-choose-company.png)
 
-1. 「**ページ URL ディメンション**」（スイート固有のディメンションリスト）を選択し、「**保存して有効にする**」を選択します。
+1. **レポートスイート**&#x200B;と&#x200B;**ページ URL Dimension**&#x200B;を提案を確認し、**保存して有効**&#x200B;を選択します。 次の点に注意してください。
 
-   * レポートスイートが選択され、ディメンションが読み込まれるまで、**ページ URL ディメンション**&#x200B;は無効のままです。
-   * **保存して有効にする**&#x200B;は、ページ URL ディメンションを選択した後にのみ使用できます。
+   * Adobe Brand Visibilityでは、可能な限り推奨値を事前に選択します。どちらの選択範囲も変更できます。
+   * 標準の&#x200B;**ページ** ディメンションがデフォルトとして使用できます。
+   * 別のレポートスイートを選択した場合、Adobe Brand Visibilityはそのスイートで使用可能なページディメンションオプションを読み込みます。
 
-1. 保存後、設定には&#x200B;**接続済み**&#x200B;ステータスが表示されます。 **リファラルトラフィックダッシュボードに移動**&#x200B;を使用すると、リファラルトラフィックダッシュボードに戻ることができます。 「**ビジネスへの影響**」タブの&#x200B;**リファラルトラフィック**&#x200B;では、ステータスが **Adobe Analytics に接続済み**&#x200B;と表示されます。
+   ![保存と有効化](/help/dashboards/assets/brands-management-analytics-review-settings.png)を使用したレポートスイートとページ URL ディメンションのレビュー画面
+
+1. 保存後、設定に&#x200B;**Connected** ステータスが表示されます。 **リファラルトラフィックダッシュボードに移動**&#x200B;を使用すると、リファラルトラフィックダッシュボードに戻ることができます。 「**ビジネスへの影響**」タブの&#x200B;**リファラルトラフィック**&#x200B;では、ステータスが **Adobe Analytics に接続済み**&#x200B;と表示されます。
+
+   ![接続済みステータス、レポートスイート、ページ URL ディメンションを表示するAdobe Analytics設定](/help/dashboards/assets/brands-management-analytics-connected.png)
+
+### 会社またはレポートスイートがない場合 {#troubleshooting}
+
+接続フローは、サインインユーザーの既存のAdobe Analytics アクセスを反映します。追加のアクセス権は付与されません。
+
+* 正しいAdobe アカウントとIMS組織でログインしていることを確認します。
+* Adobe Analyticsの製品管理者またはシステム管理者に、製品の割り当て、製品プロファイルの権限、レポートスイートへのアクセス権の確認を依頼します。
+* アクセスの変更が完了したら、ログアウトして必要に応じて再度ログインし、**Adobe Analyticsとつながる**&#x200B;をもう一度選択します。
 
 ### 接続後 {#after-connect}
 
@@ -89,7 +101,7 @@ AIによる可視化は、ストーリーの一部にすぎません。 最適�
 
 このビデオでは、Adobe Brand VisibilityとAdobe Analyticsを組み合わせた&#x200B;**ビジネス インパクト** ビューを紹介します。このビューでは、AIが参照したトラフィックがどのようにエンゲージメント、コンバージョン、収益に変換されるのかを示し、AI プレゼンスの真の価値を測定するのに役立ちます。
 
->[!VIDEO](https://video.tv.adobe.com/v/3492506/?captions=jpn&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3492503/?learn=on){transcript=true}
 
 ## 仕組み {#how-it-works}
 
@@ -149,7 +161,7 @@ Q：Adobe Analytics との統合は、体験版期間中も使用できますか
 
 Q：収集または保存されるデータは何ですか？
 
-上記の[取り込まれたデータ &#x200B;](#data-ingested)の章を参照してください。 Adobe Brand Visibilityは、生のヒットレベルのデータではなく、自社が承認したAdobe Analytics APIから集約された指標で動作します。
+上記の[取り込まれたデータ ](#data-ingested)の章を参照してください。 Adobe Brand Visibilityは、生のヒットレベルのデータではなく、自社が承認したAdobe Analytics APIから集約された指標で動作します。
 
 Q：データはどのように取り込まれますか？
 
