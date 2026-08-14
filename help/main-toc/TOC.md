@@ -3,10 +3,10 @@ user-guide-title: アドビブランドの可視性
 breadcrumb-title: アドビブランドの可視性
 user-guide-description: Adobe Brand Visibilityでブランドを向上。 言及を追跡し、インサイトを明らかにし、AI 駆動型の検索を活用できます。 可視性を制御して、今すぐ最適化を開始しましょう。
 nudge: purple
-source-git-commit: 3877e274f257e284b62a9623202f0d5b3d5cf059
+source-git-commit: 6f72440ff8c4c8773e9e5fb7e9af044f63e898eb
 workflow-type: tm+mt
-source-wordcount: '215'
-ht-degree: 80%
+source-wordcount: '221'
+ht-degree: 78%
 
 ---
 
@@ -79,3 +79,5 @@ ht-degree: 80%
   + [Semrushの候補](/help/dashboards/semrush-suggestions.md)
   + [引用試行](/help/dashboards/citation-attempt.md)
   + [合成ペルソナ](/help/dashboards/synthetic-personas.md)
++ {hide-from-toc}[非表示の使用v1](hidden-use-v1.md)
++ {hide-from-toc}[非表示の使用v2](hidden-use-v2.md)
