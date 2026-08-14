@@ -1,5 +1,5 @@
 ---
-source-git-commit: 66f8e4ab4959905042692ca9a89a2e223e52f6b8
+source-git-commit: 8f1c777d176e7d30de2dbcb81773c45842e29bed
 workflow-type: tm+mt
 source-wordcount: '521'
 ht-degree: 0%
@@ -62,4 +62,3 @@ Adobe Experience Cloud ソリューションの製品チームのテクニカル
 
 * **作成者に変更が送信されました**：保留中のプルリクエストが作成者に通知されました。
 * **結合準備完了**: プルリクエストレビューチームによるレビューの準備完了です。
-
