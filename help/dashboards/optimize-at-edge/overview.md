@@ -125,7 +125,7 @@ IT／CDN チームの要件：
 
 [AI コンテンツの可視性チェッカー](https://chromewebstore.google.com/detail/ai-content-visibility-che/jbjngahjjdgonbeinjlepfamjdmdcbcc) ブラウザー拡張機能は、LLM が web ページのコンテンツにどの程度にアクセスでき、どの部分が非表示になっているかを示します。 無料のスタンドアロン診断ツールとして設計され、製品ライセンスや設定は必要ありません。
 
-シングルクリックで、任意のサイトの機械による読みやすさを評価できます。 AI エージェントと人間のユーザーが表示する内容を並べて比較し、Adobe Brand Visibilityを使用してどの程度のコンテンツを復元できるかを見積もることができます。 詳しくは、[AI は web サイトを読み取れるか](https://business.adobe.com/blog/introducing-the-llm-optimizer-chrome-extension) ページを参照してください。
+シングルクリックで、任意のサイトの機械による読みやすさを評価できます。 AI エージェントと人間のユーザーが表示する内容を並べて比較し、Adobe Brand Visibilityを使用してどの程度のコンテンツを復元できるかを見積もることができます。 詳しくは、[AI は web サイトを読み取れるか](https://business.adobe.com/jp/blog/introducing-the-llm-optimizer-chrome-extension) ページを参照してください。
 
 ## オポチュニティの詳細
 
