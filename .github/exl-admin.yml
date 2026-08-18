@@ -1,3 +1,4 @@
 version: 1
 type: article
+edsBulkChunkSize: 10
 metadata:
