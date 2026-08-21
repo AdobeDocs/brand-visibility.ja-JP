@@ -5,18 +5,14 @@ feature: Onboarding
 jira: KT-22200
 autotag-review: '2026-07-30T20:08:00.803Z'
 TQID: 'https://experienceleague.adobe.com/6U9z42S6oCyMI3Jg8rgUGmpbTxgaOw10jAe7HyaC9l8'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
 usetq: true
-feature_v2:
-  - id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-source-git-commit: 6fc2735b94b4240b5e797fb5b154a55d7b1b2a67
+feature_v2: id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+source-git-commit: 996d3f49558b5955667946722be051805039634f
 workflow-type: tm+mt
-source-wordcount: 553
-ht-degree: 0%
+source-wordcount: 459
+ht-degree: 1%
 
 ---
 
@@ -25,7 +21,7 @@ ht-degree: 0%
 
 LLM OptimizerがAdobe Brand Visibilityへと進化し、Adobeの最適化機能とSemrushの市場インテリジェンスを単一のワークフローで組み合わせた方法をご覧ください。 今日の顧客は、AIによる可視性のギャップがある場所から、機会の優先順位付けや最適化の展開まで、シームレスに移動してブランドの可視性を向上させることができます。
 
->[!VIDEO](https://video.tv.adobe.com/v/3496516/?captions=jpn&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3496515/?learn=on){transcript=true}
 
 ## よくある質問
 
@@ -55,9 +51,11 @@ LLM OptimizerからAdobe Brand Visibilityへの移行に関する最も一般的
 
 はい、おそらく違います。 シェアオブボイスは、検索の需要とランキングの順位にもとづいて可視性を反映します。これは、単純なメンションシェアよりもトラフィックを重視した指標です。
 
-### 言及数や被引用数は異なりますか？
+<!--
+### Do my mentions or citation counts look different?
 
-はい、おそらくもっと高いです。 強化されたエクスペリエンスでは、メンションと引用という2つの新しい指標が導入されます。この指標には、AIが生成したレスポンス内でのブランドまたはweb サイトのあらゆる出現が、出現したかどうかに関係なくカウントされます。 既存のブランド言及と引用の指標の名前が「メンションを含む回答」と「引用を含む回答」に変更され、以前と同じ手法を引き続き使用できます。各回答は1回カウントされます。 過去のデータと最も近い比較をおこなうには、名前が変更された指標を使用し、直接比較するのではなく、全体的なトレンドに焦点を当てます。
+No. Your existing Brand Mentions metric is now called Mentions, and your existing Citations metric keeps its name. Both continue to use the same methodology as before - each response is counted once if your brand is mentioned or your website is cited.
+-->
 
 ### 既存の商談で何か変わることはありますか？
 
