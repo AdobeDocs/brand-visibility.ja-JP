@@ -20,10 +20,10 @@ topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
 workflow-type: tm+mt
 source-wordcount: 1706
-ht-degree: 75%
+ht-degree: 79%
 
 ---
 
@@ -34,7 +34,7 @@ ht-degree: 75%
 
 **前提条件**
 
-Cloudflare Workerのルーティングルールを設定する前に、次のことを確認してください。
+Cloudflare ワーカールーティングルールを設定する前に、以下を確認します。
 
 * ドメインでワーカーが有効になっている Cloudflare アカウント。
 * Cloudflare のドメイン DNS 設定へのアクセス権。
@@ -90,7 +90,7 @@ EdgeでCloudflare for Optimizeを設定するには、次の2つの方法があ�
 
 >[!NOTE]
 >
->ガイド付き設定は、対象アカウントの早期アクセス機能として利用できます。 オンボーディングに関するサポートについては、Adobeのアカウントチームにお問い合わせいただくか、[llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com)まで電子メールでお問い合わせください。
+>ガイド付き設定は、対象アカウントの早期アクセス機能として利用できます。 オンボーディングに関するサポートについては、Adobeのアカウントチームにお問い合わせいただくか、[abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com)まで電子メールでお問い合わせください。
 
 ## オプション 2：手動設定
 
@@ -108,7 +108,7 @@ EdgeでCloudflare for Optimizeを設定するには、次の2つの方法があ�
 
 ### 手順2：ワーカーコードの追加
 
-ワーカーを作成したら、**コードを編集**&#x200B;をクリックし、デフォルトコードを[worker.js](https://github.com/adobe/llmo-code-samples/blob/main/optimize-at-edge/cloudflare/automation/src/worker.js)のコードに置き換えます。 既存のCloudflare Workerがある場合は、コードを完全に置き換えるのではなく、既存のワーカーコードと結合します。
+ワーカーを作成したら、「**コードを編集**」をクリックし、デフォルトのコードを [worker.js](https://github.com/adobe/llmo-code-samples/blob/main/optimize-at-edge/cloudflare/automation/src/worker.js) のコードに置き換えます。 既に Cloudflare Worker がある場合は、既存のワーカーコードを、完全に置き換える代わりに、既存のワーカーコードに結合します。
 
 「**保存してデプロイ**」をクリックし、ワーカーを公開します。
 
@@ -261,7 +261,7 @@ const FAILOVER_ON_5XX = false;
 | リクエストが無効なホストで失敗する | `EDGE_OPTIMIZE_TARGET_HOST` にプロトコル（例：`https://`）が含まれています。 | プロトコルなしのドメイン名のみを使用します（例：`https://example.com` ではなく `example.com`）。 |
 | フェイルオーバー中の 530 エラー | Cloudflare がオリジンに接続できないか、フェイルオーバーリクエストに無効なヘッダーがあります。 | フェイルオーバー機能で Edge での最適化ヘッダーが削除されていることを確認します。 オリジンがアクセス可能で、DNS が正しく設定されていることを検証します。 |
 
-## ファイアウォールルールによるEdgeでの最適化を許可する（オプション）
+## ファイアウォールルールで Edge での最適化を許可する（任意）
 
 {{waf-allowlist-setup}}
 

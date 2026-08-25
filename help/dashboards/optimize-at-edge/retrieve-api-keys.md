@@ -17,7 +17,7 @@ topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
 workflow-type: tm+mt
 source-wordcount: 334
 ht-degree: 85%
@@ -50,7 +50,7 @@ CDNを設定する前に、Adobe Brand Visibility UIからEdge Optimize API キ�
    >[!NOTE]
    >ダイアログに、設定が完了していないことが表示される場合があります。 ルーティングが検証されるまでは、この状態が続くことが想定されます。API キーをコピーしておくと、IT チームや CDN チームが設定を完了できます。
 
-上記の手順について不明な点がある場合は、アドビのアカウントチームまたは `llmo-at-edge@adobe.com` にお問い合わせください。
+上記の手順について不明な点がある場合は、アドビのアカウントチームまたは `abv-at-edge@adobe.com` にお問い合わせください。
 
 ## ステージング環境の API キー（オプション）
 
@@ -72,7 +72,7 @@ CDNを設定する前に、Adobe Brand Visibility UIからEdge Optimize API キ�
 
 ステージング環境の API キーを使用して、ステージング環境に同じルーティングルールをデプロイします。
 
-ヘルプが必要な場合は、`llmo-at-edge@adobe.com` にお問い合わせください。
+ヘルプが必要な場合は、`abv-at-edge@adobe.com` にお問い合わせください。
 
 ## 次の手順
 

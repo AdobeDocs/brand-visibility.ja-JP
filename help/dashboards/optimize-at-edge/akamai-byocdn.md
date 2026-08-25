@@ -18,10 +18,10 @@ role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 40b366826935c6b760a6006f5bfce3775664e204
 workflow-type: tm+mt
-source-wordcount: 1170
-ht-degree: 46%
+source-wordcount: 1218
+ht-degree: 61%
 
 ---
 
@@ -32,7 +32,7 @@ ht-degree: 46%
 
 **前提条件**
 
-Akamai プロパティマネージャールールを設定する前に、次のことを確認してください。
+Akamai Property Manager ルールを設定する前に、次の内容を確認します。
 
 * ドメインの Akamai Property Manager へのアクセス権。
 * Adobe Brand Visibility UIから取得したEdge Optimize API キー。 手順について詳しくは、[API キーの取得](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key)を参照してください。
@@ -78,7 +78,7 @@ EdgeでAkamai for Optimizeを設定するには、次の2つの方法があり�
 
 >[!NOTE]
 >
->ガイド付き設定は、対象アカウントの早期アクセス機能として利用できます。 オンボーディングに関するサポートについては、Adobeのアカウントチームにお問い合わせいただくか、[llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com)まで電子メールでお問い合わせください。
+>ガイド付き設定は、対象アカウントの早期アクセス機能として利用できます。 オンボーディングに関するサポートについては、Adobeのアカウントチームにお問い合わせいただくか、[abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com)まで電子メールでお問い合わせください。
 
 ## オプション 2：手動設定
 
@@ -139,7 +139,7 @@ EdgeでAkamai for Optimizeを設定するには、次の2つの方法があり�
 
 ![受信リクエストヘッダーを変更](/help/assets/optimize-at-edge/akamai-step5-request.png)
 
-### ファイアウォールルールによるEdgeでの最適化を許可する（オプション）
+### ファイアウォールルールで Edge での最適化を許可する（任意）
 
 {{waf-allowlist-setup}}
 
@@ -165,44 +165,64 @@ EdgeでAkamai for Optimizeを設定するには、次の2つの方法があり�
 
 ### &#x200B;9. サイト フェールオーバー
 
-サイト フェールオーバー設定には、メインのOptimize at Edge ルーティング ルール内のフェールオーバー動作と、フォールバックが発生したときにレスポンス ヘッダーを追加する兄弟ルールの2つの部分があります。
+サイトフェイルオーバー設定には、フェイルオーバー動作（メインの optimize-at-edge ルーティングルール内で設定）と、個別のフェイルオーバーテストヘッダールールの 2 つの部分かがあります。
 
-#### 9a. サイト フェールオーバー動作の設定
+#### 9a. サイト フェールオーバー動作（メインのエッジで最適化ルーティングルール内）
 
-Edgeのメインの最適化ルーティングルール内で、**Site Failover Behavior**&#x200B;という名前の子ルールを作成します。 **Match Any**&#x200B;に設定し、次の条件を追加します。
+メインの Optimize-at-Edge ルーティングルール内に、**サイトフェイルオーバー動作**&#x200B;という名の子ルールを作成します。 **Match Any** に設定し、次の条件を追加します。
 
-* **応答ステータスコード**&#x200B;は`400` ～ `599`の範囲にあります。
-* **オリジン タイムアウト**&#x200B;は`Yes`です。
+* **応答ステータスコード**&#x200B;は `400` ～ `599` の範囲にあります。
+* **オリジンタイムアウト**&#x200B;は `Yes` です。
+
+サイト フェールオーバー動作と詳細XML スニペットを子ルールに追加します。
+
+>[!IMPORTANT]
+>
+>この手順で使用する XML スニペットには、**詳細**&#x200B;な動作が必要です。 Akamai の一部の環境では、セルフサービス編集に対してこの機能を使用できません。 「**詳細**」オプションが表示されない場合は、Akamai アカウントチームまたは Akamai サポートに連絡して、必要な設定を有効にしてください。
 
 ![サイトフェイルオーバー](/help/assets/optimize-at-edge/akamai-step9-failover.png)
 
-![&#x200B; サイト フェールオーバー動作の設定](/help/assets/optimize-at-edge/akamai-step9-failover-settings.png)
+高度な XML を通じて、リクエストヘッダー `x-edgeoptimize-request` に値 `fo` を追加します。
 
-#### 9b. フェールオーバー応答ヘッダールールの設定
+```
+<forward:availability.fail-action2>
+<add-header>
+<status>on</status>
+<name>x-edgeoptimize-request</name>
+<value>fo</value>
+</add-header>
+</forward:availability.fail-action2>
+```
+
+![フェイルオーバー動作](/help/assets/optimize-at-edge/akamai-step9-failover-behaviors.png)
+
+#### 9b. フェールオーバーテストヘッダールール（兄弟ルール）
 
 >[!IMPORTANT]
 >
 >**EdgeOptimize フェイルオーバー - テストヘッダー**&#x200B;ルールを、ルーティングルールの&#x200B;**兄弟**&#x200B;として（同じレベルで）作成します。ルーティングルールの内部にネスト&#x200B;**しない**&#x200B;でください。 Akamai Property Manager のルールツリーでは、階層は次のようになります。
 >
 >```
->▼ Optimize at Edge                         ← parent rule group
->   ▼ Optimize at Edge Routing               ← routing child
->       Site Failover Behavior                 ← nested child
->   EdgeOptimize Failover - Test Header      ← sibling of routing child
+>▼ Optimize at Edge                          ← parent rule
+>   ▼ Optimize at Edge Routing                ← routing rule
+>           Site Failover Behavior                ← child of the routing rule
+>   EdgeOptimize Failover - Test Header       ← sibling of the routing rule
 >```
 >
->兄弟ルールは、Akamaiが元のホスト名に対して失敗したリクエストを再作成したときに評価されます。 ルーティングルールのAPI キー条件により、そのリクエストがEdge Optimizeに再度送信されるのを防ぐことができます。
+>これにより、フェイルオーバーテストヘッダールールが、1 つだけでなく、**すべて**&#x200B;のルーティングルールに対して評価されることが確保されます。
 >
 >また、**Edge での最適化ルーティング**&#x200B;ルールが、同じリクエストのオリジン、キャッシュ動作、キャッシュ ID を変更する後続の一致ルールにより上書きされないことも確保されます。 別の一致ルールにより、これらの動作がリセットされた場合、Edge での最適化ルーティングまたはキャッシュが期待どおりに機能しないことがあります。
 
-![&#x200B; フェールオーバー応答ヘッダールールを設定](/help/assets/optimize-at-edge/akamai-step9-failover-header.png)
+リクエストヘッダーの `x-edgeoptimize-request` の値が `fo` の場合、送信応答ヘッダーの `x-edgeoptimize-fo` を `true` に設定します。
 
-サイトフェールオーバーは、Edge Optimizeがエラーを返したりタイムアウトしたりした場合、訪問者がサイトの通常の応答を引き続き受け取るように、元のホスト名のリクエストをAkamaiが再作成します。
+![フェイルオーバールール](/help/assets/optimize-at-edge/akamai-step9-failover-rules.png)
+
+サイトフェイルオーバーにより、Edge での最適化が `4XX` または `5XX` エラーを返した場合、リクエストは自動的にデフォルトのオリジンにルーティングされるので、エンドユーザーは応答を引き続き受信できます。
 
 | シナリオ | 動作 |
 | --- | --- |
-| Edge での最適化で `2XX` または `3XX` が返される | 最適化された応答が提供されます。 `x-edgeoptimize-request-id`が存在します。 |
-| Edge Optimizeが`4XX`～`5XX`を返すか、オリジンがタイムアウトします | リクエストは、元のホスト名に対して再作成されます。 応答に`x-edgeoptimize-fo: true`が含まれています。 |
+| Edge での最適化で `2XX` が返される | 最適化された応答がクライアントに提供されます。 |
+| Edge での最適化で `4XX` または `5XX` が返される | リクエストがデフォルトのオリジンにルーティングされます。 |
 
 ## 設定の検証
 
