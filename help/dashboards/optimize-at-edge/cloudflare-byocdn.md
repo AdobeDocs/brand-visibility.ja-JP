@@ -4,26 +4,15 @@ description: Adobe Brand VisibilityのEdgeでCloudflare BYOCDN for Optimizeを�
 feature: Opportunities
 autotag-review: '2026-07-15T17:46:02.378Z'
 TQID: 'https://experienceleague.adobe.com/ZgOX0yC8qyb13Y7YNCg3Y1A6Q3TSk9-mUQ8gthzQvLM'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e0828736-236a-487b-a478-5a635455eadc
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: c1579802-ddd4-4214-8a91-97b2066abe11
-  - id: d095671a-1355-40aa-8b5f-06c33c68080b
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e0828736-236a-487b-a478-5a635455eadcid: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: c1579802-ddd4-4214-8a91-97b2066abe11id: d095671a-1355-40aa-8b5f-06c33c68080bid: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
 workflow-type: tm+mt
 source-wordcount: 1706
-ht-degree: 75%
+ht-degree: 79%
 
 ---
 
@@ -34,7 +23,7 @@ ht-degree: 75%
 
 **前提条件**
 
-Cloudflare Workerのルーティングルールを設定する前に、次のことを確認してください。
+Cloudflare ワーカールーティングルールを設定する前に、以下を確認します。
 
 * ドメインでワーカーが有効になっている Cloudflare アカウント。
 * Cloudflare のドメイン DNS 設定へのアクセス権。
@@ -75,7 +64,7 @@ EdgeでCloudflare for Optimizeを設定するには、次の2つの方法があ�
 * [**オプション 1: Adobe Brand Visibilityでのガイド付き設定（推奨）**](#option-1-guided-setup-in-adobe-brand-visibility) — Adobe Brand Visibilityを使用してワーカーをデプロイし、ルートを追加し、設定を検証します。
 * [**オプション 2：手動セットアップ**](#option-2-manual-setup) — ワーカーを自分で作成および設定するための手順を説明します。 このオプションは、既にドメインのCloudflare Workerがあり、Edge Optimize コードをそのドメインにマージする必要がある場合、またはデプロイメントを完全に制御したい場合に使用します。
 
-手動で設定するには、Workerをドメインに手動でリンクする必要があります。 「[&#x200B; ドメインへのルートの追加](#add-a-route-to-your-domain)」を参照してください。
+手動で設定するには、Workerをドメインに手動でリンクする必要があります。 「[ ドメインへのルートの追加](#add-a-route-to-your-domain)」を参照してください。
 
 ## 選択肢1:Adobe Brand Visibilityでのガイド付き設定
 
@@ -86,11 +75,11 @@ EdgeでCloudflare for Optimizeを設定するには、次の2つの方法があ�
 5. サイトのCloudflare ゾーンを選択します。 ターゲットホスト名にプロキシ化されたDNS レコードがあり、既存のカスタムワーカーまたは重複するワーカーのルートで処理されていないことを確認します。
 6. ガイド付きの手順に従って、専用ワーカーをデプロイし、ルートを追加し、設定を確認します。
 
-![Adobe Brand VisibilityからCloudflareにルーティングをデプロイ &#x200B;](/help/assets/optimize-at-edge/cloudflare-llmo-ui-deploy-via-automation.png)
+![Adobe Brand VisibilityからCloudflareにルーティングをデプロイ ](/help/assets/optimize-at-edge/cloudflare-llmo-ui-deploy-via-automation.png)
 
 >[!NOTE]
 >
->ガイド付き設定は、対象アカウントの早期アクセス機能として利用できます。 オンボーディングに関するサポートについては、Adobeのアカウントチームにお問い合わせいただくか、[llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com)まで電子メールでお問い合わせください。
+>ガイド付き設定は、対象アカウントの早期アクセス機能として利用できます。 オンボーディングに関するサポートについては、Adobeのアカウントチームにお問い合わせいただくか、[abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com)まで電子メールでお問い合わせください。
 
 ## オプション 2：手動設定
 
@@ -104,11 +93,11 @@ EdgeでCloudflare for Optimizeを設定するには、次の2つの方法があ�
 4. ワーカーに名前を付けます（例：`edge-optimize-router`）。
 5. 「**デプロイ**」をクリックし、デフォルトのコードでワーカーを作成します。
 
-![Cloudflare ワーカーダッシュボード &#x200B;](/help/assets/optimize-at-edge/cloudflare-workers-dashboard.png)
+![Cloudflare ワーカーダッシュボード ](/help/assets/optimize-at-edge/cloudflare-workers-dashboard.png)
 
 ### 手順2：ワーカーコードの追加
 
-ワーカーを作成したら、**コードを編集**&#x200B;をクリックし、デフォルトコードを[worker.js](https://github.com/adobe/llmo-code-samples/blob/main/optimize-at-edge/cloudflare/automation/src/worker.js)のコードに置き換えます。 既存のCloudflare Workerがある場合は、コードを完全に置き換えるのではなく、既存のワーカーコードと結合します。
+ワーカーを作成したら、「**コードを編集**」をクリックし、デフォルトのコードを [worker.js](https://github.com/adobe/llmo-code-samples/blob/main/optimize-at-edge/cloudflare/automation/src/worker.js) のコードに置き換えます。 既に Cloudflare Worker がある場合は、既存のワーカーコードを、完全に置き換える代わりに、既存のワーカーコードに結合します。
 
 「**保存してデプロイ**」をクリックし、ワーカーを公開します。
 
@@ -261,7 +250,7 @@ const FAILOVER_ON_5XX = false;
 | リクエストが無効なホストで失敗する | `EDGE_OPTIMIZE_TARGET_HOST` にプロトコル（例：`https://`）が含まれています。 | プロトコルなしのドメイン名のみを使用します（例：`https://example.com` ではなく `example.com`）。 |
 | フェイルオーバー中の 530 エラー | Cloudflare がオリジンに接続できないか、フェイルオーバーリクエストに無効なヘッダーがあります。 | フェイルオーバー機能で Edge での最適化ヘッダーが削除されていることを確認します。 オリジンがアクセス可能で、DNS が正しく設定されていることを検証します。 |
 
-## ファイアウォールルールによるEdgeでの最適化を許可する（オプション）
+## ファイアウォールルールで Edge での最適化を許可する（任意）
 
 {{waf-allowlist-setup}}
 

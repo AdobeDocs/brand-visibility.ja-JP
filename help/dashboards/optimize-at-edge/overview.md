@@ -4,27 +4,12 @@ description: オーサリングの変更を必要とせずに、CDN エッジで
 feature: Opportunities
 autotag-review: '2026-07-15T18:10:00.249Z'
 TQID: 'https://experienceleague.adobe.com/nRq5punuSnNb4XXIJzkO1NGF66tsyN1rdt-O9dd8tmU'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
-  - id: a6256a78-8814-462c-9627-86699b39cee1
-  - id: e0ec491f-fe51-42b6-801c-1c0dfcc0e64f
-  - id: fe92ae96-fc87-4fea-96a0-adc06310d4f4
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-  - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: e9001ce2-5245-4a8e-8601-dd958009072f
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 90799fe9dc000b598a3949822cb4fe7581950bfc
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021id: a6256a78-8814-462c-9627-86699b39cee1id: e0ec491f-fe51-42b6-801c-1c0dfcc0e64fid: fe92ae96-fc87-4fea-96a0-adc06310d4f4
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bdid: f8a45b24-4be7-4f1b-909b-60d06b483a20id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: e9001ce2-5245-4a8e-8601-dd958009072fid: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+source-git-commit: 40b366826935c6b760a6006f5bfce3775664e204
 workflow-type: tm+mt
 source-wordcount: 3288
 ht-degree: 86%
@@ -70,7 +55,7 @@ Adobe Brand Visibility アカウントでオンボーディングプロセスを
 1. AEM Cloud Serviceで管理されているFastlyのお客様の場合、ルーティング設定はセルフサービスで、Adobe Brand Visibility UIで直接完了できます。 他の CDN プロバイダーを使用しているお客様の場合は、IT／CDN チームが必要な設定と前提条件を完了する必要があります。 また、追加のガイダンスについて詳しくは、以下に示す CDN ガイドの例も参照してください。
 
 >[!NOTE]
->オンボーディングフローについて詳しくは、以下のステップバイステップガイドを参照してください。 ガイドで解決されていない問題について詳しくは、`llmo-at-edge@adobe.com` までお問い合わせください。
+>オンボーディングフローについて詳しくは、以下のステップバイステップガイドを参照してください。 ガイドで解決されていない問題について詳しくは、`abv-at-edge@adobe.com` までお問い合わせください。
 
 IT／CDN チームの要件：
 
@@ -103,7 +88,7 @@ IT／CDN チームの要件：
 
 >[!NOTE]
 >
->上記に記載されていないCDN プロバイダーの場合、またはAdobe Brand Visibility UIにドメインまたは電子メールが見つからない場合は、`llmo-at-edge@adobe.com`に連絡してオンボーディングのサポートを受けてください。 設定が完了したら、Adobe Brand VisibilityのEdgeのオポチュニティで最適化に関する推奨事項をデプロイできます。
+>上記に記載されていないCDN プロバイダーの場合、またはAdobe Brand Visibility UIにドメインまたは電子メールが見つからない場合は、`abv-at-edge@adobe.com`に連絡してオンボーディングのサポートを受けてください。 設定が完了したら、Adobe Brand VisibilityのEdgeのオポチュニティで最適化に関する推奨事項をデプロイできます。
 
 上記の各 CDN 設定ガイドには、エージェントトラフィックが正しくルーティングされていることと、人間のトラフィックに影響がないことを確認するための詳細な検証手順が最後に含まれています。
 
@@ -125,7 +110,7 @@ IT／CDN チームの要件：
 
 [AI コンテンツの可視性チェッカー](https://chromewebstore.google.com/detail/ai-content-visibility-che/jbjngahjjdgonbeinjlepfamjdmdcbcc) ブラウザー拡張機能は、LLM が web ページのコンテンツにどの程度にアクセスでき、どの部分が非表示になっているかを示します。 無料のスタンドアロン診断ツールとして設計され、製品ライセンスや設定は必要ありません。
 
-シングルクリックで、任意のサイトの機械による読みやすさを評価できます。 AI エージェントと人間のユーザーが表示する内容を並べて比較し、Adobe Brand Visibilityを使用してどの程度のコンテンツを復元できるかを見積もることができます。 詳しくは、[AI は web サイトを読み取れるか](https://business.adobe.com/jp/blog/introducing-the-llm-optimizer-chrome-extension) ページを参照してください。
+シングルクリックで、任意のサイトの機械による読みやすさを評価できます。 AI エージェントと人間のユーザーが表示する内容を並べて比較し、Adobe Brand Visibilityを使用してどの程度のコンテンツを復元できるかを見積もることができます。 詳しくは、[AI は web サイトを読み取れるか](https://business.adobe.com/blog/introducing-the-llm-optimizer-chrome-extension) ページを参照してください。
 
 ## オポチュニティの詳細
 
@@ -181,7 +166,7 @@ IT／CDN チームの要件：
 
 各オポチュニティについて、Edge での最適化をプレビュー、編集、デプロイ、ライブ表示、ロールバックできます。
 
->[!VIDEO](https://video.tv.adobe.com/v/3477985/?captions=jpn&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3477983/?learn=on&enablevpops)
 
 ### プレビュー
 
@@ -239,7 +224,7 @@ The CDN is where the optimized version of the page is assembled and delivered to
 
 Q. Edge での最適化にまだオンボードしていない場合はどうなりますか？
 
-必要な設定を完了する前に「**最適化をデプロイ**」をクリックした場合、サイトには何も適用されません。 代わりに、ポップアップダイアログが表示され、オンボーディングのサポートについては、`llmo-at-edge@adobe.com` のチームに連絡するプロンプトが表示されます。 オンボーディングが完了するまで、検出された機会と候補を探索することはできますが、ワンクリックデプロイメントワークフローは非アクティブのままになります。
+必要な設定を完了する前に「**最適化をデプロイ**」をクリックした場合、サイトには何も適用されません。 代わりに、ポップアップダイアログが表示され、オンボーディングのサポートについては、`abv-at-edge@adobe.com` のチームに連絡するプロンプトが表示されます。 オンボーディングが完了するまで、検出された機会と候補を探索することはできますが、ワンクリックデプロイメントワークフローは非アクティブのままになります。
 
 Q：ソースでコンテンツを更新する際、何が発生しますか？
 

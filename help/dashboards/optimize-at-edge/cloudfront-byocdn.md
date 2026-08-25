@@ -4,25 +4,15 @@ description: Adobe Brand VisibilityのEdgeでCloudFront BYOCDN for Optimizeを�
 feature: Opportunities
 autotag-review: '2026-07-15T17:46:25.674Z'
 TQID: 'https://experienceleague.adobe.com/yIEUTzlnvOX-WBf276KQcAN8sGYDpZNVibJt024VMWU'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: c1579802-ddd4-4214-8a91-97b2066abe11
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3aid: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: c1579802-ddd4-4214-8a91-97b2066abe11id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
 workflow-type: tm+mt
 source-wordcount: 2557
-ht-degree: 78%
+ht-degree: 87%
 
 ---
 
@@ -57,11 +47,11 @@ EdgeでCloudFront for Optimizeを設定するには、次の2つの方法があ�
 6. 設定するCloudFront ディストリビューション、既存のオリジン、およびキャッシュ動作を選択します。
 7. 提案された変更を確認し、ガイド付きの手順に従って設定をデプロイして検証します。
 
-![Adobe Brand VisibilityからCloudFrontでルーティングをデプロイ &#x200B;](/help/assets/optimize-at-edge/cloudfront-llmo-ui-deploy-via-automation.png)
+![Adobe Brand VisibilityからCloudFrontでルーティングをデプロイ ](/help/assets/optimize-at-edge/cloudfront-llmo-ui-deploy-via-automation.png)
 
 >[!NOTE]
 >
->ガイド付き設定は、対象アカウントの早期アクセス機能として利用できます。 オンボーディングに関するサポートについては、Adobeのアカウントチームにお問い合わせいただくか、[llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com)まで電子メールでお問い合わせください。
+>ガイド付き設定は、対象アカウントの早期アクセス機能として利用できます。 オンボーディングに関するサポートについては、Adobeのアカウントチームにお問い合わせいただくか、[abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com)まで電子メールでお問い合わせください。
 
 ## オプション 2：手動設定
 
@@ -85,7 +75,7 @@ CloudFrontを手動で設定するには、次の手順を使用します。
    |--------|-------|
    | `x-edgeoptimize-api-key` | API キー |
    | `x-forwarded-host` | `www.example.com` |
-   | `x-edgeoptimize-fetcher-key` | Fetcher キー（WAFを許可リストに加えるする場合のみ必要） |
+   | `x-edgeoptimize-fetcher-key` | Fetcher キー（WAF の許可リスト登録を行う場合にのみ必須） |
 
    `www.example.com` を実際の web サイトのドメインに、`Your API key` をアドビ担当者から提供された Edge Optimize API キーに置き換えます。
 
@@ -121,9 +111,9 @@ CloudFrontを手動で設定するには、次の手順を使用します。
 
 現在、動作にアタッチされているキャッシュポリシーを確認します。 動作の「**編集**」をクリックし、「**キャッシュキーとオリジンリクエスト**」セクションを確認して、シナリオを特定します。
 
-* **シナリオ A （レガシー）：**&#x200B;**レガシーキャッシュ設定**&#x200B;というラベルのラジオボタンが選択されている状態が表示されます。 ポリシー名のドロップダウンはなく、代わりにインライン TTL とヘッダー設定が表示されます。
-* **シナリオ B （カスタムポリシー）：**&#x200B;**キャッシュポリシー**&#x200B;が選択されている状態が表示され、そのポリシー名は、自分または自分のチームが作成した名前（AWS が提供したポリシーではない）です。
-* **シナリオ C （管理ポリシー）：**&#x200B;**キャッシュポリシー**&#x200B;が選択されている状態が表示され、その AWS が提供した名前は `CachingOptimized`、`CachingDisabled` または `CachingOptimizedForUncompressedObjects` などですが、これらは編集できません。
+* **シナリオ A （レガシー）：****レガシーキャッシュ設定**&#x200B;というラベルのラジオボタンが選択されている状態が表示されます。 ポリシー名のドロップダウンはなく、代わりにインライン TTL とヘッダー設定が表示されます。
+* **シナリオ B （カスタムポリシー）：****キャッシュポリシー**&#x200B;が選択されている状態が表示され、そのポリシー名は、自分または自分のチームが作成した名前（AWS が提供したポリシーではない）です。
+* **シナリオ C （管理ポリシー）：****キャッシュポリシー**&#x200B;が選択されている状態が表示され、その AWS が提供した名前は `CachingOptimized`、`CachingDisabled` または `CachingOptimizedForUncompressedObjects` などですが、これらは編集できません。
 
 #### シナリオ A：従来のキャッシュ設定
 
@@ -271,24 +261,24 @@ CloudFrontを手動で設定するには、次の手順を使用します。
 
 #### CloudWatch ログリンクの修正
 
-デフォルトでは、Lambda コンソールの&#x200B;**View CloudWatch logs** ショートカットは、`us-east-1`の`/aws/lambda/FUNCTION_NAME`にリンクします。これは、Lambda@Edgeに対して間違ったロググループです。 リンクが正しいパスを指すように、カスタムロググループを設定します。
+デフォルトでは、Lambda コンソールの **CloudWatch ログを表示**&#x200B;ショートカットは `us-east-1` リージョンの `/aws/lambda/FUNCTION_NAME` にリンクされますが、これは Lambda@Edge に対して間違ったロググループです。 リンクが正しいパスを指すように、カスタムロググループを設定します。
 
-**ナビゲーション：** AWS コンソール > Lambda > [お使いの関数] > Configuration > Monitoring and operations tools
+**ナビゲーション：** AWS コンソール > Lambda > [お使いの関数] > 設定 > 監視と操作ツール
 
 1. 「**編集**」をクリックします。
 
-2. **CloudWatch ロググループ**&#x200B;で、**カスタム**&#x200B;を選択します。
+2. **CloudWatch ロググループ**&#x200B;で、「**カスタム**」を選択します。
 
-3. カスタムロググループ名を`/aws/lambda/us-east-1.edgeoptimize-origin`に設定します。
+3. カスタムロググループ名を `/aws/lambda/us-east-1.edgeoptimize-origin` に設定します。
 
-4. **権限**&#x200B;で、**必要な権限を追加** チェックボックス **オフ**&#x200B;のままにします。
+4. **権限**&#x200B;で、「**必要な権限を追加**」チェックボックスを&#x200B;**オフ**&#x200B;のままにします。
 
    ![Lambda カスタムロググループ設定](/help/assets/optimize-at-edge/cloudfront-lambda-custom-log-group.png)
 
 5. 「**保存**」をクリックします。
 
 >[!NOTE]
->この修正を行った後でも、**View CloudWatch logs** リンクは正しいロググループ名を開きますが、間違った地域に存在する場合はデータが表示されない場合があります。 Lambda@Edge ログは、`us-east-1`ではなく、リクエストを配信したエッジ領域（例：`eu-west-1`、`ap-south-1`）に書き込まれます。 引き続き、CloudWatchの正しいリージョンに切り替えて、ログを確認する必要があります。
+>この修正を行った後でも、**CloudWatch ログを表示**&#x200B;リンクは正しいロググループ名を開きますが、間違った地域に存在する場合はデータが表示されないことがあります。 Lambda@Edge ログは、`us-east-1` ではなく、リクエスト（例：`eu-west-1`、`ap-south-1`）を提供した Edge の地域で書き込まれます。 引き続き、CloudWatch の正しい地域に切り替えて、ログを確認する必要があります。
 
 #### バージョンの公開
 
@@ -321,7 +311,7 @@ CloudFrontを手動で設定するには、次の手順を使用します。
 
 4. 「**変更を保存**」をクリックします。
 
-### ファイアウォールルールによるEdgeでの最適化を許可する（オプション）
+### ファイアウォールルールで Edge での最適化を許可する（任意）
 
 {{waf-allowlist-setup}}
 
