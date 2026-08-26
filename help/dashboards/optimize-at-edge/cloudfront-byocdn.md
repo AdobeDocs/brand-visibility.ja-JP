@@ -19,7 +19,7 @@ role_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
+source-git-commit: 45119f7d209b692de80a24c7865654658acfe7f3
 workflow-type: tm+mt
 source-wordcount: 2557
 ht-degree: 87%
@@ -44,10 +44,12 @@ CloudFront 設定を指定する前に、次を確認します。
 
 EdgeでCloudFront for Optimizeを設定するには、次の2つの方法があります。
 
-* [**オプション 1: Adobe Brand Visibilityでのガイド付き設定（推奨）**](#option-1-guided-setup-in-adobe-brand-visibility) — Adobe Brand Visibilityを使用してルーティング設定をデプロイします。
-* [**オプション 2：手動セットアップ**](#option-2-manual-setup) — AWS コンソールでルーティングを設定します。
+* [**オプション 1: Adobe Brand Visibilityでのガイド付き設定（推奨）**](#option-1-guided-setup-in-adobe-brand-visibility) - Adobe Brand Visibilityを使用してルーティング設定をデプロイします。
+* [**オプション 2：手動セットアップ**](#option-2-manual-setup) - AWS コンソールでルーティングを設定します。
 
 ## 選択肢1:Adobe Brand Visibilityでのガイド付き設定
+
+>[!VIDEO](https://video.tv.adobe.com/v/3502224/?quality=12&learn=on){transcript=true}
 
 1. 設定するURLの&#x200B;**CDN設定**&#x200B;を開きます。
 2. **AI エージェントに最適化をデプロイ**&#x200B;で、必要に応じて&#x200B;**有効**&#x200B;を選択します。
