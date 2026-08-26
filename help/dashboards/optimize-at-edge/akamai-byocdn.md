@@ -18,10 +18,10 @@ role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 40b366826935c6b760a6006f5bfce3775664e204
+source-git-commit: 0ddc796d1683e40259ac967afd6ea53969eb3faa
 workflow-type: tm+mt
-source-wordcount: 1218
-ht-degree: 61%
+source-wordcount: 1252
+ht-degree: 60%
 
 ---
 
@@ -46,6 +46,8 @@ EdgeでAkamai for Optimizeを設定するには、次の2つの方法があり�
 * [**オプション 2：手動セットアップ**](#option-2-manual-setup) — Akamai Property Managerでルーティングを設定します。
 
 ## 選択肢1:Adobe Brand Visibilityでのガイド付き設定
+
+>[!VIDEO](https://video.tv.adobe.com/v/3497588/?captions=jpn&quality=12&learn=on){transcript=true}
 
 ガイド付きの設定には、独自のAkamai アカウントでAkamai EdgeGrid API クライアントが必要です。このクライアントには、**プロパティマネージャー（PAPI） – ターゲットプロパティのグループへの読み取り/書き込み** アクセスと、Akamai ステージングおよび実稼動環境でプロパティバージョンをアクティブ化するための契約と権限が必要です。 Adobe Brand Visibilityでは、これらの資格情報は設定にのみ使用され、保存されません。
 
@@ -133,7 +135,7 @@ EdgeでAkamai for Optimizeを設定するには、次の2つの方法があり�
 ### &#x200B;5. 受信リクエストヘッダーの変更
 
 次の受信リクエストヘッダーを設定します。
-`x-edgeoptimize-api-key` を LLMO から取得した API キーに
+Adobe Brand Visibilityから取得したAPI キーへの`x-edgeoptimize-api-key`
 `x-edgeoptimize-config` コピー先： `LLMCLIENT=TRUE;`
 `x-edgeoptimize-url` を `{{builtin.AK_URL}}` に
 
@@ -262,6 +264,8 @@ curl -svo /dev/null https://www.example.com/page.html \
 | `x-edgeoptimize-request-id` | 存在 - 一意のリクエスト ID が含まれます | 不在 |
 | `x-edgeoptimize-fo` | フェイルオーバーが発生した場合のみ存在（値：`true`） | 不在 |
 
-{{verify-routing-status-in-ui}}
+トラフィックルーティングのステータスは、Adobe Brand Visibility UIでも確認できます。 **顧客設定**&#x200B;に移動し、**CDN設定** タブを選択します。
+
+![AI エージェントへ最適化をデプロイ - 完了](/help/assets/optimize-at-edge/byocdn-CDN-traffic-routed-tick-akamai.png)
 
 {{return-to-overview}}
