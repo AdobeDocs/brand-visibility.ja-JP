@@ -4,22 +4,14 @@ description: Adobe Brand Visibilityから実稼動環境とステージング Ed
 feature: Opportunities
 autotag-review: '2026-07-15T18:05:12.505Z'
 TQID: 'https://experienceleague.adobe.com/X3vIzxrlaqJ5Mx3K8rOpX2QqgGyxT6p8qfdLzTWC1gQ'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+source-git-commit: 5fccad27de627c8685a0cfe51de3ce78205ab8e2
 workflow-type: tm+mt
-source-wordcount: 334
+source-wordcount: 332
 ht-degree: 85%
 
 ---
@@ -35,9 +27,9 @@ CDNを設定する前に、Adobe Brand Visibility UIからEdge Optimize API キ�
 
    ![ブランド管理 - CDN ログ転送](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
-2. 「**AI エージェントへ最適化をデプロイ**」 セクションを探します。 「**最適化エンジンを有効にする**」チェックボックスをオンにします。
+2. 「**AI エージェントへ最適化をデプロイ**」 セクションを探します。 「**有効**」ボタンをクリックします。
 
-   ![AI エージェントへ最適化をデプロイ - 保留中](/help/assets/optimize-at-edge/byocdn-deploy-optimizations-pending.png)
+   ![AI エージェントへ最適化をデプロイ - 保留中](/help/assets/optimize-at-edge/cs-fastly-enable-button.png)
 
 3. 確認ダイアログで、「**有効にする**」を選択します。
 
