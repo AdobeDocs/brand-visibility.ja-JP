@@ -3,9 +3,9 @@ user-guide-title: アドビブランドの可視性
 breadcrumb-title: アドビブランドの可視性
 user-guide-description: Adobe Brand Visibilityでブランドを向上。 言及を追跡し、インサイトを明らかにし、AI 駆動型の検索を活用できます。 可視性を制御して、今すぐ最適化を開始しましょう。
 color: red
-source-git-commit: 2c6f450b5287d5d99d0da4bf2f063f6dac551c35
+source-git-commit: dcc8af3b2faa3aa9ea7530ee7a9b2487fbcb7c40
 workflow-type: tm+mt
-source-wordcount: '221'
+source-wordcount: '223'
 ht-degree: 78%
 
 ---
@@ -20,6 +20,7 @@ ht-degree: 78%
   + [クイックスタート](/help/overview/quick-start.md)
   + [ベストプラクティス](/help/tutorials/best-practices.md)
   + [追跡するカテゴリ、トピック、プロンプト、その他のベストプラクティス](/help/overview/best-practices-topics-prompts.md)
+  + [リリースノート](/help/overview/release-notes.md)
 + ダッシュボード{#dashboards}
   + [ダッシュボードの概要](/help/dashboards/dashboards-overview.md)
   + [AI 可視性](/help/dashboards/ai-visibility.md)
