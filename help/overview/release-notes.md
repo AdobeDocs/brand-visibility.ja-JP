@@ -25,8 +25,8 @@ Adobe Brand Visibilityは、新機能、機能強化、バグ修正を含めて�
 
 * **Adobe Brand Visibilityの一般提供が開始されました** - LLM Optimizerは、統合されたエンタープライズワークフローを備えたAdobe Brand Visibilityとしてリブランドされます。 Adobe Brand Visibilityの新機能[を参照してください](/help/overview/whats-new.md)。
 * **[AIの可視化](/help/dashboards/ai-visibility.md)** -AI 検索全体でリアルタイムのブランドプレゼンスを実現。Semrush Enterprise AI データを活用し、競争的なベンチマーキングを実施。
-* **セルフサービスのブランドとドメインのオンボーディング** – 複数のブランドを有料顧客として管理するか、1つのドメインを体験版ユーザーとして管理します。 [ クイックスタート ](/help/overview/quick-start.md)を参照してください。
-* **プロンプト戦略** - Semrush、Google Search Console、合成ペルソナ、および引用の試みから得られた、インパクトの大きいプロンプト。 [ プロンプト管理](/help/dashboards/prompt-management.md)を参照してください。
+* **セルフサービスのブランドとドメインのオンボーディング** – 複数のブランドを有料顧客として管理するか、1つのドメインを体験版ユーザーとして管理します。 [&#x200B; クイックスタート &#x200B;](/help/overview/quick-start.md)を参照してください。
+* **プロンプト戦略** - Semrush、Google Search Console、合成ペルソナ、および引用の試みから得られた、インパクトの大きいプロンプト。 [&#x200B; プロンプト管理](/help/dashboards/prompt-management.md)を参照してください。
 * **[ブランドプレゼンス](/help/dashboards/brand-visibility-overview.md)** - シェアオブボイス、ブランドの可視性、Sourceの表示率の指標を継続的にモニタリングします。
 * **[商談Workspace](/help/dashboards/opportunities/opportunity-workspace.md)** - デプロイメントの追跡とライフサイクル管理を行い、最適化戦略を整理します。
 * **[Impact Measurement Engine](/help/dashboards/opportunities/impact-measurement-engine.md)** – 引用率の変化を追跡して、Recover コンテンツの可視性の最適化の効果を測定します。
@@ -51,7 +51,7 @@ Adobe Brand Visibilityは、新機能、機能強化、バグ修正を含めて�
 
 * **プレビューモードの機能強化** - ロック済み[件の商談](/help/dashboards/opportunities-overview.md)は、すべての商談タイプでエクスペリエンスプレビューを表示します。
 * **PDF書き出し拡張** - PDF書き出しは、[Reddit](/help/dashboards/opportunities/reddit-sentiment-analysis.md)、[YouTube](/help/dashboards/opportunities/youtube-sentiment-analysis.md)、および[Cited Analysis](/help/dashboards/opportunities/cited-sentiment-analysis.md)件の商談で利用できるようになりました。
-* **プロンプト戦略のチェックリスト** - CDN、Google Search Console、web分析、手動によるプロンプトのアップロード、プロンプトの提案に関する5段階のガイド付き設定。 [ クイックスタート ](/help/overview/quick-start.md)を参照してください。
+* **プロンプト戦略のチェックリスト** - CDN、Google Search Console、web分析、手動によるプロンプトのアップロード、プロンプトの提案に関する5段階のガイド付き設定。 [&#x200B; クイックスタート &#x200B;](/help/overview/quick-start.md)を参照してください。
 * **[お客様の設定](/help/dashboards/customer-configuration.md)の機能強化** - CSVのアップロード中に自動的にブランド市場を追加し、新しいCSV プレビュー手順を実行して、[BYOCDN ログ転送](/help/overview/log-forwarding/log-forwarding-overview.md)のAWS リージョンを選択します。
 
 ## 2026-05-09
@@ -66,8 +66,8 @@ Adobe Brand Visibilityは、新機能、機能強化、バグ修正を含めて�
 
 **新機能：**
 
-* **ブランド中心のエクスペリエンスの機能強化** – 並べ替え可能な列、検索とインライン編集を備えたカテゴリ管理、プライマリ URLの選択とオンボーディングウィザードの改善されたブランドのリスト表示。 [ ブランド中心の体験](/help/overview/quick-start.md#brand-centric-experience)を参照してください。
-* **[エージェンティックトラフィック ](/help/dashboards/agentic-traffic.md)のサポート** - ボット分類法が拡張され、OAI-AdsBotおよびGoogle Action Agentのバリエーションが含まれるようになりました。
+* **ブランド中心のエクスペリエンスの機能強化** – 並べ替え可能な列、検索とインライン編集を備えたカテゴリ管理、プライマリ URLの選択とオンボーディングウィザードの改善されたブランドのリスト表示。 [&#x200B; ブランド中心の体験](/help/overview/quick-start.md#brand-centric-experience)を参照してください。
+* **[エージェンティックトラフィック &#x200B;](/help/dashboards/agentic-traffic.md)のサポート** - ボット分類法が拡張され、OAI-AdsBotおよびGoogle Action Agentのバリエーションが含まれるようになりました。
 * **Adobe Managed CDN**&#x200B;のEdgeで最適化 – [AEM Cloud Service Fastly CDN](/help/dashboards/optimize-at-edge/aemcs-managed-cdn.md)のお客様のUIで、ワンクリックのセットアップが利用可能になりました。
 * **Edgeでの最適化[OptimizeのChrome拡張機能](/help/dashboards/optimize-at-edge/overview.md) Validator** - ルーティングを検証し、フェールオーバーヘッダーをチェックし、ヒューマントラフィックバイパスを検証する拡張機能をリリースしました。
 * **AI Content Visibility Checker** – より明確なアクションパス、ガイド付きの次のステップ、ダウンロード可能なレポート、共有可能なインサイトを使用して、拡張機能を更新しました。
@@ -82,9 +82,9 @@ Adobe Brand Visibilityは、新機能、機能強化、バグ修正を含めて�
 
 **新機能：**
 
-* **ブランド中心のエクスペリエンス – 一般公開** – 新規のお客様は、オンボーディング主導のセットアップを使用してブランドファースト UIをデフォルトで使用できます。 [ ブランド中心の体験](/help/overview/quick-start.md#brand-centric-experience)を参照してください。
+* **ブランド中心のエクスペリエンス – 一般公開** – 新規のお客様は、オンボーディング主導のセットアップを使用してブランドファースト UIをデフォルトで使用できます。 [&#x200B; ブランド中心の体験](/help/overview/quick-start.md#brand-centric-experience)を参照してください。
 * **[Adobe Analyticsとの統合](/help/dashboards/adobe-analytics-integration.md) – 一般公開** – 有料のお客様は、Adobe Analyticsに接続して、リファラルトラフィックとビジネスへの影響を測定できます。
-* **体験版エクスペリエンスを更新** - 1つの商談タイプに対して、10 URLに最適化をデプロイするためのガイド付きパス。有料顧客については、他の商談がぼやけています。 [ クイックスタート ](/help/overview/quick-start.md)を参照してください。
+* **体験版エクスペリエンスを更新** - 1つの商談タイプに対して、10 URLに最適化をデプロイするためのガイド付きパス。有料顧客については、他の商談がぼやけています。 [&#x200B; クイックスタート &#x200B;](/help/overview/quick-start.md)を参照してください。
 * **通知** - アプリ内のベル通知で、最適化が公開されると通知されます。
 
 ## 2026-03-14
@@ -99,8 +99,8 @@ Adobe Brand Visibilityは、新機能、機能強化、バグ修正を含めて�
 
 **新機能：**
 
-* **概要進捗バナー** – 完了状況の追跡とガイド付きステップフローを含む5段階のオンボーディングバナー。 [ クイックスタート ](/help/overview/quick-start.md)を参照してください。
-* **Google Search Console プロンプト テーブルの再設計** – 一括「選択範囲を追加」および「選択範囲を無視」アクションを使用したチェックボックスの選択。 [ プロンプト管理](/help/dashboards/prompt-management.md)を参照してください。
+* **概要進捗バナー** – 完了状況の追跡とガイド付きステップフローを含む5段階のオンボーディングバナー。 [&#x200B; クイックスタート &#x200B;](/help/overview/quick-start.md)を参照してください。
+* **Google Search Console プロンプト テーブルの再設計** – 一括「選択範囲を追加」および「選択範囲を無視」アクションを使用したチェックボックスの選択。 [&#x200B; プロンプト管理](/help/dashboards/prompt-management.md)を参照してください。
 * **Adobe Experience CloudのLLM Optimizer アイコン** – 有料のお客様が簡単にアクセスできるように、新しいアイコンが追加されました。
 
 ## 2026-03-03
@@ -108,7 +108,7 @@ Adobe Brand Visibilityは、新機能、機能強化、バグ修正を含めて�
 **新機能：**
 
 * **マーケット拡大（香港）** – 香港が市場の選択のために国コードマップに追加されました。
-* **統合された人気モデルのサポート** - AIと人間のプロンプトの両方で、LLM ベースの人気見積もりを使用できるようになりました。ツールヒントも改善されました。 [追跡するカテゴリ、トピック、プロンプトなどのベストプラクティス ](/help/overview/best-practices-topics-prompts.md)を参照してください。
+* **統合された人気モデルのサポート** - AIと人間のプロンプトの両方で、LLM ベースの人気見積もりを使用できるようになりました。ツールヒントも改善されました。 [追跡するカテゴリ、トピック、プロンプトなどのベストプラクティス &#x200B;](/help/overview/best-practices-topics-prompts.md)を参照してください。
 * **Markdown フィルターのサポート** - [URL インスペクター](/help/dashboards/url-inspector.md)でURL拡張機能の検出が改善され、.md コンテンツタイプのフィルタリングが追加されました。
 * **ツールチップの機能強化** – 切り捨てられた名前と列ヘッダーに、カーソルを合わせるとフルテキストが表示されるようになりました。
 
@@ -116,7 +116,7 @@ Adobe Brand Visibilityは、新機能、機能強化、バグ修正を含めて�
 
 **新機能：**
 
-* **LLMO University** - Adobe Brand Visibilityの機能と地域のベストプラクティスを学ぶための厳選されたビデオライブラリ。 [ ベストプラクティス ](/help/tutorials/best-practices.md)を参照してください。
+* **LLMO University** - Adobe Brand Visibilityの機能と地域のベストプラクティスを学ぶための厳選されたビデオライブラリ。 [&#x200B; ベストプラクティス &#x200B;](/help/tutorials/best-practices.md)を参照してください。
 * **引用の読みやすさバナー** – 概要ページに、AI モデルのコンテンツの読みやすさが表示され、call-to-actionの[復元コンテンツの可視性](/help/dashboards/opportunities/recover-content-visibility.md)が表示されるようになりました。
 * **商談の提案の改善** – 一貫した要約の順序、選択可能なFAQの提案、修正されたWikipediaの警告、および都市性スコアに代わる最適化されたチェックマーク。 [商談の概要](/help/dashboards/opportunities-overview.md)を参照してください。
 
@@ -130,8 +130,8 @@ Adobe Brand Visibilityは、新機能、機能強化、バグ修正を含めて�
 
 **新機能：**
 
-* **Google Search Consoleとの統合 – 一般公開** – 検索クエリに基づいて提案されたプロンプトをGoogle Search Consoleと直接統合します。 [追跡するカテゴリ、トピック、プロンプトなどのベストプラクティス ](/help/overview/best-practices-topics-prompts.md)を参照してください。
-* **Google Search Consoleから提案されたプロンプトを無視** - Google Search Consoleで提案されたプロンプトを無視としてマークして、ワークスペースに集中させます。 [ プロンプト管理](/help/dashboards/prompt-management.md)を参照してください。
+* **Google Search Consoleとの統合 – 一般公開** – 検索クエリに基づいて提案されたプロンプトをGoogle Search Consoleと直接統合します。 [追跡するカテゴリ、トピック、プロンプトなどのベストプラクティス &#x200B;](/help/overview/best-practices-topics-prompts.md)を参照してください。
+* **Google Search Consoleから提案されたプロンプトを無視** - Google Search Consoleで提案されたプロンプトを無視としてマークして、ワークスペースに集中させます。 [&#x200B; プロンプト管理](/help/dashboards/prompt-management.md)を参照してください。
 * **グローバル （WW） リージョン サポートの更新** - グローバル リージョン設定が自動的に米国リージョンにデフォルト設定されるようになりました。
 * CDN ログ転送の&#x200B;**S3資格情報のローテーション** - FastlyおよびAkamai CDN ユーザーは、[顧客設定](/help/dashboards/customer-configuration.md)からS3資格情報を直接回転できます。
 
@@ -152,7 +152,7 @@ Adobe Brand Visibilityは、新機能、機能強化、バグ修正を含めて�
 * **LLM リファラルトラフィックのスマート デバイス タイプのフィルタリング** - フィルターが、使用可能なデータに基づいて動的に調整されるようになりました。 [リファラルトラフィック](/help/dashboards/referral-traffic.md)を参照してください。
 * [リファラルトラフィック&#x200B;](/help/dashboards/referral-traffic.md)**の** コンテキストヘルプツールヒント – 簡単な説明のためにインラインヘルプツールヒントが追加されました。
 * **新しいWikipedia Analysis Experience （オフサイト最適化）** - Wikipediaのプレゼンスを改善するための専用UIで、記事の詳細、市場比較、推奨タブが表示されます。 [Wikipedia Analysis](/help/dashboards/opportunities/wikipedia-analysis.md)を参照してください。
-* **基本アクセス制御（有料のお客様のみ）** - IMS ユーザープロファイルを使用したアクセス制御。リクエストに応じて有料のお客様が利用できます。 [ アクセス制御](/help/dashboards/access-control.md)を参照してください。
+* **基本アクセス制御（有料のお客様のみ）** - IMS ユーザープロファイルを使用したアクセス制御。リクエストに応じて有料のお客様が利用できます。 [&#x200B; アクセス制御](/help/dashboards/access-control.md)を参照してください。
 
 ## 2026-01-23
 
@@ -169,12 +169,12 @@ Adobe Brand Visibilityは、新機能、機能強化、バグ修正を含めて�
 
 * **プロンプトライブラリのダウンロードが可能になりました** – 業界の専門家による調査と6,000人以上の顧客の分析に基づいて、[顧客設定](/help/dashboards/customer-configuration.md) ページから厳選されたプロンプトライブラリをダウンロードします。
 * **URL レベルの最適化機会** - [URL インスペクター](/help/dashboards/url-inspector.md)のビジュアルインジケーターは、最適化機会を含むURLを表示し、URLの詳細ダイアログは、より詳細なインサイトを提供します。
-* **拡張「その他のBYOCDN」オンボーディング** – すべての顧客CDN設定に対するサポートが拡張されました。 [その他（手動アップロード） ](/help/overview/log-forwarding/other.md)を参照してください。
+* **拡張「その他のBYOCDN」オンボーディング** – すべての顧客CDN設定に対するサポートが拡張されました。 [その他（手動アップロード） &#x200B;](/help/overview/log-forwarding/other.md)を参照してください。
 * **URLの詳細で実行回数** - [URL インスペクター](/help/dashboards/url-inspector.md) URLの詳細ダイアログで、トピックとプロンプトの両方の実行回数を表示します。
-* **エージェント別のエージェント：[ エージェント別のトラフィック ](/help/dashboards/agentic-traffic.md) インサイト** – 新しいユニーク エージェント列には、ポップオーバーを使用してエージェント数と名前が表示されます。
+* **エージェント別のエージェント：[&#x200B; エージェント別のトラフィック &#x200B;](/help/dashboards/agentic-traffic.md) インサイト** – 新しいユニーク エージェント列には、ポップオーバーを使用してエージェント数と名前が表示されます。
 * ドイツの&#x200B;**Google AI モードのサポート** - [ブランドプレゼンス](/help/dashboards/brand-visibility-overview.md)のトラッキングには、ドイツのGoogle AI モードのサポートが含まれるようになりました。
 * **拡張ブランドプレゼンス書き出し** - Data Insightsの書き出しに、可視性スコア、メンション、所有コンテンツの引用のトレンドデータが含まれるようになりました。 [ブランドの可視性の概要](/help/dashboards/brand-visibility-overview.md)を参照してください。
-* **トピックの根拠ポップオーバーが追加されました** - ポップオーバーでは、トピックが人気がある理由や、特定の方法で分類された理由を説明します。 [ プロンプト管理](/help/dashboards/prompt-management.md)を参照してください。
+* **トピックの根拠ポップオーバーが追加されました** - ポップオーバーでは、トピックが人気がある理由や、特定の方法で分類された理由を説明します。 [&#x200B; プロンプト管理](/help/dashboards/prompt-management.md)を参照してください。
 
 ## 2025-12-15
 
@@ -187,7 +187,7 @@ Adobe Brand Visibilityは、新機能、機能強化、バグ修正を含めて�
 **新機能：**
 
 * **Citation Attempts insight** - LLMが潜在的なソースとしてページを取得するタイミングを示す、所有URLで使用できます。トレーニングボットトラフィックは除外されます。 [引用の試行](/help/dashboards/citation-attempt.md)を参照してください。
-* **エージェンティックトラフィックフィルタリング** - [ エージェンティックトラフィック ](/help/dashboards/agentic-traffic.md)で、メディアフェッチャーとアクションエージェントでフィルタリングできるようになりました。 アクションエージェントのヒットはタスクの試行を示し、メディアフェッチャーはビジュアルアセットを取得します。
+* **エージェンティックトラフィックフィルタリング** - [&#x200B; エージェンティックトラフィック &#x200B;](/help/dashboards/agentic-traffic.md)で、メディアフェッチャーとアクションエージェントでフィルタリングできるようになりました。 アクションエージェントのヒットはタスクの試行を示し、メディアフェッチャーはビジュアルアセットを取得します。
 * **合計プロンプト実行数** - [URL インスペクター](/help/dashboards/url-inspector.md) URL詳細ダイアログに表示され、集計された実行数がトピックレベルで表示されます。
 
 ## 2025-12-01
@@ -206,7 +206,7 @@ Adobe Brand Visibilityは、新機能、機能強化、バグ修正を含めて�
 
 * **[概要](/help/dashboards/dashboards-overview.md) ページ** - PDFに共有可能でエクスポート可能な、ダイレクトナビゲーションを備えた概要レベルのインサイトビュー。
 * **[顧客設定](/help/dashboards/customer-configuration.md)の機能強化** – すべてのプロンプト（ユーザーが追加および自動生成）を一元化されたトピックとして表示し、追跡を促します。
-* **集計されたプロンプト実行** – 頻繁に実行されるトピックをより明確に表示するために、トピックレベルで表示されます。 [ プロンプト管理](/help/dashboards/prompt-management.md)を参照してください。
+* **集計されたプロンプト実行** – 頻繁に実行されるトピックをより明確に表示するために、トピックレベルで表示されます。 [&#x200B; プロンプト管理](/help/dashboards/prompt-management.md)を参照してください。
 * **アクセシビリティの向上** - アクセシビリティを向上させるために、複数の機能強化が行われました。
 
 ## 2025-11-14
@@ -215,10 +215,10 @@ Adobe Brand Visibilityは、新機能、機能強化、バグ修正を含めて�
 
 * **ログインエクスペリエンスの向上** – 簡単に切り替えられるアプリ内IMS組織セレクター。
 * **顧客設定[の自動更新 – オンボーディング中に生成されたカテゴリを表示します。](/help/dashboards/customer-configuration.md)**
-* **トピックとプロンプト数** - データ インサイト テーブルの各トピックのトピックフィルターとプロンプト数に追加されました。 [ プロンプト管理](/help/dashboards/prompt-management.md)を参照してください。
-* **[エージェンティックトラフィック ](/help/dashboards/agentic-traffic.md) インサイト** - グローバルなトレンドと比較するために、エージェンティックトラフィックのトレンドチャートにグローバルトレンドビューが追加されました。
-* **ユーザーエージェントフィルター** – より詳細なトラフィックソース分析のために[ エージェント型トラフィック ](/help/dashboards/agentic-traffic.md)に追加されました。
-* **書き出された結果の一意のエージェント** - [ エージェント トラフィック ](/help/dashboards/agentic-traffic.md)の各URLに一意のエージェントがヒットしたことをより明確に把握できます。
+* **トピックとプロンプト数** - データ インサイト テーブルの各トピックのトピックフィルターとプロンプト数に追加されました。 [&#x200B; プロンプト管理](/help/dashboards/prompt-management.md)を参照してください。
+* **[エージェンティックトラフィック &#x200B;](/help/dashboards/agentic-traffic.md) インサイト** - グローバルなトレンドと比較するために、エージェンティックトラフィックのトレンドチャートにグローバルトレンドビューが追加されました。
+* **ユーザーエージェントフィルター** – より詳細なトラフィックソース分析のために[&#x200B; エージェント型トラフィック &#x200B;](/help/dashboards/agentic-traffic.md)に追加されました。
+* **書き出された結果の一意のエージェント** - [&#x200B; エージェント トラフィック &#x200B;](/help/dashboards/agentic-traffic.md)の各URLに一意のエージェントがヒットしたことをより明確に把握できます。
 
 **バグ修正：**
 
@@ -230,7 +230,7 @@ Adobe Brand Visibilityは、新機能、機能強化、バグ修正を含めて�
 **新機能：**
 
 * **[ブランドプレゼンス](/help/dashboards/brand-visibility-overview.md)** - AIで生成されたプロンプトは、サイトのオンボーディング中に利用できるようになり、既存のサイトの次の実行サイクル中に自動生成されるようになりました。
-* **[エージェンティックトラフィック ](/help/dashboards/agentic-traffic.md) インサイト** – エージェンティックトラフィックのトレンドチャートのグローバルトレンドビューにより、グローバルトレンドとのブランド比較が可能になります。
+* **[エージェンティックトラフィック &#x200B;](/help/dashboards/agentic-traffic.md) インサイト** – エージェンティックトラフィックのトレンドチャートのグローバルトレンドビューにより、グローバルトレンドとのブランド比較が可能になります。
 * **[顧客設定](/help/dashboards/customer-configuration.md)** - カテゴリを作成する際に、正確なURLまたはURL プレフィックスをマッピングします。
 
 **バグ修正：**
