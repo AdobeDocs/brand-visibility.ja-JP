@@ -1,45 +1,37 @@
 ---
-title: Adobe Brand Visibilityの概要
-description: Adobe Brand Visibilityが、AIを活用した検索でブランドの可視性をどのように向上させるかをご確認ください。 言及、引用、インサイトを追跡します。 エンゲージメントと影響力を高めるために、今すぐ最適化を開始しましょう。
+title: Adobe Brand Visibility の概要
+description: Adobe Brand Visibility が AI を活用した検索でブランドの可視性を高める仕組みについて説明します。言及、引用、インサイトを追跡します。 エンゲージメントと影響力を高めるために、今すぐ最適化を開始しましょう。
 autotag-review: '2026-07-15T18:01:55.084Z'
 TQID: 'https://experienceleague.adobe.com/CLacB5dkUfEGpogS6f79CflqoSXpUtJmYLHmj53M2bs'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-  - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
-topic_v2:
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bdid: b69b2659-1057-424e-8fc5-ed9e016dc554id: f8a45b24-4be7-4f1b-909b-60d06b483a20
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 512
-ht-degree: 67%
+ht-degree: 100%
 
 ---
 
 
-# Adobe Brand Visibilityの概要
+# Adobe Brand Visibility の概要
 
-このページでは次の内容について説明します。
+このページでは、次の内容について説明します。
 
-* [Adobe Brand Visibilityとは](#what-is-adobe-brand-visibility)
-* [Adobe Brand Visibility機能とは](#what-are-adobe-brand-visibility-capabilities)
+* [Adobe Brand Visibility とは](#what-is-adobe-brand-visibility)
+* [Adobe Brand Visibility 機能とは](#what-are-adobe-brand-visibility-capabilities)
 * [LLM 最適化がブランドにとって重要な理由](#why-llm-optimization-matters-for-your-brand)
-* [Adobe Brand Visibilityを活用すべきユーザー](#who-should-use-adobe-brand-visibility)
-* [Adobe Brand Visibilityで可能なこと](#what-can-i-do-with-adobe-brand-visibility)
+* [Adobe Brand Visibility を活用すべきユーザー](#who-should-use-adobe-brand-visibility)
+* [Adobe Brand Visibility でできること](#what-can-i-do-with-adobe-brand-visibility)
 
-## Adobe Brand Visibilityとは？
+## Adobe Brand Visibility とは？
 
-Adobe Brand Visibilityは、AIを活用した検索環境におけるブランドの認知度、精度、影響力を向上させることを目的に設計された、生成AIを利用した生成エンジン最適化向けのアプリケーション（アンサーエンジン最適化とも呼ばれます）です。 AI 生成回答でブランドプレゼンスに関するインサイトを用意し、規範的なコンテンツのレコメンデーションを提供し、最適化の修正を自動化します。
+Adobe Brand Visibility は、生成エンジン最適化（回答エンジン最適化とも呼ばれます）用の生成 AI ファーストのアプリケーションであり、AI を活用した検索環境におけるブランドの可視性、正確性、影響力を高めるように設計されています。AI が生成した回答におけるブランドプレゼンスに関するインサイトを提供し、具体的なコンテンツのレコメンデーションを提示するとともに、最適化のための修正を自動化します。
 
-## Adobe Brand Visibility機能とは何ですか？
+## Adobe Brand Visibility にはどのような機能がありますか？
 
-Adobe Brand Visibilityには、生成エンジンの最適化向けに設計されたツールが揃っています。
+Adobe Brand Visibility では、生成エンジン最適化向けに設計された一連のツールを提供しています。
 
 * ブランドの可視性を測定：ベンチマーク用のクリアな可視性スコアを使用して、AI を活用した検索結果にブランドが表示されるタイミング、場所、頻度を追跡します。
 * 競合他社をベンチマーク：生成エンジンでブランドのシェアオブボイスとプレゼンスを競合他社と比較します。
@@ -50,27 +42,27 @@ Adobe Brand Visibilityには、生成エンジンの最適化向けに設計さ�
 ## LLM 最適化がブランドにとって重要な理由
 
 * AI 生成回答は、消費者の検出を再形成しています。
-* Adobe Brand Visibilityは、このような状況で、自社の認知度、正確性、影響力を高めるのに役立ちます。
+* Adobe Brand Visibility は、こうした環境におけるブランドの可視性、正確性、影響力を確保します。
 * AI の可視性を、エンゲージメントや売上高など、実際のビジネス成果に結び付けます。
 * ゼロクリックジャーニーの世界では、このツールは競争力を維持するのに不可欠です。
 
-## Adobe Brand Visibilityを導入すべき部門？
+## Adobe Brand Visibility はどのようなユーザーを対象としていますか？
 
-生成エンジン最適化は、本質的に部門横断的です。 Adobe Brand Visibilityは、次に示すさまざまなペルソナに対応するように設計されています。
+生成エンジン最適化は、その性質上、部門横断的な取り組みです。Adobe Brand Visibility は、以下に示す様々なペルソナ向けに、このレンズを使用して設計されています。
 
 * **マーケティングマネージャー**&#x200B;は、AI 検索でブランドの可視性とキャンペーンの効果を測定します。
 * **SEO アナリスト**&#x200B;は、ブランド言及、引用、その他のインサイトを追跡して、コンテンツ戦略を策定します。
 * **PR およびコミュニケーションマネージャー**&#x200B;は、サードパーティプラットフォームによる LLM でのブランドイメージを追跡し、誤情報に対処し、センチメントを管理し、ブランドの信頼を保護します。
 
-## Adobe Brand Visibilityで何ができますか？
+## Adobe Brand Visibility では何ができますか？
 
-Adobe Brand Visibilityでは、次のことが可能です。
+Adobe Brand Visibility では、次のことができます。
 
 **ブランドの可視性を測定** - AI を活用した検索結果にブランドが言及されるタイミング、位置、頻度を追跡します。 推測に頼らずに、時間の経過と共にベンチマークできるクリアな可視性スコアを使用します。
-**競合他社のベンチマーク** – 生成エンジンにおいて、自社ブランドが競合他社とどのように差別化されているのかを確認します。 シェアオブボイスのギャップを特定し、競争上のメリットを明らかにします。
-**実用的な機会を検出** - 言及と引用を直接増やすコンテンツの機会（例：FAQ、要約、スキーマ）と技術的な機会（クロール可能性、インデックス作成の問題）を特定します。
+**競合ブランドをベンチマーク** - 生成エンジンで自社ブランドが競合ブランドと比較してどのような位置にあるかを確認します。シェアオブボイスのギャップを特定し、競争上のメリットを明らかにします。
+**実用的なオポチュニティを検出** - 言及と引用を直接増やすコンテンツのオポチュニティ（例：FAQ、要約、スキーマ）と技術的なオポチュニティ（クロール可能性、インデックス作成の問題）を特定します。
 **AI からトラフィックの影響を追跡** - 所有コンテンツのプロパティに対するエージェントトラフィック（AI アシスタントから）とリファラルトラフィック（引用からのユーザークリック）を監視します。 GEO の可視性を実際のエンゲージメントに結び付けます。
-**チームコラボレーションを有効にする** - ダッシュボードを共有し、プロンプトやカテゴリの所有者を割り当て、マーケティング、SEO、コミュニケーション機能をまたいで可視性の目標が追跡されるようにします。
+**チームコラボレーションを有効にする** - ダッシュボードを共有し、プロンプトやカテゴリの所有者を割り当て、マーケティング、SEO、コミュニケーション機能の全体で可視性の目標が追跡されるようにします。
 
 
 

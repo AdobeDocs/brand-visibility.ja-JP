@@ -1,154 +1,149 @@
 ---
-title: Google Analyticsとの連携
-description: Google Analytics 4とAdobe Brand Visibilityを連携させて、AIを活用してサイトの発見、エンゲージメント、ビジネス成果を測定する方法を、リファラルトラフィックダッシュボードで説明します。
+title: Google Analytics との統合
+description: Google Analytics 4 を Adobe Brand Visibility に接続して、リファラルトラフィックダッシュボードで AI を活用した検索、サイトエンゲージメント、ビジネス成果を測定する方法について説明します。
 feature: Referral Traffic
 autotag-review: '2026-07-15T17:51:53.586Z'
 TQID: 'https://experienceleague.adobe.com/SvWn3W6hpVsWNzfWdJFvPs94lwlKX4ufjjcXKM-6xIc'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-subfeature_v2:
-  - id: f5a6cbd1-8a9a-4c79-a6db-ba46537f516e
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72
+subfeature_v2: id: f5a6cbd1-8a9a-4c79-a6db-ba46537f516e
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bdid: b69b2659-1057-424e-8fc5-ed9e016dc554
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1205
-ht-degree: 13%
+ht-degree: 100%
 
 ---
 
 
-# Google Analyticsとの連携
+# Google Analytics との統合
 
-Google Analytics 4 （GA4）との統合により、Adobe Brand Visibilityと自社のGA4 データを連携できます。これにより、ChatGPT、Gemini、Copilot、Claude、Perplexityなどのプラットフォームで、AIを利用してインサイトの発見がどのように実際のweb サイトのエンゲージメントとビジネス成果に結びついているのかを測定できます。 GA4 プロパティを接続すると、Adobe Brand VisibilityはGA4属性のリファラルトラフィック、エンゲージメント、コンバージョンの指標をそれらのソースに引き出し、**リファラルトラフィック** ダッシュボードの&#x200B;**ビジネスへの影響** タブに表示します。
+Google Analytics 4（GA4）との統合により、Adobe Brand Visibility と組織の GA4 データを接続し、ChatGPT、Gemini、Copilot、Claude、Perplexity などのプラットフォームでの AI を活用した検索が、実際の web サイトのエンゲージメントやビジネス成果にどのようにつながっているかを測定できます。GA4 プロパティを接続すると、Adobe Brand Visibility は、GA4 がこれらのソースに関連付けたリファラルトラフィック、エンゲージメント、コンバージョンの指標を取得し、「**ビジネスへの影響**」タブの&#x200B;**リファラルトラフィック**&#x200B;ダッシュボードに表示します。
 
 >[!IMPORTANT]
 >
->GA4との連携は、有料のAdobe Brand Visibilityオファーに含まれています。 無料トライアルを利用しているお客様は、有料オファーにアップグレードするまで、GA4に接続できません。
+>GA4 との統合は、有料の Adobe Brand Visibility オファーに含まれています。無料体験版を利用しているお客様は、有料プランにアップグレードするまで GA4 を接続できません。
 
-## 事前準備 {#before-you-begin}
+## 開始する前に {#before-you-begin}
 
-必要な接続を完了するには：
+接続を完了するには、次のものが必要です。
 
-* 接続するGA4 プロパティで&#x200B;**ビューア**&#x200B;以上のアクセス権を持つGoogle アカウント。 プロパティレベルのアクセスは、**管理者/ プロパティアクセス管理**&#x200B;の下のGoogle Analyticsで管理されます。
-* Adobe Brand Visibilityで設定を管理する権限（そうでない場合、「接続」ボタンは表示されますが無効になります）。
-* Adobe Brand Visibility オリジンからのポップアップを許可するブラウザー – Googleのサインインステップが新しいタブで開きます。
+* 接続する GA4 プロパティに対して、少なくとも&#x200B;**閲覧者**&#x200B;アクセス権限を持つ Google アカウント。 プロパティレベルのアクセスは、Google Analytics の&#x200B;**管理者 > プロパティのアクセス管理**&#x200B;で管理されます。
+* Adobe Brand Visibility で設定を管理する権限（権限がない場合、「接続」ボタンは表示されますが無効になります）。
+* Adobe Brand Visibility のオリジンからのポップアップを許可するブラウザー（Google へのログイン手順は新しいタブで開きます）。
 
-Google Cloud プロジェクトを作成する、サービスアカウントを生成する、JSON キーをアップロードする、またはプロパティ IDを入力する必要は&#x200B;**ありません**。 Adobe Brand Visibilityは、Googleの標準のOAuth同意画面を通じて接続を仲介します。
+Google Cloud プロジェクトの作成、サービスアカウントの生成、JSON キーのアップロード、またはプロパティ ID の入力は&#x200B;**不要**&#x200B;です。Adobe Brand Visibility は、Google の標準 OAuth 同意画面を介して接続を仲介します。
 
-## リファラルトラフィックダッシュボードにGA4を接続する {#connect}
+## GA4 をリファラルトラフィックダッシュボードに接続する {#connect}
 
-接続フローは、[リファラルトラフィック](/help/dashboards/referral-traffic.md)ダッシュボードから次のように開始されます。
+接続フローは、[リファラルトラフィック](/help/dashboards/referral-traffic.md)ダッシュボードから次のように開始します。
 
-1. Adobe Brand Visibilityで&#x200B;**リファラルトラフィック**&#x200B;を開きます。
+1. Adobe Brand Visibility で **リファラルトラフィック**&#x200B;を開きます。
 
 1. 「**ビジネスへの影響**」タブを開きます。
 
-   ![リファラルトラフィック、「Business Impact」タブ、「Connect to See Business Impact」バナー](/help/dashboards/assets/referral-traffic-business-impact-connect.png)
+   ![接続してビジネスへの影響を確認のバナーが表示されたリファラルトラフィックの「ビジネスへの影響」タブ](/help/dashboards/assets/referral-traffic-business-impact-connect.png)
 
-1. **Analyticsに接続**&#x200B;を選択すると、自動的に&#x200B;**Brands Management > Analytics**&#x200B;にルーティングされます。 Analytics Provider ピッカーで、**Connect Google Analytics 4**&#x200B;を選択します。
+1. 「**Analytics に接続**」を選択すると、**ブランド管理／Analytics** に自動的に移動します。Analytics プロバイダーピッカーで、「**Google Analytics 4 を接続**」を選択します。
 
-   ![Adobe Analytics、Google Analytics 4およびCustomer Journey Analyticsを含むBrands ManagementのAnalytics Provider ピッカー](/help/dashboards/assets/brands-management-analytics-provider-picker.png)
+   ![ブランド管理の Analytics プロバイダーピッカー（Adobe Analytics、Google Analytics 4、Customer Journey Analytics）](/help/dashboards/assets/brands-management-analytics-provider-picker.png)
 
-1. 「**アカウントを接続**」を選択します。 Googleのログイン画面に新しいブラウザータブが開きます。
+1. 「**アカウントを接続**」を選択します。 新しいブラウザータブで Google のログイン画面が開きます。
 
-1. 接続するGA4 プロパティにアクセスできるGoogle アカウントでログインします。 Googleでプロンプトが表示されたら、`See and download your Google Analytics data`権限（`analytics.readonly` スコープ）を承認します。
+1. 接続する GA4 プロパティへのアクセス権限を持つ Google アカウントでログインします。 Google から求められたら、`See and download your Google Analytics data` 権限（`analytics.readonly` スコープ）を承認します。
 
-1. GoogleからAdobe Brand Visibilityに戻り、アカウントがアクセスできるGA4 プロパティの一覧が表示されます。 接続して送信するプロパティを選択します。
+1. Google から Adobe Brand Visibility に戻ると、アカウントからアクセス可能な GA4 プロパティのリストが表示されます。接続するプロパティを選択して送信します。
 
-1. 「Adobe Brand Visibility」タブに戻ります。 「Analytics」タブは、完了した接続を自動的に検出し、GA4 カードに&#x200B;**Connected** ステータスが表示されます。
+1. 「Adobe Brand Visibility」タブに戻ります。「Analytics」タブで接続の完了が自動的に検出され、GA4 カードに **接続済み** ステータスが表示されます。
 
 ### 接続後 {#after-connect}
 
-GA4をAdobe Brand Visibilityに接続すると、次のことが行われます。
+GA4 を Adobe Brand Visibility に接続すると、次のようになります。
 
-* Adobe Brand Visibilityでは、最後の4つの完全なカレンダー週&#x200B;**と、現在のカレンダー週**&#x200B;から日付&#x200B;**までをバックフィルします。**
+* Adobe Brand Visibility は、**過去 4 週間の完全なカレンダー週**&#x200B;と&#x200B;**現在のカレンダー週の現時点まで**&#x200B;のデータを遡って取得します。
 * バックフィル後、データは&#x200B;**前日全体**&#x200B;のデータを取得して&#x200B;**毎日**&#x200B;更新されます。
 
 >[!NOTE]
 >
->バックフィルには数時間かかる場合があります。 ビジネス影響ダッシュボードは、データが到着するにつれて段階的に入力され始めます。バックフィルの実行中にアクションは必要ありません。
+>バックフィルには数時間かかる場合があります。 ビジネスへの影響ダッシュボードには、データが取り込まれるにつれて順次データが表示されます。バックフィルの実行中にユーザー側で操作する必要はありません。
 
-再接続する場合（例えば、Google アカウントまたはGA4 プロパティのいずれかを切り替える場合）、現在のカレンダー週のみが再度埋め戻され、既に読み込まれている前の週が保持されます。
+再接続した場合（Google アカウントまたは GA4 プロパティを切り替える場合など）は、現在の暦週のみが再度バックフィルされ、すでに読み込まれている過去の週のデータは保持されます。
 
 ## 仕組み {#how-it-works}
 
 ### 接続モデル
 
-この統合では、Googleの標準OAuth 2.0 ユーザー委任フローを使用します。 Adobe Brand Visibilityは、選択したGA4 プロパティを対象とした更新トークンを保存します。このトークンを使用すると、Adobe Brand Visibilityアカウントから削除するまで、Googleが代わりに（読み取り専用アクセスで） GA4 Data APIを呼び出すことができます。
+この連携では、Google の標準 OAuth 2.0 ユーザー委任フローを使用します。 Adobe Brand Visibility は、選択した GA4 プロパティにスコープされた更新トークンを保存します。このトークンにより、Google アカウントで取り消すまで、Adobe Brand Visibility はユーザーに代わって GA4 Data API を呼び出すことができます（読み取り専用アクセス）。
 
-### LLM トラフィックの特定方法
+### LLM トラフィックの識別方法
 
-Adobe Brand Visibilityは、GA4自体がLLM プラットフォームに属性を持つセッションに対してのみGA4にリクエストします。 今日は、`sessionSourceMedium`が`chatgpt`、`gemini.google.com`、`copilot.microsoft.com`、`claude`または`perplexity`のいずれかに一致するセッションです。 サポートされているLLM ソースのリストは、Adobeによって管理され、時間の経過とともに拡張される可能性があります。
+Adobe Brand Visibility は、GA4 自体が LLM プラットフォームに関連付けたセッションのみを GA4 から取得します。現在、これらは `sessionSourceMedium` が `chatgpt`、`gemini.google.com`、`copilot.microsoft.com`、`claude`、または `perplexity` のいずれかに一致するセッションです。 サポートされる LLM ソースの一覧は Adobe によって管理されており、今後拡充される可能性があります。
 
 ### 取り込まれたデータ {#data-ingested}
 
-毎日のプルごとに、次の内容を含む集計レポートが取得されます。
+毎日のデータ取得では、次の内容を含む集計レポートを取得します。
 
 **ディメンション**
 
-| GA4 ディメンション | AIが意味すること |
+| GA4 ディメンション | それが意味すること |
 | --- | --- |
-| `date` | セッションの発生日。 |
-| `landingPage` | 訪問者がサイトで最初に見たページです。 |
-| `countryId` | 訪問者の国（GA4のIP ジオロケーションによって決定）。 |
-| `deviceCategory` | モバイル/デスクトップ/タブレット。 |
-| `sessionSourceMedium` | GA4によって割り当てられたLLM ソース/メディア。 |
+| `date` | セッションが発生した日。 |
+| `landingPage` | 訪問者がサイトで最初に表示したページ。 |
+| `countryId` | GA4 の IP ジオロケーションによって判定された訪問者の国。 |
+| `deviceCategory` | モバイル、デスクトップ、タブレット。 |
+| `sessionSourceMedium` | GA4 が関連付けた LLM のソース／メディア。 |
 
 **指標**
 
-| GA4指標 | AIが意味すること |
+| GA4 指標 | それが意味すること |
 | --- | --- |
-| `sessions` | バケット内のセッション数。 |
-| `screenPageViews` | バケット内のページビュー。 |
+| `sessions` | その集計区分に含まれるセッション数。 |
+| `screenPageViews` | その集計区分のページビュー数。 |
 | `bounceRate` | 直帰したセッションの割合。 |
-| `totalPurchasers` | 個別の購入者（e コマースがGA4で設定されている場合）。 |
+| `totalPurchasers` | ユニーク購入者数（GA4 で e コマースが設定されている場合）。 |
 | `transactions` | トランザクション数（e コマースが設定されている場合）。 |
-| `purchaseRevenue` | 購買収益（USD）: |
+| `purchaseRevenue` | 購入による収益（USD）。 |
 | `totalRevenue` | 総収益（USD）。 |
 
-### Adobe Brand Visibilityによるデータの活用
+### Adobe Brand Visibility によるこのデータの使用方法
 
-このデータを使用して、Adobe Brand VisibilityのBusiness Impact ダッシュボードのページレベルのパフォーマンス、ソースの内訳、国とデバイスの分割、時間傾向を入力します。 モデルのトレーニングにデータを使用したり、テナント外で共有したりすることはありません。
+Adobe Brand Visibility は、このデータを使用して、ビジネスへの影響ダッシュボードのページレベルのパフォーマンス、ソース別の内訳、国別およびデバイス別の内訳、ならびに時系列の傾向を表示します。データがモデルのトレーニングに使用されたり、テナント外で共有されたりすることはありません。
 
-### 取り込まれないもの
+### 取り込まれないデータ
 
-ユーザーID （Googleクライアント ID、IP アドレス、デバイス ID）、セッションレベルの行、イベントレベルの行、上記に記載されている以外のカスタムディメンションや指標、GA4 オーディエンスやセグメント定義はありません。
+Google クライアント ID、IP アドレス、デバイス ID などのユーザー識別子、セッションレベルの行、イベントレベルの行、上記以外のカスタム ディメンションやカスタム指標、GA4 オーディエンスやセグメント定義は取り込まれません。
 
 ## よくある質問 {#faq}
 
-質問：GA4統合は体験版中に利用できますか？
+Q：GA4 との連携は無料体験版でも利用できますか？
 
-いいえ。 統合は、有料のAdobe Brand Visibilityのお客様のみが利用できます。
+いいえ。統合は、Adobe Brand Visibility の有料顧客のみが使用できます。
 
-質問：Google Cloud プロジェクトまたはサービスアカウントを作成する必要がありますか？
+Q：Google Cloud プロジェクトやサービスアカウントを作成する必要はありますか？
 
-いいえ。 接続は標準のGoogle ログインです。 Adobe Brand Visibilityは、Adobe側でGoogle OAuth クライアントを管理します。必要なのは、GA4 プロパティでビューアにアクセスできるGoogle アカウントのみです。
+いいえ。接続には、Google の標準サインインを使用します。 Adobe Brand Visibility は、Google OAuth クライアントを Adobe 側で管理します。必要なのは、GA4 プロパティに対する閲覧者アクセス権限を持つ Google アカウントだけです。
 
-Q：収集または保存されるデータは何ですか？
+Q：どのようなデータが収集または保存されますか？
 
-Adobe Brand Visibilityは、生のイベントレベルのデータではなく、組織が承認したGA4 Data APIの集計指標で動作します。
+Adobe Brand Visibility は、組織によって認可された GA4 Data API の集計指標を使用します。生のイベントレベルデータは使用しません。
 
 Q：データはどのように取り込まれますか？
 
-選択したプロパティのGA4 Data APIのクエリを実行する権限をAdobe Brand Visibilityに付与しています。 LLM ソースに沿ったリファラルトラフィックは、そのAPIを通じて消費されます。
+組織が Adobe Brand Visibility に対して、選択したプロパティの GA4 Data API をクエリする権限を付与します。LLM ソースに関連付けられたリファラルトラフィックは、その API を介して取得されます。
 
 Q：データが更新される頻度はどれくらいですか？
 
 データは&#x200B;**毎日**&#x200B;更新されます（バックフィル完了後の前日まで）。
 
-質問：生のイベントレベルのデータはAdobe Brand Visibilityに保存されますか？
+Q：Adobe Brand Visibility に生のイベントレベルデータは保存されますか？
 
-いいえ。 トラフィックのパターンやトレンドを把握するには、**集計済み**&#x200B;指標のみが使用されます。
+いいえ。トラフィックのパターンやトレンドを把握するには、**集計済み**&#x200B;指標のみが使用されます。
 
 Q：完全な URL、クエリ文字列またはページコンテンツは保存されますか？
 
-ランディングページのパスは、標準レポートの一部として取り込まれます。クエリ文字列とページコンテンツは、この統合では取り込まれません。
+ランディングページのパスは標準レポートの一部として取り込まれますが、この連携ではクエリ文字列やページコンテンツは取り込まれません。
 
-Q: ユーザーID （Google クライアント ID、IP アドレス、デバイス ID）は保存されますか？
+Q：ユーザー識別子（Google クライアント ID、IP アドレス、デバイス ID）は保存されますか？
 
 いいえ。
 
@@ -158,16 +153,16 @@ Q：データが保持される期間はどれくらいですか？
 
 Q：データは転送中および保存時に暗号化されていますか？
 
-現在、転送中のデータは暗号化されており、保存中のデータは暗号化されていません。 今後のアップデートで変更される場合があります。
+現在、データは転送時には暗号化されますが、保存時には暗号化されません。 今後のアップデートで変更される場合があります。
 
 Q：履歴データはバックフィルされますか？
 
-はい。 設定が正常に完了すると、過去 4 週間の完全なカレンダー週と現在のカレンダー週がバックフィルされます。 [接続後](#after-connect)も参照してください。
+はい。設定が正常に完了すると、過去 4 週間の完全なカレンダー週と現在のカレンダー週がバックフィルされます。 [接続後](#after-connect)も参照してください。
 
-Q：接続を解除したり、アクセスを取り消したりできますか？
+Q：接続を解除したり、アクセス権を取り消したりできますか？
 
-はい、いつでも。 Adobe Brand VisibilityのGA4 カードから別のアカウントまたはプロパティに再接続するか、Adobe Brand Visibilityのアクセス権を[https://myaccount.google.com/permissions](https://myaccount.google.com/permissions)でGoogle アカウントから完全に取り消すことができます。 アクセスを取り消すと、新しいデータの取り込みが停止します。以前に取り込まれた集約データはAdobe Brand Visibilityに残ります。
+はい、いつでもできます。 Adobe Brand Visibility の GA4 カードから別のアカウントやプロパティに再接続するか、[https://myaccount.google.com/permissions](https://myaccount.google.com/permissions) にアクセスして、Google アカウントから Adobe Brand Visibility のアクセス権を完全に取り消すことができます。アクセス権を取り消すと、新しいデータの取得は停止されますが、以前に取り込まれた集計データは Adobe Brand Visibility に保持されます。
 
-質問：GA4 プロパティが接続されていますが、ビジネスインパクトが空です。なぜですか？
+Q：GA4 プロパティは接続されていますが、ビジネスへの影響が空になっています。なぜですか？
 
-Adobe Brand Visibilityは、GA4自体がサポートされているLLM ソース/メディア（現在：ChatGPT、Gemini、Copilot、Claude、Perplexity）に属するセッションのみを取得します。 表示されているタイムウィンドウにこれらのソースからのリファラルセッションがまだGA4 プロパティに記録されていない場合、接続が正常であっても、ダッシュボードは空になります。
+Adobe Brand Visibility は、GA4 自体がサポートされている LLM ソース／メディア（現在：ChatGPT、Gemini、Copilot、Claude、Perplexity）に属するセッションのみを取得します。表示されている時間枠に、これらのソースからのリファラルセッションが GA4 プロパティでまだ記録されていない場合、接続が正常であっても、ダッシュボードは空になります。

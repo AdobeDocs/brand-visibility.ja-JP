@@ -1,36 +1,25 @@
 ---
 title: ログ転送 - その他（手動アップロード）
-description: サポートされていないCDN プロバイダーを使用する場合に、Adobe Brand VisibilityでAgentic Traffic Data Collection用にAdobeのS3 バケットにCDN ログを手動でアップロードする方法について説明します。
+description: サポート対象外の CDN プロバイダーを使用する際に、Adobe Brand Visibility でのエージェントトラフィックのデータ収集において、CDN ログをアドビの S3 バケットに手動でアップロードする方法について説明します。
 feature: Agentic Traffic
 autotag-review: '2026-07-15T18:08:55.588Z'
 TQID: 'https://experienceleague.adobe.com/tuB95AJnFbB4O0o2BYHiRP-W0RTxzMeMLNg-5OjF-8s'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e0828736-236a-487b-a478-5a635455eadc
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: dd952468-5202-43af-a365-6e0d2e67a703
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: d3cdead0-685a-4489-9250-4bb709942f66
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e0828736-236a-487b-a478-5a635455eadcid: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: dd952468-5202-43af-a365-6e0d2e67a703id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: d3cdead0-685a-4489-9250-4bb709942f66id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 674
-ht-degree: 89%
+ht-degree: 100%
 
 ---
 
 
 # ログ転送：その他（手動アップロード） {#log-forwarding-other}
 
-**その他のBYOCDN** プロビジョニング メソッドは、次の場合にCDN ログをAdobe Brand Visibilityに提供する場合に使用するキャッチオール オプションです。
+**その他の BYOCDN** プロビジョニング方法は、次の場合に CDN ログを Adobe Brand Visibility に指定するお客様向けの包括的なオプションです。
 
 - **手動アップロード**&#x200B;を推奨する場合 - 例：運用チームがログを書き出し、定期的にアップロードする。
 - **アドホック自動処理プロセス**&#x200B;を使用する場合 - 1 回限りのスクリプト、スケジュールされた書き出し、サーバーレスジョブ。
@@ -38,13 +27,13 @@ ht-degree: 89%
 
 この方法は「継続転送」モデルを模倣しています。ログが生成され、想定される S3 の場所にアップロードされ、最終的に取り込みパイプラインにより自動的に処理されます。
 
-## ステップ 1: Adobe Brand Visibilityでのオンボーディング {#step-1}
+## 手順 1：Adobe Brand Visibility でのオンボーディング {#step-1}
 
-[Adobe Brand Visibility](https://abv.adobe.com/)に：
+[Adobe Brand Visibility](https://abv.adobe.com/)：
 
 1. **ブランド管理**&#x200B;に移動します。
 
-1. 「**CDN**」ラベルをクリックします。
+1. **CDN** ラベルをクリックします。
 
    ![ブランド管理 - CDN ログ転送](/help/assets/brand-centric-experience/brands-management-cdn.png)
 

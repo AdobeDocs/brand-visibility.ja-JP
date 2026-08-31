@@ -1,27 +1,18 @@
 ---
 title: robots.txt によってブロックされたトラフィック
-description: robots.txt ファイルがAI エージェントによるコンテンツへのアクセスをブロックしている場合にAdobe Brand Visibilityが検出する仕組みと解決方法について説明します。
+description: robots.txt ファイルが AI エージェントによるコンテンツへのアクセスをブロックしているタイミングを Adobe Brand Visibility が検出し、その問題を修正する方法について説明します。
 feature: Opportunities
 autotag-review: '2026-07-15T18:04:23.113Z'
 TQID: 'https://experienceleague.adobe.com/rk82xEtvYBr47tTNzhC6ZbFw1Bim3Otr-D2ncBWPmwM'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-subfeature_v2:
-  - id: e0ec491f-fe51-42b6-801c-1c0dfcc0e64f
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+subfeature_v2: id: e0ec491f-fe51-42b6-801c-1c0dfcc0e64f
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bdid: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 824
-ht-degree: 85%
+ht-degree: 100%
 
 ---
 
@@ -41,7 +32,7 @@ robots.txt によってブロックされたトラフィックオポチュニテ
 
 ## 仕組み
 
-Adobe Brand Visibilityは`robots.txt` ファイルを取得し、上位ページを6つの主要なAI エージェントユーザーエージェントと比較します。
+Adobe Brand Visibility は、`robots.txt`ファイルを取得し、上位ページを次の 6 つの主要な AI エージェントのユーザーエージェントと照合して確認します。
 
 - ClaudeBot
 - GPTBot
@@ -86,7 +77,7 @@ User-agent: GPTBot
 Disallow: /blog/cold-brewing-101
 ```
 
-`robots.txt` ファイルが更新され、再公開されると、Adobe Brand Visibilityは次の監査実行時に変更を検出し、提案を解決済みとしてマークします。
+`robots.txt`ファイルが更新および再公開されると、Adobe Brand Visibility は次の監査実行時に変更を検出し、提案を解決済みとしてマークします。
 
 ## デモで試す
 
@@ -104,17 +95,17 @@ Frescopa デモ環境を使用した robots.txt によってブロックされ�
 
 包括的なブロックとは、一般的な web クローラーを含むすべてのクローラーがページから制限されることを意味します。 選択的なブロックとは、一般的なクローラーはページにアクセスできますが、特定の AI エージェントはアクセスできないことを意味します。 このオポチュニティでは、通常公開されているコンテンツから AI エージェントを意図的または偶発的に排除することを表すので、選択的なブロックにのみフラグが付けられます。これは、最も実用的な結果です。
 
-**Adobe Brand VisibilityはどのAI エージェントを確認しますか？**
+**Adobe Brand Visibility はどの AI エージェントを確認しますか？**
 
-Adobe Brand Visibilityは、ClaudeBot、GPTBot、OAI-SearchBot、OAI-User、PerplexityBot、Perplexity-Userに対してチェックします。
+Adobe Brand Visibilityr は、ClaudeBot、GPTBot、OAI-SearchBot、OAI-User、PerplexityBot、Perplexity-User と照合して確認します。
 
 **特定の AI エージェントを意図的にブロックする場合はどうなりますか？**
 
 フラグが付けられた各ディレクティブを確認し、意図的にブロックを維持するかどうかを選択できます。 却下された候補は、監査実行の間も保持され、`robots.txt` ファイルが変更されてルールが再度表示されない限り、再度表示されることはありません。
 
-**Adobe Brand Visibilityでは、robots.txtの変更を経時的にどのように追跡しますか？**
+**Adobe Brand Visibility では、robots.txt の変更の推移をどのように追跡しますか？**
 
-Adobe Brand Visibilityでは、ハッシュ化を使用して、実行をまたいで`robots.txt` コンテンツを追跡します。 以前に解決したブロックルールが再度表示される場合（例：`robots.txt` の更新後）、新しい候補として再度表示されます。
+Adobe Brand Visibility では、ハッシュ化を使用して、実行の全体で`robots.txt`コンテンツを追跡します。以前に解決したブロックルールが再度表示される場合（例：`robots.txt` の更新後）、新しい候補として再度表示されます。
 
 **上位ページはどのように決定されますか？**
 

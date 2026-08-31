@@ -1,42 +1,33 @@
 ---
 title: ログ転送 - Cloudflare
-description: CloudflareからAdobeのS3 バケットにCDN ログを転送して、Adobe Brand Visibilityでエージェンティックトラフィックデータを収集する方法を説明します。
+description: Adobe Brand Visibility でのエージェントトラフィックのデータ収集において、Cloudflare からアドビの S3 バケットに CDN ログを転送する方法について説明します。
 feature: Agentic Traffic
 autotag-review: '2026-07-15T17:45:52.167Z'
 TQID: 'https://experienceleague.adobe.com/6D7Xe-ysQOSsNMONyart2HaTfdyQR64l0r3AeFNsOpI'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: d3cdead0-685a-4489-9250-4bb709942f66
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: d3cdead0-685a-4489-9250-4bb709942f66id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 388
-ht-degree: 64%
+ht-degree: 100%
 
 ---
 
 
 # ログ転送：Cloudflare {#log-forwarding-cloudflare}
 
-このページでは、エージェントトラフィックのデータ収集において、Cloudflare からアドビの S3 バケットに CDN ログを転送する方法について説明します。 Adobe Brand Visibility CDN設定ページを使用して、Adobe Brand Visibilityにオンボーディングします。 オンボーディングプロセスが完了したら、このページに記載されている手順に従って、Cloudflare ダッシュボードでログ転送を設定します。
+このページでは、エージェントトラフィックのデータ収集において、Cloudflare からアドビの S3 バケットに CDN ログを転送する方法について説明します。 Adobe Brand Visibility にオンボードするには、Adobe Brand Visibility CDN 設定ページを使用します。オンボーディングプロセスが完了したら、このページに記載されている手順に従って、Cloudflare ダッシュボードでログ転送を設定します。
 
-## ステップ 1: Adobe Brand Visibilityでのオンボーディング {#step-1}
+## 手順 1：Adobe Brand Visibility でのオンボーディング {#step-1}
 
-Adobe Brand Visibility ページ [https://abv.adobe.com/](https://abv.adobe.com/)で、次の操作を行います。
+Adobe Brand Visibility ページ（[https://abv.adobe.com/](https://abv.adobe.com/)）で、次の操作を行います。
 
-1. **ブランド管理**&#x200B;に移動します。
+1. 「**ブランド管理**」に移動します。
 
-1. 「**CDN**」ラベルをクリックします。
+1. **CDN** ラベルをクリックします。
 
    ![ブランド管理 - CDN ログ転送](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
@@ -65,11 +56,11 @@ Adobe Brand Visibility ページ [https://abv.adobe.com/](https://abv.adobe.com/
 1. **宛先を選択**&#x200B;で、「**Amazon S3**」を選択します。
 1. 次の宛先情報を入力します。
 
-   - **バケット** - S3 バケット名。 Adobe Brand Visibility CDN Configuration ページから値をコピーします。
+   - **バケット** - S3 バケット名。 Adobe Brand Visibility の CDN 設定ページから値をコピーします。
 
      ![バケット名](/help/overview/assets/log-forwarding/common/bucket-name.png)
 
-   - **パス** - ストレージコンテナ内のバケットの場所。 Adobe Brand Visibility CDN Configuration ページから値をコピーします。
+   - **パス** - ストレージコンテナ内のバケットの場所。 Adobe Brand Visibility の CDN 設定ページから値をコピーします。
 
      ![Cloudflare パス](/help/overview/assets/log-forwarding/cloudflare/cloudflare-path.png)
 
@@ -77,7 +68,7 @@ Adobe Brand Visibility ページ [https://abv.adobe.com/](https://abv.adobe.com/
 
      ![毎日のサブフォルダー](/help/overview/assets/log-forwarding/cloudflare/cloudflare-daily-subfolders.png)
 
-   - **バケット領域** — Adobe Brand Visibility CDN Configuration ページから値をコピーします。
+   - **バケット領域** - Adobe Brand Visibility の CDN 設定ページから値をコピーします。
 
      <!-- ![Region](/help/overview/assets/log-forwarding/cloudflare/cloudflare-region.png)-->
 
@@ -85,7 +76,7 @@ Adobe Brand Visibility ページ [https://abv.adobe.com/](https://abv.adobe.com/
 
    上記の手順を完了したら、「**続行**」を選択します。
 
-1. 所有権を証明するために、Cloudflare は指定された宛先にファイルを送信します。 トークンを見つけるには、所有権課題ファイルの「**概要**」タブにある「**開く**」ボタンをクリックします。 Adobe Brand Visibility CDN設定ページから所有権トークンをコピーし、それをCloudflare ダッシュボードに貼り付けて、バケットへのアクセスを確認します。 所有権トークンを入力し、「**続行**」を選択します。
+1. 所有権を証明するために、Cloudflare は指定された宛先にファイルを送信します。 トークンを見つけるには、所有権課題ファイルの「**概要**」タブにある「**開く**」ボタンをクリックします。 Adobe Brand Visibility の CDN 設定ページから所有権トークンをコピーし、Cloudflare ダッシュボードに貼り付けて、バケットへのアクセス権を確認します。所有権トークンを入力し、「**続行**」を選択します。
 
    <!--![Ownership token](/help/overview/assets/log-forwarding/cloudflare/cloudflare-ownership-token.png)-->
 
@@ -95,7 +86,7 @@ Adobe Brand Visibility ページ [https://abv.adobe.com/](https://abv.adobe.com/
 
    - **ジョブ名**&#x200B;を入力します。
 
-   - **次のフィールドを送信する**&#x200B;で、Adobe Brand Visibility設定ページの値を参照してください。
+   - **次のフィールドを送信**&#x200B;で、Adobe Brand Visibility の設定ページに表示されている値を確認します。
 
      ![Logpush フィールド](/help/overview/assets/log-forwarding/cloudflare/cloudflare-logpush-fields.png)
 

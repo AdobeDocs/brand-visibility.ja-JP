@@ -1,24 +1,18 @@
 ---
 title: 引用されたセンチメント分析
-description: Adobe Brand Visibilityが上位に挙げられたURLを分析して、AI 検索結果から企業の認知度や認知度を高めるレコメンデーションを導き出す方法をご紹介します。
+description: Adobe Brand Visibility が上位の引用 URL を分析し、AI 検索結果でのブランドイメージと可視性を向上させるレコメンデーションを提示する仕組みについて説明します。
 feature: Opportunities
 autotag-review: '2026-07-15T17:45:11.828Z'
 TQID: 'https://experienceleague.adobe.com/B-gDBklZ7XjMCQx-HaYx8H8yr9eZbXBvuRTAUfqJ-QU'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ab7fdb62-bd53-4cfd-8c2c-169f7e47f20e
-subfeature_v2:
-  - id: cd42f7fa-7c4e-41cf-ba86-6e0de16ed456
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ab7fdb62-bd53-4cfd-8c2c-169f7e47f20e
+subfeature_v2: id: cd42f7fa-7c4e-41cf-ba86-6e0de16ed456
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1032
-ht-degree: 94%
+ht-degree: 100%
 
 ---
 
@@ -43,7 +37,7 @@ AI システムがブランドに関する質問に回答する際、AI は上�
 
 ## 仕組み
 
-Adobe Brand Visibilityは、ブランドプレゼンスダッシュボードプロンプトセットのプロンプトに対して、AIが生成した回答に表示される上位のURLを特定します。 また、ブランド言及数、センチメント、シェアオブボイス、AI 引用数に対するこれらのページが分析されます。 さらに、マーケットの競合他社に対するブランドのパフォーマンスを比較し、繰り返しトピックを特定し、AI システムにとって最も重要なページでのイメージのギャップに対処するためのレコメンデーションを生成します。
+Adobe Brand Visibility では、ブランドプレゼンスダッシュボードのプロンプトセットのプロンプトに対する AI 生成応答で表示されている、上位の引用 URL が特定されます。また、ブランド言及数、センチメント、シェアオブボイス、AI 引用数に対するこれらのページが分析されます。 さらに、マーケットの競合他社に対するブランドのパフォーマンスを比較し、繰り返しトピックを特定し、AI システムにとって最も重要なページでのイメージのギャップに対処するためのレコメンデーションを生成します。
 
 プロンプトセットのプロンプトに対して引用 URL が検出されない場合、このオポチュニティはダッシュボードに表示されません。
 

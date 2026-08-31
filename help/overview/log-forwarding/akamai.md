@@ -1,42 +1,33 @@
 ---
 title: ログ転送 - Akamai
-description: AkamaiからAdobeのS3 バケットにCDN ログを転送して、Adobe Brand Visibilityでエージェンティックトラフィックデータを収集する方法を説明します。
+description: Adobe Brand Visibility でのエージェントトラフィックのデータ収集において、Akamai からアドビの S3 バケットに CDN ログを転送する方法について説明します。
 feature: Agentic Traffic
 autotag-review: '2026-07-15T17:40:31.728Z'
 TQID: 'https://experienceleague.adobe.com/I-FHVzjiUvTwncGnfR2aAV2lOgtyltvac8aRN5LEQoE'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: d3cdead0-685a-4489-9250-4bb709942f66
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: d3cdead0-685a-4489-9250-4bb709942f66id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 624
-ht-degree: 65%
+ht-degree: 100%
 
 ---
 
 
 # ログ転送：Akamai {#log-forwarding-akamai}
 
-このページでは、エージェントトラフィックのデータ収集を行うために、Akamai の CDN ログをアドビの S3 バケットに転送する方法について説明します。 Adobe Brand Visibility CDN設定ページを使用して、Adobe Brand Visibilityにオンボーディングします。 オンボーディングプロセスが完了したら、このページに記載されている手順に従って、Akamai コントロールパネルでログ転送を設定します。
+このページでは、エージェントトラフィックのデータ収集を行うために、Akamai の CDN ログをアドビの S3 バケットに転送する方法について説明します。 Adobe Brand Visibility にオンボードするには、Adobe Brand Visibility CDN 設定ページを使用します。オンボーディングプロセスが完了したら、このページに記載されている手順に従って、Akamai コントロールパネルでログ転送を設定します。
 
-## ステップ 1: Adobe Brand Visibilityでのオンボーディング {#step-1}
+## 手順 1：Adobe Brand Visibility でのオンボーディング {#step-1}
 
-Adobe Brand Visibility ページ [https://abv.adobe.com/](https://abv.adobe.com/)で、次の操作を行います。
+Adobe Brand Visibility ページ（[https://abv.adobe.com/](https://abv.adobe.com/)）で、次の操作を行います。
 
-1. **ブランド管理**&#x200B;に移動します。
+1. 「**ブランド管理**」に移動します。
 
-1. 「**CDN**」ラベルをクリックします。
+1. **CDN** ラベルをクリックします。
 
    ![ブランド管理 - CDN ログ転送](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
@@ -62,9 +53,9 @@ Akamai コントロールパネル（[https://control.akamai.com/](https://contr
 
 ## 手順 3：データパラメーターを選択 {#step-3}
 
-ストリームを作成した後、Akamai コントロールパネルで「**次へ**」をクリックして「**データセット**」タブに進みます。 Akamai 公式ドキュメントの手順に従って、[データパラメーター](https://techdocs.akamai.com/datastream2/docs/choose-data-parameters)を選択します。 Adobe Brand Visibility設定の次のフィールドが必要になります。
+ストリームを作成したら、Akamai コントロールパネルで「**次へ**」をクリックして、「**データセット**」タブに進みます。 Akamai 公式ドキュメントの手順に従って、[データパラメーター](https://techdocs.akamai.com/datastream2/docs/choose-data-parameters)を選択します。Adobe Brand Visibility 設定の次のフィールドが必要になります。
 
-![Adobe Brand Visibility設定フィールド &#x200B;](/help/overview/assets/log-forwarding/akamai/akamai-llmo-config-fields.png)
+![Adobe Brand Visibility 設定フィールド](/help/overview/assets/log-forwarding/akamai/akamai-llmo-config-fields.png)
 
 マッピングは、次のように設定する必要があります。
 
@@ -75,7 +66,7 @@ country -> 国／地域
 * **メッセージ交換データ**
 reqHost -> リクエストホスト
 reqPath -> リクエストパス
-queryStr -> クエリ文字列（オプション）
+queryStr -> クエリ文字列（任意）
 reqMethod -> リクエストメソッド
 ua -> ユーザーエージェント
 statusCode -> HTTP ステータスコード
@@ -87,7 +78,7 @@ timeToFirstByte -> Time to first byte
 
 >[!NOTE]
 >
->`queryStr` パラメーターはオプションです。 クエリ文字列にPII情報が含まれている場合は、省略できます。
+>`queryStr` パラメーターはオプションです。 クエリ文字列に PII 情報が含まれている場合は、省略できます。
 
 Akamai データセットフィールド（ID を含む）は次のとおりです。
 
@@ -95,7 +86,7 @@ Akamai データセットフィールド（ID を含む）は次のとおりで�
 2012, # country -> 国／地域
 1011, # reqHost -> リクエストホスト
 1013, # reqPath -> リクエストパス
-2009, # queryStr -> クエリ文字列（オプション）
+2009、# queryStr -> クエリ文字列（任意）
 1012, # reqMethod -> リクエストメソッド
 1017, # ua -> ユーザーエージェント
 1008, # statusCode -> HTTP ステータスコード
@@ -109,19 +100,19 @@ Akamai データセットフィールド（ID を含む）は次のとおりで�
 
 1. **宛先**&#x200B;で、「**S3**」を選択します。
 2. **名前**&#x200B;で、宛先のわかりやすい説明を入力します。
-3. **Bucket**&#x200B;で、**Bucket Name**&#x200B;をAdobe Brand Visibility設定ページからコピーします。
+3. **バケット**&#x200B;で、Adobe Brand Visibility 設定ページから&#x200B;**バケット名**&#x200B;をコピーします。
 
    ![バケット名](/help/overview/assets/log-forwarding/common/bucket-name.png)
 
-4. **フォルダーのパス**&#x200B;で、Adobe Brand Visibilityの設定ページから&#x200B;**パス**&#x200B;をコピーします。
+4. **フォルダーパス**&#x200B;で、Adobe Brand Visibility 設定ページから&#x200B;**パス**&#x200B;をコピーします。
 
-   ![&#x200B; パス設定](/help/overview/assets/log-forwarding/akamai/akamai-path-config.png)
+   ![パス設定](/help/overview/assets/log-forwarding/akamai/akamai-path-config.png)
 
-5. **Region**&#x200B;で、**Region**&#x200B;をAdobe Brand Visibility設定ページからコピーします。
+5. **地域**&#x200B;で、Adobe Brand Visibility 設定ページから&#x200B;**地域**&#x200B;をコピーします。
 
    <!--![Region](/help/overview/assets/log-forwarding/common/region.png)-->
 
-6. **アクセスキーID**&#x200B;と&#x200B;**秘密鍵**&#x200B;で、両方の値をAdobe Brand Visibility設定ページからコピーします。
+6. **アクセスキー ID** と&#x200B;**秘密鍵アクセスキー**&#x200B;で、Adobe Brand Visibility 設定ページから両方の値をコピーします。
 
    ![アクセスキー](/help/overview/assets/log-forwarding/common/access-keys.png)
 
@@ -129,15 +120,15 @@ Akamai データセットフィールド（ID を含む）は次のとおりで�
 
 8. **配信オプション**&#x200B;メニューで、「**ファイル名**」フィールドを次のように編集します。
 
-   a. **接頭辞**&#x200B;を変更します。 **ログファイルのプレフィックス**&#x200B;の下にあるAdobe Brand Visibility設定ページから値をコピーします。
+   a. **接頭辞**&#x200B;を変更します。 Adobe Brand Visibility 設定ページの&#x200B;**ログファイル接頭辞**&#x200B;から値をコピーします。
 
    ```
    {%Y}-{%m}-{%d}T{%H}:{%M}:{%S}.000
    ```
 
-   b. **接尾辞**&#x200B;を変更します。 **ログファイルサフィックス**&#x200B;の下のAdobe Brand Visibility設定ページから値をコピーします。
+   b. **接尾辞**&#x200B;を変更します。 Adobe Brand Visibility 設定ページの&#x200B;**ログファイル接尾辞**&#x200B;から値をコピーします。
 
-9. **プッシュ頻度**&#x200B;を変更します。 **Log Interval**&#x200B;の下のAdobe Brand Visibility設定ページから値をコピーします。
+9. **プッシュ頻度**&#x200B;を変更します。Adobe Brand Visibility 設定ページの&#x200B;**ログ間隔**&#x200B;から値をコピーします。
 
    ![ログ間隔](/help/overview/assets/log-forwarding/akamai/akamai-log-interval.png)
 

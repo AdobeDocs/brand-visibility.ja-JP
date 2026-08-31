@@ -1,28 +1,18 @@
 ---
 title: エージェントトラフィックエラー
-description: Adobe Brand Visibilityが、サイトをクロールするAI エージェントが発生したHTTP エラーを検出する方法と、コンテンツのアクセシビリティとAIの可視性を向上させるために、それらのエラーを修正する方法について説明します。
+description: サイトをクロールする AI エージェントにより発生した HTTP エラーを Adobe Brand Visibility が検出し、問題を修正してコンテンツのアクセシビリティと AI の可視性を向上させる方法について説明します。
 feature: Opportunities
 autotag-review: '2026-07-15T17:28:13.287Z'
 TQID: 'https://experienceleague.adobe.com/PWMllnv-p7VBlmv6bZ8jUQtLPSGW3jMH3RuikgyRKKw'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: e0828736-236a-487b-a478-5a635455eadc
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-subfeature_v2:
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-  - id: e0ec491f-fe51-42b6-801c-1c0dfcc0e64f
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
-  - id: c1579802-ddd4-4214-8a91-97b2066abe11
-  - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
-  - id: d095671a-1355-40aa-8b5f-06c33c68080b
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: e0828736-236a-487b-a478-5a635455eadcid: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+subfeature_v2: id: e06fae5f-830b-4222-a469-b5e148d36465id: e0ec491f-fe51-42b6-801c-1c0dfcc0e64f
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: aa2f3246-cb95-4b30-8899-fdf7d73550ccid: c1579802-ddd4-4214-8a91-97b2066abe11id: cc72dcf1-72e1-48cc-b434-e7c27d62d67cid: d095671a-1355-40aa-8b5f-06c33c68080b
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1052
-ht-degree: 81%
+ht-degree: 100%
 
 ---
 
@@ -48,11 +38,11 @@ ht-degree: 81%
 
 ## 仕組み
 
-Adobe Brand Visibilityは、Athenaを介してCDN ログをクエリし、AI エージェントユーザーエージェントに404、403または5xx ステータスコードを返すURLを特定します。 ユーザーエージェントには、ChatGPT、Claude、Perplexity、Gemini が含まれます。 監査ごとに最大 500 個の URL が分析され、トラフィック量別にランク付けされます。 監査はデフォルトで毎週実行されます。
+Adobe Brand Visibility は、Athena 経由で CDN ログのクエリを実行し、AI エージェントユーザーエージェントに 404、403、5xx ステータスコードを返す URL を特定します。ユーザーエージェントには、ChatGPT、Claude、Perplexity、Gemini が含まれます。 監査ごとに最大 500 個の URL が分析され、トラフィック量別にランク付けされます。 監査はデフォルトで毎週実行されます。
 
-URL は、誤検出や古いデータを除外するために、表示される前に検証されます。 Adobe Brand Visibilityでは、各URLを再テストして現在のステータスを確認し、AI エージェントの応答を人間のブラウザーの応答と比較して、web クローラー固有の問題を特定します。
+URL は、誤検出や古いデータを除外するために、表示される前に検証されます。 Adobe Brand Visibility は、各 URL を再テストして現在のステータスを確認し、AI エージェントの応答と人間のブラウザー応答を比較して、web クローラー固有の問題を特定します。
 
-**404 エラー**&#x200B;の場合、候補には AI が活用されます。 そのため、Adobe Brand Visibilityでは、壊れたURLの構造とコンテンツを分析し、ユーザーの意図を維持する代替URLをレコメンドするとともに、信頼性スコアとレコメンデーションを説明する根拠を示します。
+**404 エラー**&#x200B;の場合、提案には AI が活用されます。そのため、Adobe Brand Visibility は、破損した URL の構造とコンテンツを分析し、ユーザーのインテントを維持する代替 URL を、信頼性スコアとレコメンデーションを説明する根拠とともに推奨します。
 
 **403 および 5xx エラー**&#x200B;の場合、テンプレートに基づいた候補が表示され、各エラータイプに対してターゲットにしたガイダンスが提供されます。
 
@@ -114,11 +104,11 @@ Frescopa デモ環境を使用したエージェントトラフィックエラ�
 
 **403 エラーが AI エージェントにのみ影響し、人間の訪問者に影響しないのはなぜですか？**
 
-セキュリティ設定やアクセス制御設定によっては、AI エージェントのユーザーエージェントが、人間が通常アクセスできるコンテンツにアクセスできなくなる場合があります。 Adobe Brand Visibilityでは、AI エージェントの応答と人間のブラウザー応答を比較することで、これらのケースにフラグを付けています。
+セキュリティ設定やアクセス制御設定によっては、AI エージェントのユーザーエージェントが、人間が通常アクセスできるコンテンツにアクセスできなくなる場合があります。 Adobe Brand Visibility は、AI エージェントの応答と人間のブラウザーの応答を比較することで、これらのケースに対して具体的にフラグを付けます。
 
 **誤検出はどのように除外されますか？**
 
-Adobe Brand Visibilityでは、URLを提案として表示する前に、現在のステータスを確認するためにURLを再テストし、AI エージェントの応答を人間のブラウザー応答と比較して、web クローラー固有の問題を特定します。 エラーを返さなくなった URL は表示されません。
+Adobe Brand Visibility は、URL を再テストして現在のステータスを確認してから候補として表示し、AI エージェントの応答と人間のブラウザー応答を比較して、クローラー固有の問題を特定します。エラーを返さなくなった URL は表示されません。
 
 **分析が更新される頻度はどれくらいですか？**
 
@@ -126,4 +116,4 @@ Adobe Brand Visibilityでは、URLを提案として表示する前に、現在�
 
 **監視対象の AI エージェントは何ですか？**
 
-Adobe Brand Visibilityは、ChatGPT、Claude、Perplexity、Geminiweb クローラーなど、検出されたすべてのAI エージェントユーザーエージェントパターンからのエラー応答を監視します。
+Adobe Brand Visibility は、ChatGPT、Claude、Perplexity、Gemini クローラーなど、検出されたすべての AI エージェントのユーザーエージェントパターンからのエラー応答を監視します。

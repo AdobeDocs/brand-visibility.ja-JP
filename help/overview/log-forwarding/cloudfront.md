@@ -1,43 +1,33 @@
 ---
 title: ログ転送 - CloudFront
-description: CloudFrontからAdobeにCDN ログを転送する方法について説明します。エージェント型トラフィックデータ収集のためにAdobe Brand VisibilityでS3 バケットを使用します。
+description: Adobe Brand Visibility でのエージェントトラフィックのデータ収集において、CloudFront からアドビの S3 バケットに CDN ログを転送する方法について説明します。
 feature: Agentic Traffic
 autotag-review: '2026-07-15T17:47:22.372Z'
 TQID: 'https://experienceleague.adobe.com/0aPeInYmcNRZLHUdABG2cEpT-dXb6GhEMoNUqMLMusY'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e69d5a42-0217-4ca5-9396-a9a826a170da
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: d3cdead0-685a-4489-9250-4bb709942f66
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e69d5a42-0217-4ca5-9396-a9a826a170daid: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: d3cdead0-685a-4489-9250-4bb709942f66id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 473
-ht-degree: 67%
+ht-degree: 100%
 
 ---
 
 
 # ログ転送：CloudFront {#log-forwarding-cloudfront}
 
-このページでは、エージェントトラフィックのデータ収集を行うために、CloudFront の CDN ログをアドビの S3 バケットに転送する方法について説明します。 Adobe Brand Visibility CDN設定ページを使用して、Adobe Brand Visibilityにオンボーディングします。 オンボーディングプロセスが完了したら、このページに記載されている手順に従って、CloudFront ダッシュボードでログ転送を設定します。
+このページでは、エージェントトラフィックのデータ収集を行うために、CloudFront の CDN ログをアドビの S3 バケットに転送する方法について説明します。 Adobe Brand Visibility にオンボードするには、Adobe Brand Visibility CDN 設定ページを使用します。オンボーディングプロセスが完了したら、このページに記載されている手順に従って、CloudFront ダッシュボードコンソールでログ転送を設定します。
 
-## ステップ 1: Adobe Brand Visibilityでのオンボーディング {#step-1}
+## 手順 1：Adobe Brand Visibility でのオンボーディング {#step-1}
 
-Adobe Brand Visibility ページ [https://abv.adobe.com/](https://abv.adobe.com/)で、次の操作を行います。
+Adobe Brand Visibility ページ（[https://abv.adobe.com/](https://abv.adobe.com/)）で、次の操作を行います。
 
-1. **ブランド管理**&#x200B;に移動します。
+1. 「**ブランド管理**」に移動します。
 
-1. 「**CDN**」ラベルをクリックします。
+1. **CDN** ラベルをクリックします。
 
    ![ブランド管理 - CDN ログ転送](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
@@ -71,17 +61,17 @@ Adobe Brand Visibility ページ [https://abv.adobe.com/](https://abv.adobe.com/
 
 1. 「**追加**」を選択し、ログを受信するサービス（この場合は **Amazon S3**）を選択します。
 
-1. **宛先**&#x200B;で、リソースを選択または作成します。 **バケット名**&#x200B;を入力します。Adobe Brand Visibility CDN設定ページから値をコピーできます。
+1. **宛先**&#x200B;で、リソースを選択または作成します。 **バケット名**&#x200B;を入力します。値は Adobe Brand Visibility CDN 設定ページからコピーできます。
 
    ![CloudFront バケット名](/help/overview/assets/log-forwarding/cloudfront/cloudfront-bucket-name.png)
 
 1. **追加設定**&#x200B;を指定します。
 
-   - **フィールド選択** - ログファイルフィールドを選択します。 Adobe Brand Visibility CDN設定ページの必須フィールドを参照してください。
+   - **フィールド選択** - ログファイルフィールドを選択します。 詳しくは、Adobe Brand Visibility CDN 設定ページの必須フィールドを参照してください。
 
      ![CloudFront フィールドの選択](/help/overview/assets/log-forwarding/cloudfront/cloudfront-field-selection.png)
 
-   - **パーティション設定** — Adobe Brand Visibility設定ページから&#x200B;**パス サフィックス**&#x200B;をコピーします。
+   - **パーティション** - Adobe Brand Visibility 設定ページから&#x200B;**パス接尾辞**&#x200B;をコピーします。
 
      ![CloudFront パーティション](/help/overview/assets/log-forwarding/cloudfront/cloudfront-partitioning.png)
 
@@ -95,13 +85,13 @@ Adobe Brand Visibility ページ [https://abv.adobe.com/](https://abv.adobe.com/
 
 ## クロスアカウント配信の標準ログを有効にする {#cross-account}
 
-**ソースアカウント** （CloudFront ディストリビューションを使用）は、**宛先アカウント** （Adobe Brand Visibility CDN設定ページに表示されているS3 バケット）にアクセスログを送信します。 両方のアカウントに適切な権限が必要です。
+（CloudFront ディストリビューションを使用する）**ソースアカウント**&#x200B;は、アクセスログを&#x200B;**宛先アカウント**（Adobe Brand Visibility CDN 設定ページに表示されている S3 バケット）に送信します。両方のアカウントに適切な権限が必要です。
 
 例：ソースアカウント `111111111111` は、宛先アカウント `222222222222` の S3 バケットにログを送信します。 [AWS コマンドラインインターフェイス](https://aws.amazon.com/cli/)を使用できます。
 
 >[!NOTE]
 >
->以下のコマンドで、配信先のARN値（`arn:aws:logs:us-east-1:222222222222:delivery-destination:cloudfront-delivery-destination`）をAdobe Brand Visibility設定ページの&#x200B;**配信先のARN**&#x200B;の値に置き換えます。
+>以下のコマンドでは、配信の宛先 ARN の値（`arn:aws:logs:us-east-1:222222222222:delivery-destination:cloudfront-delivery-destination`）を、Adobe Brand Visibility の設定ページの&#x200B;**配信の宛先 ARN** の値に置き換えます。
 
 ![配信の宛先 ARN](/help/overview/assets/log-forwarding/cloudfront/cloudfront-delivery-destination-arn.png)
 

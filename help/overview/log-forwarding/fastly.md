@@ -1,42 +1,33 @@
 ---
 title: ログ転送 - Fastly
-description: FastlyからAdobeにCDN ログを転送し、Adobe Brand Visibilityでエージェンティックトラフィックデータを収集する方法について説明します。
+description: Adobe Brand Visibility でのエージェントトラフィックのデータ収集において、Fastly から Adobe の S3 バケットに CDN ログを転送する方法について説明します。
 feature: Agentic Traffic
 autotag-review: '2026-07-15T17:51:11.580Z'
 TQID: 'https://experienceleague.adobe.com/HPUxzfbvA4DtdNmjgTMvVVv-WqtjPcAUeZmg8JdvL-s'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: d3cdead0-685a-4489-9250-4bb709942f66
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: d3cdead0-685a-4489-9250-4bb709942f66id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 390
-ht-degree: 72%
+ht-degree: 100%
 
 ---
 
 
 # ログ転送：Fastly {#log-forwarding-fastly}
 
-このページでは、エージェントトラフィックのデータ収集において、Fastly からアドビの S3 バケットに CDN ログを転送する方法について説明します。 Adobe Brand Visibility CDN設定ページを使用して、Adobe Brand Visibilityにオンボーディングします。 オンボーディングプロセスが完了したら、このページに記載されている手順に従って、Fastly web コンソールでログ転送を設定します。
+このページでは、エージェントトラフィックのデータ収集において、Fastly からアドビの S3 バケットに CDN ログを転送する方法について説明します。 Adobe Brand Visibility にオンボードするには、Adobe Brand Visibility CDN 設定ページを使用します。オンボーディングプロセスが完了したら、このページに記載されている手順に従って、Fastly web コンソールでログ転送を設定します。
 
-## ステップ 1: Adobe Brand Visibilityでのオンボーディング {#step-1}
+## 手順 1：Adobe Brand Visibility でのオンボーディング {#step-1}
 
-Adobe Brand Visibility ページ [https://abv.adobe.com/](https://abv.adobe.com/)で、次の操作を行います。
+Adobe Brand Visibility ページ（[https://abv.adobe.com/](https://abv.adobe.com/)）で、次の操作を行います。
 
-1. **ブランド管理**&#x200B;に移動します。
+1. 「**ブランド管理**」に移動します。
 
-1. 「**CDN**」ラベルをクリックします。
+1. **CDN** ラベルをクリックします。
 
    ![ブランド管理 - CDN ログ転送](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
@@ -63,10 +54,10 @@ Adobe Brand Visibility ページ [https://abv.adobe.com/](https://abv.adobe.com/
 | **プレースメント** | デフォルト |
 | **ログ形式** | 以下の&#x200B;**ログ形式文字列**&#x200B;の節に示されているログ形式文字列を使用します。 |
 | **タイムスタンプ形式** | `%Y-%m-%dT%H:%M:%S.000` |
-| **バケット名** | Adobe Brand Visibility設定ページから&#x200B;**バケット名**&#x200B;をコピーします。 ![バケット名](/help/overview/assets/log-forwarding/fastly/fastly-bucket-name.png) |
-| **ドメイン** | Adobe Brand Visibility設定ページから&#x200B;**Domain Name**&#x200B;をコピーします。 ![ドメイン名](/help/overview/assets/log-forwarding/fastly/fastly-domain-name.png) |
+| **バケット名** | Adobe Brand Visibility の設定ページから&#x200B;**バケット名**&#x200B;をコピーします。![バケット名](/help/overview/assets/log-forwarding/fastly/fastly-bucket-name.png) |
+| **ドメイン** | Adobe Brand Visibility の設定ページから&#x200B;**ドメイン名**&#x200B;をコピーします。![ドメイン名](/help/overview/assets/log-forwarding/fastly/fastly-domain-name.png) |
 | **アクセス方法** | **ユーザー資格情報** |
-| **ユーザー資格情報** | Adobe Brand Visibilityの設定ページから&#x200B;**アクセスキー**&#x200B;と&#x200B;**秘密鍵**&#x200B;をコピーします。 ![アクセスキー](/help/overview/assets/log-forwarding/common/access-keys.png) |
+| **ユーザー資格情報** | Adobe Brand Visibility の設定ページから&#x200B;**アクセスキー**&#x200B;と&#x200B;**シークレットキー**&#x200B;をコピーします。![アクセスキー](/help/overview/assets/log-forwarding/common/access-keys.png) |
 | **期間** | `300` |
 
 **ログ形式文字列：**
@@ -83,7 +74,7 @@ Adobe Brand Visibility ページ [https://abv.adobe.com/](https://abv.adobe.com/
 
 | フィールド | 説明 |
 | --- | --- |
-| **パス** | Adobe Brand Visibility設定ページから&#x200B;**Path**&#x200B;をコピーします。 ![パス](/help/overview/assets/log-forwarding/fastly/fastly-path.png) |
+| **パス** | Adobe Brand Visibility の設定ページから&#x200B;**パス**&#x200B;をコピーします。![パス](/help/overview/assets/log-forwarding/fastly/fastly-path.png) |
 | **ログ行の形式を選択** | 空白 |
 | **圧縮** | Gzip |
 | **冗長性レベル** | 標準 |

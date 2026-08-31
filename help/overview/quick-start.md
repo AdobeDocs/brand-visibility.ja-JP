@@ -1,51 +1,42 @@
 ---
 title: クイックスタート
-description: ブランドとドメインのオンボーディング、体験版のアクティベート、Adobe Brand Visibility（旧LLM Optimizer）のセットアップの実行方法について説明します。
+description: ブランドとドメインをオンボーディングし、体験版を有効化して、Adobe Brand Visibility（旧 LLM Optimizer）のセットアップを完了する方法について説明します。
 feature: Quickstart, Onboarding
 autotag-review: '2026-07-15T18:07:16.514Z'
 TQID: 'https://experienceleague.adobe.com/Hp5j1st4fkfiBVKTTL-eHQX6Ovmw61-2hX2g1T8Ui8Y'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: d00e9f03-e50b-4162-b143-0c0817c937c2
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9aid: d1956731-2adb-4bb7-8301-2b239254ac72
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bdid: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: d00e9f03-e50b-4162-b143-0c0817c937c2id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1234
-ht-degree: 49%
+ht-degree: 100%
 
 ---
 
 
 # クイックスタート
 
-Adobe Brand Visibilityを使い始めるには、オンボーディングプロセスを完了してください。 次に、カテゴリ、トピック、プロンプトをカスタマイズし、CDN ログ転送を設定し、完全なインサイトを得るために[ダッシュボード](/help/dashboards/dashboards-overview.md)を開きます。
+Adobe Brand Visibility の使用を開始するには、オンボーディングプロセスを完了します。次に、カテゴリ、トピック、プロンプトをカスタマイズし、CDN ログ転送を設定し、完全なインサイトを得るために[ダッシュボード](/help/dashboards/dashboards-overview.md)を開きます。
 
 >[!NOTE]
 >
->LLM Optimizerは、Adobe Brand Visibilityに進化しました。Adobeの最適化機能とSemrushのマーケットインテリジェンスを単一のワークフローで組み合わせたものです。 今日の顧客は、AIによる可視性のギャップがある場所から、機会の優先順位付けや最適化の展開まで、シームレスに移動してブランドの可視性を向上させることができます。
+>LLM Optimizer は Adobe Brand Visibility へと進化し、Adobe の最適化機能と Semrush のマーケットインテリジェンスを単一のワークフローに統合しました。お客様は、AI における可視性のギャップを把握し、オポチュニティに優先順位を付け、ブランドの可視性を向上させる最適化をデプロイするまでの一連の作業をシームレスに行えるようになりました。
 
 
 ## ブランド中心のエクスペリエンス {#brand-centric-experience}
 
-デフォルトでは、顧客はオンボーディング主導の設定により、焦点を絞ったブランドファーストのインターフェイスから始まります。 このインターフェイスでは、各組織は1つのアクティブなブランドと、選択できる追加の推奨ブランドから始まります。<!--Existing Adobe Brand Visibility customers will shift to this Brand Centric experience gradually.-->
+デフォルトでは、顧客はオンボーディング駆動型の設定により、焦点を当てたブランドファーストのインターフェイスで開始します。 このインターフェイスでは、各組織は 1 つのアクティブなブランドから開始し、追加の推奨ブランドから選択できます。<!--Existing Adobe Brand Visibility customers will shift to this Brand Centric experience gradually.-->
 
 ## オンボーディングの概要
 
-オンボーディングプロセスは、ドメインとブランド名のオンボーディングから開始します。 以下では、オンボーディングジャーニーの各部分と、できるだけ早くAdobe Brand Visibilityを使い始めるためのヒントについて詳しく説明します。
+オンボーディングプロセスは、ドメインとブランド名のオンボーディングから開始します。 オンボーディングジャーニーの各ステップについて、Adobe Brand Visibility をできるだけ早く使い始めるヒントとともに、以下で詳しく説明します。
 
-### Adobe Brand Visibilityによる公開ページへのアクセスを許可する
+### Adobe Brand Visibility による公開ページへのアクセスを許可
 
-正確なコンテンツと技術的なレコメンデーションを提供するには、Adobe Brand Visibilityで公開ページにアクセスする必要があります。 これは、安全な内部 web クローラー（Spacecat/1.0 ユーザーエージェント）を通じて実現されます。
+正確なコンテンツおよび技術的なレコメンデーションを提供するには、Adobe Brand Visibility は一般公開されているページにアクセスする必要があります。これは、安全な内部 web クローラー（Spacecat/1.0 ユーザーエージェント）を通じて実現されます。
 
 設定要件：
 
@@ -56,7 +47,7 @@ Adobe Brand Visibilityを使い始めるには、オンボーディングプロ�
 
 ## 手順 1：ブランド名とドメインをオンボード {#step-1-onboard-your-domain}
 
-Adobe Brand Visibilityを使い始めるには、まず体験版をアクティベートし、ブランド名とドメインをオンボーディングします。
+Adobe Brand Visibility の使用を開始するには、まず体験版を有効化し（該当する場合）、ブランド名とドメインをオンボーディングします。
 
 ### 体験版のアクティブ化
 
@@ -66,35 +57,35 @@ Adobe Brand Visibilityを使い始めるには、まず体験版をアクティ�
 
 AEM Cloud のお客様は、体験版をアクティブ化するために、次のいずれかを実行できます。
 
-* [Experience Hub](https://experienceleague.adobe.com/ja/docs/experience-manager-cloud-service/content/experience-hub/experience-hub)に移動し、お知らせカードを使用してAdobe Brand Visibilityを有効にします。 **Adobe Brand Visibilityを試す**&#x200B;を選択すると、[https://abv.adobe.com](https://abv.adobe.com)にリダイレクトされます。 IMS を介してログインし、ドメインとブランド名を入力してオンボーディングプロセスを開始します。
-* または、[https://abv.adobe.com](https://abv.adobe.com)に直接移動してログインします。
+* [Experience Hub](https://experienceleague.adobe.com/ja/docs/experience-manager-cloud-service/content/experience-hub/experience-hub) に移動し、製品のお知らせカードを使用して Adobe Brand Visibility をアクティブ化します。**Adobe Brand Visibility を試す**&#x200B;を選択すると、[https://abv.adobe.com](https://abv.adobe.com) にリダイレクトされます。IMS を介してログインし、ドメインとブランド名を入力してオンボーディングプロセスを開始します。
+* または、[https://abv.adobe.com](https://abv.adobe.com) に直接アクセスしてログインします。
 
-![Adobe Brand Visibility体験版](/help/overview/assets/llm-trial.png)
+![Adobe Brand Visibility 体験版](/help/overview/assets/llm-trial.png)
 
-#### Adobe AnalyticsとAdobe Customer Journey Analytics
+#### Adobe Analytics と Adobe Customer Journey Analytics
 
-Adobe AnalyticsとAdobe Customer Journey Analyticsをご利用のお客様の場合は、Experience Cloud ホームページにバナーが表示されます。
+Adobe Analytics と Adobe Customer Journey Analytics のお客様の場合は、Experience Cloud のホームページにバナーが表示されます。
 
-![Adobe Brand Visibility体験版バナーを開始する](/help/overview/assets/experience-cloud-llmo-trial-banner.png)でExperience Cloud ホームページ
+![Adobe Brand Visibility 体験版を開始のバナーが表示された Experience Cloud ホームページ](/help/overview/assets/experience-cloud-llmo-trial-banner.png)
 
 体験版は、次のいずれかの方法でアクティブ化できます。
 
-* バナーで「**Adobe Brand Visibility体験版を開始**」を選択します。
-* [https://abv.adobe.com](https://abv.adobe.com)に直接移動してログインします。
+* バナーで「**Adobe Brand Visibility 体験版を開始**」を選択します。
+* [https://abv.adobe.com](https://abv.adobe.com) に直接アクセスしてログインします。
 
 体験版がアクティブになったら、ブランド名とドメインのオンボーディングを続行します。
 
 >[!NOTE]
 >
-> * **無償体験版：** AEM CloudおよびAdobe Analytics/Customer Journey Analyticsのお客様は、無償体験版のAdobe Brand Visibilityを使用できます。
-> * **2026年4月1日以降に体験版をアクティベートするお客様**&#x200B;は、最大100個のプロンプト、1つのドメインを使用でき、1つの機会タイプに対して最大50個のURLに最適化をデプロイできます。
+> * **無料体験版：** AEM Cloud および Adobe Analytics／Customer Journey Analytics のお客様は、Adobe Brand Visibility の無料体験版を利用できます。
+> * **2026年4月1日（PT）以降に体験版を有効化したお客様**&#x200B;は、最大 100 件のプロンプトと 1 つのドメインを使用でき、1 つのオポチュニティタイプについて最大 50 個の URL に最適化をデプロイできます。
 > * **2026年4月1日（PT）より前に体験版をアクティブ化したお客様**&#x200B;は、既存の条件に従って、引き続き最大 200 個のプロンプトへのアクセス権が付与されます。
 >
 >含まれる制限を超えて使用するには、別途ライセンス契約が必要です。 アクセス権は「現状有姿」および「利用可能な範囲」で付与され、いつでも変更、制限、削除される場合があります。 詳しくは、アカウント担当者にお問い合わせください。
 
 #### ブランド名とドメインのオンボーディング
 
-Adobe Brand Visibilityを使用するには、ブランド名とドメインをオンボーディングする必要があります。
+Adobe Brand Visibility の使用を開始するには、ブランド名とドメインをオンボードします。
 
 1. ブランド名と関連ドメインを入力します。
 
@@ -102,23 +93,23 @@ Adobe Brand Visibilityを使用するには、ブランド名とドメインを�
 
 1. オンボーディングを完了します。
 
-   * 送信されたデータは、Adobe Brand Visibilityでドメインの分析とインサイトの生成に利用されます。
+   * 送信すると、Adobe Brand Visibility がドメインの分析を開始し、インサイトを生成します。
 
 >[!NOTE]
->新しく追加されたプロンプトは、処理が完了するまで[ブランドの可視性ビュー](/help/dashboards/brand-visibility-overview.md)に表示されません。
+>新しく追加したプロンプトは、処理が完了するまで[ブランドの可視性ビュー](/help/dashboards/brand-visibility-overview.md)に表示されません。
 
 >[!NOTE]
 >指定したドメインは、組織内のすべてのユーザーによって使用され、変更できません。
 
 オンボーディングフェーズ中に、カテゴリ、トピック、プロンプトの小さなセットが生成されます。 これらのプロンプトでのブランドプレゼンス分析は、サイトをオンボードした直後に使用できるようになります。
 
-また、Edge での最適化をデプロイする機能も使用できます。 詳しくは、[Edgeでの最適化 – よくある質問](/help/dashboards/optimize-at-edge/overview.md#frequently-asked-questions)を参照してください。
+また、Edge での最適化をデプロイする機能も使用できます。 詳しくは、[Edge での最適化 - よくある質問](/help/dashboards/optimize-at-edge/overview.md#frequently-asked-questions)を参照してください。
 
-さらに、トラフィック分析用に [CDN ログ転送](#step-4)を設定します。 Adobe Brand Visibilityなら、AI エージェントとリファラルトラフィックからブランドプレゼンスデータとインサイトを獲得し、ビジネス機会を特定して、AIによる可視性を強化するための推奨事項を処方できます。
+さらに、トラフィック分析用に [CDN ログ転送](#step-4)を設定します。Adobe Brand Visibility では、オポチュニティを特定し、AI での可視性を高める具体的なレコメンデーションを提供するために、ブランドプレゼンスデータと、エージェントトラフィックおよびリファラルトラフィックから得られるインサイトが必要です。
 
 ### AEM Cloud 以外のお客様
 
-組織が業務契約書を完成させた後、選択したドメインでAdobe Brand Visibilityにオンボーディングされます。 オンボーディングが完了したら、[https://abv.adobe.com](https://abv.adobe.com)でログインします。
+組織がビジネス契約を締結すると、組織が選択したドメインで Adobe Brand Visibility にオンボードされます。オンボーディングが完了したら、[https://abv.adobe.com](https://abv.adobe.com) にログインします。
 
 ## 手順 2：カテゴリ、トピック、プロンプトをカスタマイズ {#step-2-customize-categories-topics-and-prompts}
 
@@ -128,11 +119,11 @@ Adobe Brand Visibilityを使用するには、ブランド名とドメインを�
 
 カテゴリ、トピック、プロンプトは、次のように追加できます。
 
-* **カテゴリ** - **ブランド管理**&#x200B;に移動し、**カテゴリ**&#x200B;をクリックします。 カテゴリはグローバルレベルで定義され、ブランド管理の下にあるすべてのブランドに適用されます。
+* **カテゴリ** - **ブランド管理**&#x200B;に移動し、「**カテゴリ**」をクリックします。カテゴリはグローバルレベルで定義され、ブランド管理の下にあるすべてのブランドに適用されます。
 
   ![ナビゲーションにカテゴリを含むブランド管理](/help/assets/brand-centric-experience/llmo-app-shell.png)
 
-* **トピックとプロンプト** - **プロンプト管理**&#x200B;に移動して、特定のブランドのプロンプトを含むトピックとプロンプトを作成します。
+* **トピックとプロンプト** - **プロンプト管理**&#x200B;に移動して、特定のブランド向けのプロンプトを含むトピックとプロンプトを作成します。
 
 >[!NOTE]
 >LLM に尋ねる正確なプロンプトは、LLM によって開示されていないので、公開されていません。
@@ -143,17 +134,17 @@ Adobe Brand Visibilityを使用するには、ブランド名とドメインを�
 
 ## 手順 3：ブランドプレゼンスインサイト
 
-ドメインをオンボードした後、オンボーディング中に自動的に生成されたプロンプトに基づいて、ブランドプレゼンスビューに初期インサイトが表示されます。 独自のカテゴリー、トピック、プロンプトをカスタマイズすると、Adobe Brand Visibilityが入力したプロンプトに基づいてブランドプレゼンス分析を自動的にトリガーし、24時間以内に結果を表示します。
+ドメインをオンボードした後、オンボーディング中に自動的に生成されたプロンプトに基づいて、ブランドプレゼンスビューに初期インサイトが表示されます。 独自のカテゴリ、トピック、プロンプトをカスタマイズすると、Adobe Brand Visibility は指定したプロンプトに基づいてブランドプレゼンス分析を自動的にトリガーし、24 時間以内に結果を利用できるようになります。
 
-**ブランドプレゼンス**&#x200B;に移動し、ブランド ドロップダウンを使用してブランドプレゼンスを表示するブランドを選択します。 また、このエクスペリエンスでは、**すべてのブランド**&#x200B;レベルでブランドの可視性を確認することもできます。
+**ブランドプレゼンス**&#x200B;に移動し、ブランドドロップダウンを使用して、ブランドプレゼンスを表示するブランドを選択します。 また、このエクスペリエンスでは、**すべてのブランド**&#x200B;レベルでブランドの可視性を確認することもできます。
 
 ## 手順 4：CDN ログ転送の情報を指定 {#step-4}
 
-エージェント型トラフィックとリファラルトラフィックインサイトを活用するには、CDN ログ転送を登録して、Adobe Brand Visibilityがアクセスログを読み取れるようにします。
+エージェントトラフィックとリファラルトラフィックに関するインサイトを取得するには、CDN ログ転送を登録して、Adobe Brand Visibility がアクセスログを読み取れるようにします。
 
 ### CDN ログ転送
 
-**Brands Management**&#x200B;からCDN ログ転送情報を追加できます。**Brands Management**&#x200B;を開き、**CDN** ラベルをクリックします。
+**ブランド管理**&#x200B;から次のように CDN ログ転送情報を追加できます。**ブランド管理**&#x200B;を開き、**CDN** ラベルをクリックします。
 
 ![ブランド管理 - CDN ログ転送](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
@@ -165,10 +156,10 @@ Adobe Brand Visibilityを使用するには、ブランド名とドメインを�
 
 CDN ログ転送に関する情報を入力すると、左側のナビゲーションセクションから目的のダッシュボードにアクセスできます。
 
-* [&#x200B; ブランド ビュー](/help/dashboards/brand-visibility-overview.md)を表示し、可視性スコアを表示し、他のブランドの可視性に対するパフォーマンスを追跡します。
+* [ブランドの可視性ビュー](/help/dashboards/brand-visibility-overview.md)で、可視性スコアを表示し、他のブランドと比較したパフォーマンスを追跡します。
 * CDN ログ転送が設定されている場合は、[エージェントトラフィック](/help/dashboards/agentic-traffic.md)ダッシュボードと[リファラルトラフィック](/help/dashboards/referral-traffic.md)ダッシュボードを探索します。
 * [オポチュニティ](/help/dashboards/opportunities-overview.md)を使用して、コンテンツと技術的な改善点を特定します。
 * データを書き出してチームでコラボレーションしたり、同僚を招待して製品を使用したりできます。
 
-最後に、Adobe Brand Visibilityの機能を完全に理解するには、利用可能なすべての[&#x200B; ダッシュボード &#x200B;](/help/dashboards/dashboards-overview.md)を確認する必要があります。
+最後に、Adobe Brand Visibility の機能を十分に理解するには、利用可能なすべての[ダッシュボード](/help/dashboards/dashboards-overview.md)を確認することをお勧めします。
 
