@@ -109,7 +109,7 @@ AI での可視性は、ほんの一部にすぎません。 最適化の取り�
 
 このビデオでは、**ビジネスへの影響**&#x200B;ビューを紹介します。このビューは、Adobe Brand Visibility と Adobe Analytics を組み合わせることで、AI 経由のトラフィックがエンゲージメント、コンバージョン、収益にどのようにつながっているかを可視化し、AI を活用する真の価値を測定できるようにします。
 
->[!VIDEO](https://video.tv.adobe.com/v/3492503/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3492506/?captions=jpn&learn=on){transcript=true}
 
 ## 仕組み {#how-it-works}
 
