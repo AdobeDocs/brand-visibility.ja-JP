@@ -1,6 +1,6 @@
 ---
 title: Edge での最適化 - Fastly（BYOCDN）
-description: Adobe Brand VisibilityのEdgeでFastly BYOCDN for Optimizeを設定する方法について説明します。
+description: Adobe Brand Visibility の Edge での最適化に Fastly BYOCDN を設定する方法について説明します。
 feature: Opportunities
 autotag-review: '2026-07-15T17:50:43.991Z'
 TQID: 'https://experienceleague.adobe.com/Ueis3UcuGZz19FUJavq44dF3q3Irz2Ri4s7JTCB-H80'
@@ -19,9 +19,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 352
-ht-degree: 84%
+ht-degree: 100%
 
 ---
 
@@ -32,10 +32,10 @@ ht-degree: 84%
 
 **前提条件**
 
-Fastly VCL ルールを設定する前に、次のことを確認してください。
+Fastly VCL ルールを設定する前に、次の要件を満たしていることを確認してください。
 
 * ドメインの Fastly へのアクセス権。
-* Adobe Brand Visibility UIから取得したEdge Optimize API キー。 手順について詳しくは、[API キーの取得](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key)を参照してください。
+* Adobe Brand Visibility UI から取得された Edge Optimize API キー。手順について詳しくは、[API キーの取得](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key)を参照してください。
 * （オプション）ステージングルーティングをテストするには、[Staging API キー](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional)を参照してください。
 
 ## 設定
@@ -102,7 +102,7 @@ if (!req.http.x-edgeoptimize-config && req.http.x-edgeoptimize-request == "failo
 | Edge での最適化で `4XX` または `5XX` が返される | リクエストが再開され、デフォルトのオリジンから提供されます。 |
 | フェイルオーバー応答 | ヘッダー `x-edgeoptimize-fo: 1` を含みます。 |
 
-## ファイアウォールルールによるEdgeでの最適化を許可する（オプション）
+## ファイアウォールルールで Edge での最適化を許可（任意）
 
 {{waf-allowlist-setup}}
 

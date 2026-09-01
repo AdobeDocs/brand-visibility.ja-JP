@@ -17,9 +17,9 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
 source-git-commit: 3877e274f257e284b62a9623202f0d5b3d5cf059
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 741
-ht-degree: 92%
+ht-degree: 100%
 
 ---
 
@@ -38,11 +38,11 @@ ht-degree: 92%
 <!-- -->
 
 >[!NOTE]
->**Customer Journey Analytics** （CJA）を接続して、**ビジネスへの影響** タブに入力することもできます。CJAが有効になっています。 詳しくは、[Customer Journey Analytics統合](/help/dashboards/customer-journey-analytics-integration.md)を参照してください。
+>組織で **Customer Journey Analytics**（CJA）が有効になっている場合は、CJA を接続して「**ビジネスへの影響**」タブにデータを入力することもできます。詳しくは、[Customer Journey Analytics の統合](/help/dashboards/customer-journey-analytics-integration.md)を参照してください。
 
 <!-- ![Referral Page](/help/dashboards/assets/referral-traffic.png)-->
 
-このページでは次の内容について説明します。
+このページでは、次の内容について説明します。
 
 * [設定](#setup)
 * [フィルター](#filters)
@@ -85,7 +85,7 @@ ht-degree: 92%
 
 ダッシュボードには、次を含む主要指標が表示され、全体的なリファラルパフォーマンスがハイライト表示されます。
 
-* **LLMからのリファラルトラフィック** - AIが生成した回答の引用リンクをクリックした人間ユーザーからの総トラフィック。
+* **LLM からのリファラルトラフィック** - AI が生成した回答内の引用リンクをクリックした人間のユーザーからの総トラフィック。
 * **同意率** - 同意プロンプトを受け入れる訪問者の割合。
 * **バウンス率** - エンゲージメントイベントが発生しなかったリファラルソースからのセッションの割合。
 
@@ -101,7 +101,7 @@ The Top Referral URLs list surfaces your site's most visited pages from referral
 
 ## リファラルソースの詳細と URL パフォーマンス分析 {#traffic-details}
 
-リファラルソースの詳細と URL パフォーマンス分析テーブルは、トラフィック量と品質の両方を評価するのに役立ちます。 詳細については、各タブをクリックしてください。
+リファラルソースの詳細と URL パフォーマンス分析テーブルは、トラフィック量と品質の両方を評価するのに役立ちます。 各タブをクリックして、詳細を確認します。
 
 ![リファラルトラフィックの詳細](/help/dashboards/assets/traffic-details.png)
 

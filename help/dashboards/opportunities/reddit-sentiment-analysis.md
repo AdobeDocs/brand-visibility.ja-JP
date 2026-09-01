@@ -1,6 +1,6 @@
 ---
 title: Reddit のセンチメント分析
-description: Adobe Brand VisibilityがRedditのスレッドを分析して、AI 検索結果からブランド認知度や知名度を向上させるレコメンデーションを浮き彫りにする方法を説明します。
+description: Adobe Brand Visibility が Reddit のスレッドを分析し、AI 検索結果における自社ブランドの認識と可視性を向上させるレコメンデーションを提示する仕組みについて説明します。
 feature: Opportunities
 autotag-review: '2026-07-15T18:05:47.495Z'
 TQID: 'https://experienceleague.adobe.com/trt7J6hxXtRdGat8Ohhd32JkwwIAJ26G8M98pBrN1CY'
@@ -15,9 +15,9 @@ role_v2:
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1165
-ht-degree: 95%
+ht-degree: 100%
 
 ---
 
@@ -42,7 +42,7 @@ Reddit のセンチメント分析のオポチュニティは、ブランドプ�
 
 ## 仕組み
 
-Adobe Brand Visibilityは、AI システムによって引用されたReddit スレッドを、ブランドプレゼンスダッシュボードプロンプトセットのプロンプトでモニタリングします。 引用されたスレッドが検出されると、ブランド言及、センチメント、シェアオブボイス、AI 引用数に対するこれらのスレッドとそのコメントが分析されます。 さらに、マーケットの競合他社に対するブランドのパフォーマンスを比較し、センチメントを推進する繰り返しトピックを特定し、イメージのギャップに対処するためのレコメンデーションを生成します。
+Adobe Brand Visibility は、ブランドプレゼンスダッシュボードのプロンプトセットに含まれるプロンプトについて、AI システムが引用した Reddit スレッドを監視します。引用されたスレッドが検出されると、ブランド言及、センチメント、シェアオブボイス、AI 引用数に対するこれらのスレッドとそのコメントが分析されます。 さらに、マーケットの競合他社に対するブランドのパフォーマンスを比較し、センチメントを推進する繰り返しトピックを特定し、イメージのギャップに対処するためのレコメンデーションを生成します。
 
 プロンプトセットのプロンプトに対して Reddit のスレッドが引用されない場合、このオポチュニティはダッシュボードに表示されません。
 

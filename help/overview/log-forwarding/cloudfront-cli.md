@@ -21,28 +21,28 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 381
-ht-degree: 82%
+ht-degree: 100%
 
 ---
 
 
 # ログ転送：CloudFront（AWS CLI） {#log-forwarding-cloudfront-cli}
 
-このページでは、エージェントトラフィックのデータ収集において、CloudFront から CDN ログをアドビの S3 バケットに転送する方法について説明します。 Adobe Brand Visibility CDN設定ページを使用して、Adobe Brand Visibilityにオンボーディングします。 オンボーディングプロセスが完了したら、このページに記載されている手順に従って、[手順 2](#step-2-cli) の [AWS コマンドラインインターフェイス](https://aws.amazon.com/cli/)を使用してログ転送を設定します。
+このページでは、エージェントトラフィックのデータ収集において、CloudFront から CDN ログをアドビの S3 バケットに転送する方法について説明します。 Adobe Brand Visibility にオンボードするには、Adobe Brand Visibility CDN 設定ページを使用します。オンボーディングプロセスが完了したら、このページに記載されている手順に従って、[手順 2](#step-2-cli) の [AWS コマンドラインインターフェイス](https://aws.amazon.com/cli/)を使用してログ転送を設定します。
 
 >[!NOTE]
 >
 > このガイドでは、[AWS コマンドラインインターフェイス](https://aws.amazon.com/cli/)を使用してログ転送を設定する方法について説明します。 **CloudFront UI** を使用してログ転送を設定する場合は、[ログ転送：CloudFront](/help/overview/log-forwarding/cloudfront.md) を参照してください。
 
-## ステップ 1: Adobe Brand Visibilityでのオンボーディング {#step-1}
+## 手順 1：Adobe Brand Visibility でのオンボーディング {#step-1}
 
-Adobe Brand Visibility ページ [https://abv.adobe.com/](https://abv.adobe.com/)で、次の操作を行います。
+Adobe Brand Visibility ページ [https://abv.adobe.com/](https://abv.adobe.com/) で、次の操作を行います。
 
 1. **ブランド管理**&#x200B;に移動します。
 
-1. 「**CDN**」ラベルをクリックします。
+1. **CDN** ラベルをクリックします。
 
    ![ブランド管理 - CDN ログ転送](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
@@ -156,4 +156,4 @@ aws logs create-delivery \
   --record-fields 'date' 'time' 'x-edge-location' 'cs-method' 'cs(Host)' 'cs-uri-stem' 'sc-status' 'cs(Referer)' 'cs(User-Agent)' 'time-to-first-byte' 'sc-content-type' 'x-host-header'
 ```
 
-&lt;! – ドキュメントまたは製品値が変更された場合は、`--record-fields`と`--s3-delivery-configuration`をAdobe Brand Visibility CDN設定ページに表示されているフィールドリストとパスサフィックスに合わせます。—>
+&lt;!--ドキュメントまたは製品の値が変更された場合は、`--record-fields` と `--s3-delivery-configuration` を Adobe Brand Visibility の CDN 設定ページに表示されるフィールドリストおよびパスサフィックスに合わせます。-->

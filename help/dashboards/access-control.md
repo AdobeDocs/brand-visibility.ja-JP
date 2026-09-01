@@ -1,6 +1,6 @@
 ---
 title: アクセス制御
-description: Adobe Brand Visibilityにおける製品割り当てユーザーと組織ユーザーの違い、読み取り専用ユーザーのUIでの表示、および管理者によるAdobe Admin Consoleでのアクセスの割り当て方法について説明します。
+description: Adobe Brand Visibility における製品に割り当てられたユーザーと組織ユーザーの違い、読み取り専用ユーザーに UI で表示される内容、および管理者が Adobe Admin Console でアクセス権を割り当てる方法について説明します。
 feature: Customer Configuration
 autotag-review: '2026-07-15T16:44:26.227Z'
 TQID: 'https://experienceleague.adobe.com/km1BB-gqTl1U92LhHxbXtoH4MTA2tLXS3mPx5u9rEoQ'
@@ -17,16 +17,16 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 619
-ht-degree: 82%
+ht-degree: 100%
 
 ---
 
 
 # アクセス制御
 
-Adobe Brand Visibilityは、ユーザーペルソナに基づく基本的なアクセス制御をサポートしています。 この機能は&#x200B;**有料顧客**&#x200B;のみが使用でき、リクエストに応じて有効になります。 体験版のお客様は使用できません。
+Adobe Brand Visibility では、ユーザーペルソナに基づく基本的なアクセス制御がサポートされています。この機能は&#x200B;**有料顧客**&#x200B;のみが使用でき、リクエストに応じて有効になります。 体験版のお客様は使用できません。
 
 >[!IMPORTANT]
 >
@@ -44,7 +44,7 @@ Adobe Brand Visibilityは、ユーザーペルソナに基づく基本的なア�
 
 ## 組織ユーザー {#organizational-users}
 
-組織ユーザーとは、製品に割り当てられてい&#x200B;**ない**&#x200B;標準ユーザーのことです。 組織ユーザーの場合、[Adobe Brand Visibility ダッシュボード &#x200B;](/help/dashboards/dashboards-overview.md)および関連ビューに&#x200B;**読み取り専用** アクセスできます。 次の制限が適用されます。
+組織ユーザーとは、製品に割り当てられてい&#x200B;**ない**&#x200B;標準ユーザーのことです。 組織ユーザーの場合、[Adobe Brand Visibility ダッシュボード](/help/dashboards/dashboards-overview.md)および関連ビューへのアクセスは&#x200B;**読み取り専用**&#x200B;です。次の制限が適用されます。
 
 ### 顧客設定 {#customer-configuration-restrictions}
 
@@ -115,10 +115,10 @@ Adobe Brand Visibilityは、ユーザーペルソナに基づく基本的なア�
 
 ## ユーザーまたはグループへの製品の割り当て {#assign-product}
 
-組織の&#x200B;**システム管理者**&#x200B;は、[Adobe Admin Console](https://adminconsole.adobe.com/)を使用して、Adobe Brand Visibilityをユーザーまたはグループに割り当てることができます。
+組織の&#x200B;**システム管理者**&#x200B;は、[Adobe Admin Console](https://adminconsole.adobe.com/) を使用して、Adobe Brand Visibility をユーザーまたはグループに割り当てることができます。
 
 1. 組織の管理者権限を持つアカウントで [Adobe Admin Console](https://adminconsole.adobe.com/) にログインします。
-1. 製品割り当て機能を受け取る必要があるユーザーまたはグループに、Adobe Brand Visibility製品プロファイル（または組織の同等の製品使用権限）を割り当てます。
+1. Adobe Brand Visibility 製品プロファイル（または組織で同等の製品使用権限）を、製品に割り当てられた機能を利用させるユーザーまたはグループに割り当てます。
 
 手順について詳しくは、[Admin Console での製品の管理](https://helpx.adobe.com/jp/enterprise/using/manage-products.html)および[ユーザーグループの管理](https://helpx.adobe.com/jp/enterprise/using/user-groups.html)を参照してください。
 

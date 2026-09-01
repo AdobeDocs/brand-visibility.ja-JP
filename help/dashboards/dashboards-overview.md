@@ -1,6 +1,6 @@
 ---
 title: ダッシュボードの概要
-description: ここでは、Adobe Brand Visibility（旧LLM Optimizer）の各ダッシュボードについて説明します。 各リンクをクリックして、その機能の詳細を確認します。
+description: この記事では、Adobe Brand Visibility（旧 LLM Optimizer）の各ダッシュボードについて説明します。各リンクをクリックすると、その機能の詳細を確認できます。
 feature: Onboarding
 autotag-review: '2026-07-15T17:49:14.691Z'
 TQID: 'https://experienceleague.adobe.com/tF7WvqcuYsu--kShNo215zbbVg1fFQg-TXLH-YHQw0c'
@@ -16,18 +16,18 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 715
-ht-degree: 76%
+ht-degree: 100%
 
 ---
 
 
 # ダッシュボードの概要
 
-ダッシュボードの概要へようこそ。 Adobe Adobe Brand Visibilityのダッシュボードは、マーケターがAI 検索プラットフォームをまたいでブランドの可視性とセンチメントを追跡し、最適化の機会を特定して、処方箋を変更することで、引用やパフォーマンスを改善するのに役立ちます。
+ダッシュボードの概要へようこそ。 Adobe Brand Visibility のダッシュボードは、マーケターが AI 検索プラットフォームをまたいでブランドの可視性とセンチメントを追跡し、最適化のオポチュニティを特定し、引用とパフォーマンスを改善する規範的な変更を実装するのに役立ちます。
 
-主要なビューには、AIによる可視化、プロンプト管理、ブランドの可視性、エージェント型およびリファラルトラフィック、URL インスペクター、オポチュニティ、ブランド管理、Collaborationが含まれます。
+主要なビューには、AI の可視性、プロンプト管理、ブランドの可視性、エージェントトラフィックおよびリファラルトラフィック、URL インスペクター、オポチュニティ、ブランド管理、コラボレーションが含まれます。
 
 <!--
 CARDS
@@ -93,8 +93,8 @@ CARDS
         <div class="card" style="height: 100%; display: flex; flex-direction: column; height: 100%;">
             <div class="card-image">
                 <figure class="image x-is-16by9">
-                    <a href="./ai-visibility.md" title="AI可視化ダッシュボード" target="_blank" rel="referrer">
-                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-visibility-overview.png" alt="AI可視化ダッシュボード"
+                    <a href="./ai-visibility.md" title="AI の可視性ダッシュボード" target="_blank" rel="referrer">
+                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-visibility-overview.png" alt="AI の可視性ダッシュボード"
                              style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; overflow: hidden; display: block; margin: auto;">
                     </a>
                 </figure>
@@ -102,12 +102,12 @@ CARDS
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="./ai-visibility.md" target="_blank" rel="referrer" title="AI可視化ダッシュボード">AI表示ダッシュボード </a>
+                        <a href="./ai-visibility.md" target="_blank" rel="referrer" title="AI の可視性ダッシュボード">AI の可視性ダッシュボード</a>
                     </p>
-                    <p class="is-size-6">SEMRUSHのAIを利用した可視性により、瞬時に基準値を設定し、ブランドを中心とした実際の需要を確認することができます。</p>
+                    <p class="is-size-6">Semrush を利用した AI 可視性により、すぐにベースラインを把握し、ブランドに対する実際の需要を確認することができます。</p>
                 </div>
                 <a href="./ai-visibility.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
-                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
+                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
                 </a>
             </div>
         </div>
@@ -125,12 +125,12 @@ CARDS
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="./prompt-management.md" target="_blank" rel="referrer" title="プロンプト管理ダッシュボード"> プロンプト管理ダッシュボード </a>
+                        <a href="./prompt-management.md" target="_blank" rel="referrer" title="プロンプト管理ダッシュボード">プロンプト管理ダッシュボード</a>
                     </p>
                     <p class="is-size-6">プロンプト戦略ダッシュボードではプロンプトが推奨され、プロンプトライブラリダッシュボードではプロンプトを管理できます。</p>
                 </div>
                 <a href="./prompt-management.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
-                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
+                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
                 </a>
             </div>
         </div>
@@ -148,12 +148,12 @@ CARDS
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="./brand-visibility-overview.md" target="_blank" rel="referrer" title="ブランドの可視性ダッシュボード">ブランドの可視性ダッシュボード </a>
+                        <a href="./brand-visibility-overview.md" target="_blank" rel="referrer" title="ブランドの可視性ダッシュボード">ブランドの可視性ダッシュボード</a>
                     </p>
                     <p class="is-size-6">センチメント分析やその他のブランドのベンチマークなど、LLM 検索プラットフォームをまたいでブランドがどのように表示されるかを追跡します。</p>
                 </div>
                 <a href="./brand-visibility-overview.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
-                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
+                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
                 </a>
             </div>
         </div>
@@ -173,10 +173,10 @@ CARDS
                     <p class="headline is-size-6 has-text-weight-bold">
                         <a href="./agentic-traffic.md" target="_blank" rel="referrer" title="エージェントトラフィックダッシュボード">エージェントトラフィックダッシュボード</a>
                     </p>
-                    <p class="is-size-6">従来の分析では見逃されていた LLM からのトラフィックを明らかにし、AI による検出をエンゲージメントと売上高に結び付けるのに役立ちます。</p>
+                    <p class="is-size-6">従来の分析では見逃されていた LLM からのトラフィックを明らかにし、AI による検出をエンゲージメントと収益に結び付けるのに役立ちます。</p>
                 </div>
                 <a href="./agentic-traffic.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
-                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
+                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
                 </a>
             </div>
         </div>
@@ -196,10 +196,10 @@ CARDS
                     <p class="headline is-size-6 has-text-weight-bold">
                         <a href="./referral-traffic.md" target="_blank" rel="referrer" title="リファラルトラフィックダッシュボード">リファラルトラフィックダッシュボード</a>
                     </p>
-                    <p class="is-size-6">AI 生成の引用から発生した人間の訪問を測定し、実際の AI ユーザーエンゲージメントを検出できます。</p>
+                    <p class="is-size-6">AI 生成の引用から発生した人間の訪問数を測定し、実際の AI ユーザーエンゲージメントを把握します。</p>
                 </div>
                 <a href="./referral-traffic.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
-                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
+                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
                 </a>
             </div>
         </div>
@@ -219,10 +219,10 @@ CARDS
                     <p class="headline is-size-6 has-text-weight-bold">
                         <a href="./url-inspector.md" target="_blank" rel="referrer" title="URL インスペクターダッシュボード">URL インスペクターダッシュボード</a>
                     </p>
-                    <p class="is-size-6">AI 駆動型検索環境で所有コンテンツの URL のパフォーマンスを可視化します。</p>
+                    <p class="is-size-6">AI を活用した検索環境で所有 URL のパフォーマンスを可視化します。</p>
                 </div>
                 <a href="./url-inspector.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
-                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
+                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
                 </a>
             </div>
         </div>
@@ -245,7 +245,7 @@ CARDS
                     <p class="is-size-6">AI を活用した検索プラットフォームをまたいでブランドの可視性と引用パフォーマンスを向上させる実用的なインサイトを明らかにし、優先順位を付けます。</p>
                 </div>
                 <a href="./opportunities-overview.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
-                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
+                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
                 </a>
             </div>
         </div>
@@ -268,7 +268,7 @@ CARDS
                     <p class="is-size-6">同僚を共有ワークスペースに招待することで、部門横断的なチームワークを実現できます。</p>
                 </div>
                 <a href="./collaboration.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
-                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
+                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
                 </a>
             </div>
         </div>
@@ -286,12 +286,12 @@ CARDS
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="./customer-configuration.md" target="_blank" rel="referrer" title="ブランド管理ダッシュボード"> ブランド管理ダッシュボード </a>
+                        <a href="./customer-configuration.md" target="_blank" rel="referrer" title="ブランド管理ダッシュボード">ブランド管理ダッシュボード</a>
                     </p>
-                    <p class="is-size-6">Adobe Brand Visibilityでブランドを管理し、CDNと統合を設定できます。</p>
+                    <p class="is-size-6">Adobe Brand Visibility でブランドを管理し、CDN や統合を設定できます。</p>
                 </div>
                 <a href="./customer-configuration.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
-                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
+                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
                 </a>
             </div>
         </div>
