@@ -1,6 +1,6 @@
 ---
 title: Edge での最適化 - Cloudflare（BYOCDN）
-description: Adobe Brand VisibilityのEdgeでCloudflare BYOCDN for Optimizeを設定する方法について説明します。
+description: Adobe Brand Visibility の Edge での最適化に Cloudflare BYOCDN を設定する方法について説明します。
 feature: Opportunities
 autotag-review: '2026-07-15T17:46:02.378Z'
 TQID: 'https://experienceleague.adobe.com/ZgOX0yC8qyb13Y7YNCg3Y1A6Q3TSk9-mUQ8gthzQvLM'
@@ -23,7 +23,7 @@ topic_v2:
 source-git-commit: be8055daa845f59d08726a067200614b5e1656cd
 workflow-type: tm+mt
 source-wordcount: 1738
-ht-degree: 78%
+ht-degree: 99%
 
 ---
 
@@ -38,7 +38,7 @@ Cloudflare ワーカールーティングルールを設定する前に、以下
 
 * ドメインでワーカーが有効になっている Cloudflare アカウント。
 * Cloudflare のドメイン DNS 設定へのアクセス権。
-* Adobe Brand Visibility UIから取得したEdge Optimize API キー。 手順について詳しくは、[API キーの取得](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key)を参照してください。
+* Adobe Brand Visibility UI から取得された Edge Optimize API キー。 手順について詳しくは、[API キーの取得](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key)を参照してください。
 * （オプション）ステージングルーティングをテストするには、[Staging API キー](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional)を参照してください。
 
 ## ルーティングの仕組み
@@ -70,25 +70,25 @@ Edge での最適化バックエンドへのリクエストでは、次のヘッ
 
 ## 設定オプション
 
-EdgeでCloudflare for Optimizeを設定するには、次の2つの方法があります。
+Edge での最適化に Cloudflare を設定するには、次の 2 つの方法があります。
 
-* [**オプション 1: Adobe Brand Visibilityでのガイド付き設定（推奨）**](#option-1-guided-setup-in-adobe-brand-visibility) — Adobe Brand Visibilityを使用してワーカーをデプロイし、ルートを追加し、設定を検証します。
-* [**オプション 2：手動セットアップ**](#option-2-manual-setup) — ワーカーを自分で作成および設定するための手順を説明します。 このオプションは、既にドメインのCloudflare Workerがあり、Edge Optimize コードをそのドメインにマージする必要がある場合、またはデプロイメントを完全に制御したい場合に使用します。
+* [**オプション 1：Adobe Brand Visibility でのガイド付き設定（推奨）**](#option-1-guided-setup-in-adobe-brand-visibility) - Adobe Brand Visibility を使用してワーカーをデプロイし、ルートを追加し、設定を検証します。
+* [**オプション 2：手動設定**](#option-2-manual-setup) - ワーカーを自分で作成して設定する段階的な手順を提供します。 ドメインに既存の Cloudflare Worker が既に設定されており、既存のワーカーに Edge での最適化コードを結合する必要がある場合や、デプロイメントを完全に制御する場合は、このオプションを使用します。
 
-手動で設定するには、Workerをドメインに手動でリンクする必要があります。 「[&#x200B; ドメインへのルートの追加](#add-a-route-to-your-domain)」を参照してください。
+手動で設定するには、ワーカーをドメインに手動でリンクする必要があります。 詳しくは、[ドメインにルートを追加](#add-a-route-to-your-domain)を参照します。
 
-## 選択肢1:Adobe Brand Visibilityでのガイド付き設定
+## オプション 1：Adobe Brand Visibility でのガイド付き設定
 
 >[!VIDEO](https://video.tv.adobe.com/v/3502225/?captions=jpn&quality=12&learn=on){transcript=true}
 
-1. 設定するURLの&#x200B;**CDN設定**&#x200B;を開きます。
-2. **AI エージェントに最適化をデプロイ**&#x200B;で、必要に応じて&#x200B;**有効**&#x200B;を選択します。
-3. 「**Cloudflare**&#x200B;でルーティングをデプロイ」を選択します。
-4. 「**Cloudflare OAuthとの接続**」を選択します。 ワーカーとワーカーのルートを管理できるCloudflare ユーザーでログインし、適切なアカウントとゾーンへのアクセスを承認します。 Adobe Brand VisibilityにAPI トークンを入力する必要はありません。
-5. サイトのCloudflare ゾーンを選択します。 ターゲットホスト名にプロキシ化されたDNS レコードがあり、既存のカスタムワーカーまたは重複するワーカーのルートで処理されていないことを確認します。
+1. 設定する URL の **CDN 設定**&#x200B;を開きます。
+2. **AI エージェントに最適化をデプロイ**&#x200B;で、必要に応じて「**有効**」を選択します。
+3. 「**Cloudflare でルーティングをデプロイ**」を選択します。
+4. 「**Cloudflare OAuth との接続**」を選択します。 ワーカーとワーカーのルートを管理できる Cloudflare ユーザーでログインし、適切なアカウントとゾーンへのアクセスを承認します。 Adobe Brand Visibility に API トークンを入力する必要はありません。
+5. サイトの Cloudflare ゾーンを選択します。 ターゲットホスト名にプロキシ化された DNS レコードがあり、既存のカスタムワーカーまたは重複するワーカーのルートで処理されていないことを確認します。
 6. ガイド付きの手順に従って、専用ワーカーをデプロイし、ルートを追加し、設定を確認します。
 
-![Adobe Brand VisibilityからCloudflareにルーティングをデプロイ &#x200B;](/help/assets/optimize-at-edge/cloudflare-llmo-ui-deploy-via-automation.png)
+![Adobe Brand Visibility から Cloudflare にルーティングをデプロイ](/help/assets/optimize-at-edge/cloudflare-llmo-ui-deploy-via-automation.png)
 
 >[!NOTE]
 >
@@ -98,7 +98,7 @@ EdgeでCloudflare for Optimizeを設定するには、次の2つの方法があ�
 
 ワーカーを手動で作成および設定するには、次の手順に従います。.
 
-### 手順1:Cloudflare Workerの作成
+### 手順 1：Cloudflare ワーカーを作成
 
 1. Cloudflare ダッシュボードにログインします。
 2. サイドバーの&#x200B;**ワーカーとページ**&#x200B;に移動します。
@@ -108,13 +108,13 @@ EdgeでCloudflare for Optimizeを設定するには、次の2つの方法があ�
 
 ![Cloudflare ワーカーダッシュボード &#x200B;](/help/assets/optimize-at-edge/cloudflare-workers-dashboard.png)
 
-### 手順2：ワーカーコードの追加
+### 手順 2：ワーカーコードを追加
 
 ワーカーを作成したら、「**コードを編集**」をクリックし、デフォルトのコードを [worker.js](https://github.com/adobe/llmo-code-samples/blob/main/optimize-at-edge/cloudflare/automation/src/worker.js) のコードに置き換えます。 既に Cloudflare Worker がある場合は、既存のワーカーコードを、完全に置き換える代わりに、既存のワーカーコードに結合します。
 
 「**保存してデプロイ**」をクリックし、ワーカーを公開します。
 
-### 手順3：環境変数とシークレットの設定
+### 手順 3：環境変数とシークレットを設定
 
 環境変数には、API キーなどの機密性の高い設定が安全に保存されます。
 
@@ -134,7 +134,7 @@ EdgeでCloudflare for Optimizeを設定するには、次の2つの方法があ�
 
 ## ドメインにルートを追加 {#add-a-route-to-your-domain}
 
-手動セットアップを使用した場合は、手動でワーカーをドメインにリンクします。 このステップは、トラフィックのワーカーをアクティブにします。
+手動の設定を使用した場合は、手動でワーカーをドメインにリンクします。 この手順によって、トラフィック上でワーカーがアクティブ化されます。
 
 1. ワーカーの&#x200B;**設定**／**トリガー**&#x200B;に移動します。
 2. **ルート**&#x200B;の下にある「**ルートを追加**」をクリックします。
@@ -187,7 +187,7 @@ Cloudflare ワーカーは、次のロジックを実装します。
 
 コードの上部にある設定定数を変更して、ワーカーの動作をカスタマイズできます。
 
-### エージェント型ボット リスト
+### エージェント型ボットリスト
 
 `AGENTIC_BOTS` 配列を変更して、ユーザーエージェントを追加または削除します。
 
@@ -218,7 +218,7 @@ const TARGETED_PATHS = null;
 const TARGETED_PATHS = ['/', '/page.html', '/products', '/about-us'];
 ```
 
-### フェールオーバー設定
+### フェイルオーバー設定
 
 デフォルトでは、Edge での最適化から 4XX または 5XX エラーが発生した場合、ワーカーはフェイルオーバーします。 この動作をカスタマイズします。
 
@@ -236,7 +236,7 @@ const FAILOVER_ON_4XX = false;
 const FAILOVER_ON_5XX = false;
 ```
 
-### 重要な検討事項
+### 重要な考慮事項
 
 * **フェイルオーバー動作：** Edge での最適化がエラー（4XX または 5XX ステータスコード）を返した場合や、ネットワークエラーによりリクエストが失敗した場合、ワーカーは自動的にオリジンサーバーにフェイルオーバーします。 フェイルオーバーでは、オリジンドメインとして `EDGE_OPTIMIZE_TARGET_HOST` が使用されます（Fastly の `F_Default_Origin` やCloudFront の `Default_Origin` と同様）。 フェイルオーバー応答には、監視やデバッグに使用できる `x-edgeoptimize-fo: 1` ヘッダーが含まれます。
 
@@ -263,7 +263,7 @@ const FAILOVER_ON_5XX = false;
 | リクエストが無効なホストで失敗する | `EDGE_OPTIMIZE_TARGET_HOST` にプロトコル（例：`https://`）が含まれています。 | プロトコルなしのドメイン名のみを使用します（例：`https://example.com` ではなく `example.com`）。 |
 | フェイルオーバー中の 530 エラー | Cloudflare がオリジンに接続できないか、フェイルオーバーリクエストに無効なヘッダーがあります。 | フェイルオーバー機能で Edge での最適化ヘッダーが削除されていることを確認します。 オリジンがアクセス可能で、DNS が正しく設定されていることを検証します。 |
 
-## ファイアウォールルールで Edge での最適化を許可する（任意）
+## ファイアウォールルールで Edge での最適化を許可（任意）
 
 {{waf-allowlist-setup}}
 
@@ -305,7 +305,7 @@ curl -svo /dev/null https://www.example.com/page.html \
 | `x-edgeoptimize-request-id` | 存在 - 一意のリクエスト ID が含まれます | 不在 |
 | `x-edgeoptimize-fo` | フェイルオーバーが発生した場合のみ存在（値：`1`） | 不在 |
 
-トラフィックルーティングのステータスは、Adobe Brand Visibility UIでも確認できます。 **顧客設定**&#x200B;に移動し、**CDN設定** タブを選択します。
+トラフィックルーティングのステータスは、Adobe Brand Visibility UI でも確認できます。 **顧客設定**&#x200B;に移動し、「**CDN 設定**」タブを選択します。
 
 ![AI エージェントへ最適化をデプロイ - 完了](/help/assets/optimize-at-edge/byocdn-CDN-traffic-routed-tick-cloudflare.png)
 

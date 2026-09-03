@@ -1,6 +1,6 @@
 ---
 title: API キーの取得
-description: Adobe Brand Visibilityから実稼動環境とステージング Edge Optimize API キーを取得する方法。
+description: Adobe Brand Visibility から本番環境およびステージング環境の Edge Optimize API キーを取得する方法。
 feature: Opportunities
 autotag-review: '2026-07-15T18:05:12.505Z'
 TQID: 'https://experienceleague.adobe.com/X3vIzxrlaqJ5Mx3K8rOpX2QqgGyxT6p8qfdLzTWC1gQ'
@@ -20,14 +20,14 @@ topic_v2:
 source-git-commit: 5fccad27de627c8685a0cfe51de3ce78205ab8e2
 workflow-type: tm+mt
 source-wordcount: 332
-ht-degree: 85%
+ht-degree: 100%
 
 ---
 
 
 # API キーの取得
 
-CDNを設定する前に、Adobe Brand Visibility UIからEdge Optimize API キーを取得します。 ライブトラフィックには、**本番環境**&#x200B;の API キーが必要です。 オプションで、**ステージング環境**&#x200B;の API キーを取得して、最初にステージング環境のホスト名でルーティングをテストすることもできます。
+CDN を設定する前に、Adobe Brand Visibility UI から Edge Optimize API キーを取得します。 ライブトラフィックには、**本番環境**&#x200B;の API キーが必要です。 オプションで、**ステージング環境**&#x200B;の API キーを取得して、最初にステージング環境のホスト名でルーティングをテストすることもできます。
 
 ## 本番環境の API キー
 

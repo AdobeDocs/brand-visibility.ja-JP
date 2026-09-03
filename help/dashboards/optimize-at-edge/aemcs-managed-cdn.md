@@ -1,6 +1,6 @@
 ---
 title: Edge での最適化 - AEM Cloud Service の管理による CDN（Fastly）
-description: Adobe Brand VisibilityのEdgeで、AEM Cloud Service Managed CDN （Fastly） for Optimizeを設定する方法について説明します。
+description: Adobe Brand Visibility で Edge での最適化を使用するのに AEM Cloud Service Managed CDN（Fastly）を設定する方法について説明します。
 feature: Opportunities
 autotag-review: '2026-07-15T16:49:32.275Z'
 TQID: 'https://experienceleague.adobe.com/2-IzfF1iTEzW-gpqPA-t3mffRuhMxaKi1Dp0A62IZ9U'
@@ -24,7 +24,7 @@ topic_v2:
 source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
 workflow-type: tm+mt
 source-wordcount: 843
-ht-degree: 84%
+ht-degree: 100%
 
 ---
 
@@ -81,9 +81,9 @@ Edge での最適化へのエージェントトラフィックのルーティン
 
 以下のリストを使用して、エラーを特定し、指示に従います。
 
-1. **ユーザーはAdobe Brand Visibility製品にアクセスできません**
+1. **ユーザーが Adobe Brand Visibility 製品へのアクセス権を持っていない**
 
-   **原因：** Adobe IMSアカウントには、ユーザープロファイルにAdobe Brand Visibility製品コンテキストがありません。 これは、有料のお客様が CDN ルーティングを設定するために必要です。
+   **原因：**&#x200B;ユーザーアカウントの Adobe IMS プロファイルには、Adobe Brand Visibility の製品コンテキストがありません。 これは、有料のお客様が CDN ルーティングを設定するために必要です。
 
    **レコメンデーション：**&#x200B;組織管理者により、Adobe Admin Console で **Adobe LLM Optimizer ユーザー**&#x200B;製品プロファイルが割り当てられていることを確認します。
 
@@ -101,7 +101,7 @@ Edge での最適化へのエージェントトラフィックのルーティン
 
 4. **サイトプローブエラー**
 
-   **原因：** ルーティング設定中にAdobe Brand Visibilityがサイトにアクセスできませんでした。 これは、サイトがダウンしている、未到達、リクエストがタイムアウトした場合に発生することがあります。
+   **原因：** Adobe Brand Visibility がルーティング設定中にサイトに到達できませんでした。 これは、サイトがダウンしている、未到達、リクエストがタイムアウトした場合に発生することがあります。
 
    **レコメンデーション：**&#x200B;サイトが一般にアクセス可能で、有効な応答を返していることを確認してから、もう一度試してください。
 
@@ -109,13 +109,13 @@ Edge での最適化へのエージェントトラフィックのルーティン
 
    **原因：**&#x200B;設定中にプローブを実行すると、サイトが予期しない HTTP ステータス（2xx または 301 以外）が返されました。
 
-   **推奨事項：** Adobe Brand Visibilityに登録されている基本URLに対して、サイトが正常な応答（2xx）を返していることを確認してから、再試行してください。
+   **レコメンデーション：** Adobe Brand Visibility に登録されているベース URL に対して、サイトが正常な応答（2xx）を返していることを確認してから、もう一度試してください。
 
 6. **アップストリーム IMS サービスでの認証に失敗した**
 
    **原因：**&#x200B;セッションの有効期限が切れたか、ルーティングリクエスト中に Adobe IMS との認証に問題が発生した可能性があります。
 
-   **推奨事項：** Adobe Brand Visibilityからログアウトして再度ログインし、ルーティングを再度有効にしてみてください。
+   **レコメンデーション：** Adobe Brand Visibility からログアウトして再度ログインし、ルーティングをもう一度有効にしてみてください。
 
 問題が解決しない場合は、アドビのアカウントチームまたは `abv-at-edge@adobe.com` にお問い合わせください。
 
@@ -157,9 +157,9 @@ Edge での最適化へのエージェントトラフィックのルーティン
    | `x-edgeoptimize-request-id` | 存在 - 一意のリクエスト ID が含まれます | 不在 |
    | `x-edgeoptimize-fo` | フェイルオーバーが発生した場合のみ存在（値：`1`） | 不在 |
 
-4. **Adobe Brand Visibilityのルーティング状況を確認**
+4. **Adobe Brand Visibilityizer のルーティングステータスを確認**
 
-   Adobe Brand Visibility UIでルーティングを確認することもできます。 **ブランド管理**&#x200B;に移動し、**CDN** ラベルをクリックします。 ルーティングがアクティブな場合、「**AI エージェントへ最適化をデプロイ**」セクションに「**完了**」と表示されます。
+   Adobe Brand Visibility UI でルーティングを確認することもできます。 **ブランド管理**&#x200B;に移動し、**CDN** ラベルをクリックします。 ルーティングがアクティブな場合、「**AI エージェントへ最適化をデプロイ**」セクションに「**完了**」と表示されます。
 
    ![AI エージェントへ最適化をデプロイ - 完了](/help/assets/optimize-at-edge/cs-fastly-disable-button.png)
 
