@@ -25,7 +25,7 @@ ht-degree: 100%
 
 LLM Optimizer が Adobe Brand Visibility へと進化し、アドビの最適化機能と Semrush のマーケットインテリジェンスを単一のワークフローでどのように組み合わせたかを説明します。 お客様は、AI における可視性のギャップを把握し、オポチュニティに優先順位を付け、ブランドの可視性を向上させる最適化をデプロイするまでの一連の作業をシームレスに行えるようになりました。
 
->[!VIDEO](https://video.tv.adobe.com/v/3496515/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3496516/?captions=jpn&learn=on){transcript=true}
 
 ## よくある質問
 
