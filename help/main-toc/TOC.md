@@ -1,22 +1,22 @@
 ---
-user-guide-title: アドビブランドの可視性
-breadcrumb-title: アドビブランドの可視性
-user-guide-description: Adobe Brand Visibilityでブランドを向上。 言及を追跡し、インサイトを明らかにし、AI 駆動型の検索を活用できます。 可視性を制御して、今すぐ最適化を開始しましょう。
+user-guide-title: Adobe Brand Visibility
+breadcrumb-title: Adobe Brand Visibility
+user-guide-description: Adobe Brand Visibility でブランドを強化します。 言及を追跡し、インサイトを明らかにし、AI 駆動型の検索を活用できます。 可視性を制御して、今すぐ最適化を開始しましょう。
 color: red
-source-git-commit: dcc8af3b2faa3aa9ea7530ee7a9b2487fbcb7c40
+source-git-commit: 7758252b2bbb4acd1b95595996008c348df310a7
 workflow-type: tm+mt
-source-wordcount: '223'
-ht-degree: 78%
+source-wordcount: '225'
+ht-degree: 100%
 
 ---
 
 
-# アドビブランドの可視性 {#using}
+# Adobe Brand Visibility {#using}
 
-+ [アドビブランドの可視性](/help/home.md)
-+ Adobe Brand Visibility Essentials{#essentials}
-  + [Adobe Brand Visibilityの新機能](/help/overview/whats-new.md)
-  + [Adobe Brand Visibilityの概要](/help/overview/overview.md)
++ [Adobe Brand Visibility](/help/home.md)
++ Adobe Brand Visibility の基本{#essentials}
+  + [Adobe Brand Visibility の新機能](/help/overview/whats-new.md)
+  + [Adobe Brand Visibility の概要](/help/overview/overview.md)
   + [クイックスタート](/help/overview/quick-start.md)
   + [ベストプラクティス](/help/tutorials/best-practices.md)
   + [追跡するカテゴリ、トピック、プロンプト、その他のベストプラクティス](/help/overview/best-practices-topics-prompts.md)
@@ -27,8 +27,9 @@ ht-degree: 78%
   + [プロンプト管理](/help/dashboards/prompt-management.md)
   + ブランドの可視性{#brand-visibility}
     + [ブランドの可視性の概要](/help/dashboards/brand-visibility-overview.md)
-    + [ブランドプレゼンス（Semrushを活用）](/help/dashboards/brand-presence-semrush.md)
+    + [ブランドプレゼンス（Semrush を活用）](/help/dashboards/brand-presence-semrush.md)
     + [ブランドプレゼンス（体験版）](/help/dashboards/brand-presence-trial.md)
+    + [ブランド要求](/help/dashboards/brand-claims.md)
   + [エージェントトラフィック](/help/dashboards/agentic-traffic.md)
   + [リファラルトラフィック](/help/dashboards/referral-traffic.md)
   + [URL インスペクター](/help/dashboards/url-inspector.md)
@@ -39,8 +40,8 @@ ht-degree: 78%
     + [robots.txt によってブロックされたトラフィック](/help/dashboards/opportunities/traffic-blocked-by-robots.md)
     + [コンテンツの可視性を回復](/help/dashboards/opportunities/recover-content-visibility.md)
     + [LLM に対応した概要を追加](/help/dashboards/opportunities/add-llm-friendly-summaries.md)
-    + [関連する FAQ の追加](/help/dashboards/opportunities/add-relevant-faqs.md)
-    + [マルチメディアトランスクリプト要約の追加](/help/dashboards/opportunities/add-multimedia-transcript-summaries.md)
+    + [関連する FAQ を追加](/help/dashboards/opportunities/add-relevant-faqs.md)
+    + [マルチメディアトランスクリプトの概要の追加](/help/dashboards/opportunities/add-multimedia-transcript-summaries.md)
     + [目次の追加](/help/dashboards/opportunities/add-table-of-contents.md)
     + [複雑なコンテンツの簡素化](/help/dashboards/opportunities/simplify-complex-content.md)
     + [Wikipedia 分析](/help/dashboards/opportunities/wikipedia-analysis.md)
@@ -76,9 +77,9 @@ ht-degree: 78%
   + [アクセス制御](/help/dashboards/access-control.md)
   + [Adobe Analytics との統合](/help/dashboards/adobe-analytics-integration.md)
   + [Google Analytics との統合](/help/dashboards/google-analytics-integration.md)
-  + [Customer Journey Analyticsとの連携](/help/dashboards/customer-journey-analytics-integration.md)
-  + [Semrushの候補](/help/dashboards/semrush-suggestions.md)
-  + [引用試行](/help/dashboards/citation-attempt.md)
+  + [Customer Journey Analytics との統合](/help/dashboards/customer-journey-analytics-integration.md)
+  + [Semrush の提案](/help/dashboards/semrush-suggestions.md)
+  + [引用の試行](/help/dashboards/citation-attempt.md)
   + [合成ペルソナ](/help/dashboards/synthetic-personas.md)
-+ {hide-from-toc}[非表示の使用v1](hidden-use-v1.md)
-+ {hide-from-toc}[非表示の使用v2](hidden-use-v2.md)
++ {hide-from-toc}[非表示の使用 v1](hidden-use-v1.md)
++ {hide-from-toc}[非表示の使用 v2](hidden-use-v2.md)
