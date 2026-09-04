@@ -1,9 +1,14 @@
 ---
 title: ブランドプレゼンス（Semrush を活用）
 description: Semrush を活用したブランドプレゼンスにより、競合情報、対応する AI プラットフォーム、分析がどのように拡充されるかを説明します。
-source-git-commit: 0bdb46552db4e3762f4e5389bf5384ca1ac066fa
-workflow-type: ht
-source-wordcount: '258'
+autotag-review: '2026-09-04T18:59:12.843Z'
+TQID: 'https://experienceleague.adobe.com/lwz9kbu2knkCuvet60Ch8VsC-6VuVucY4m2q3hUqvnI'
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: aa2f3246-cb95-4b30-8899-fdf7d73550ccid: e1e0219c-f879-479f-8427-888ed2a6e9c2
+source-git-commit: a62895eac19cd3c94377f96db247ad1a834004c5
+workflow-type: tm+mt
+source-wordcount: 258
 ht-degree: 100%
 
 ---
