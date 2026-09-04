@@ -3,9 +3,14 @@ title: AI 可視性
 description: Adobe Brand Visibility（旧 LLM Optimizer）で Semrush Enterprise AIO を活用したAI の可視化ダッシュボードを使用し、AI を活用した検索やディスカバリー体験でブランドがどのように表示されているかをベンチマークする方法について説明します。
 autotag-review: '2026-09-04T18:56:45.224Z'
 TQID: 'https://experienceleague.adobe.com/hkyfOtcPOAd4O3JZ5skQoaPPgx-HRVqUWFi9ihiI0t4'
-product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2: id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
-topic_v2: id: aa2f3246-cb95-4b30-8899-fdf7d73550ccid: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+product_v2:
+  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2:
+  - id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
+topic_v2:
+  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
+  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: a62895eac19cd3c94377f96db247ad1a834004c5
 workflow-type: tm+mt
 source-wordcount: 2476
