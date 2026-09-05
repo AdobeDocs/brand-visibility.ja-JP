@@ -1,9 +1,24 @@
 ---
 title: リリースノート
 description: 各リリースの新機能、機能強化、バグ修正など、Adobe Brand Visibilityのリリースノートを確認します。
-source-git-commit: 9ef6b50a0aec5f525f739c384a9d18257e569a4b
+autotag-review: '2026-09-04T18:57:21.759Z'
+TQID: 'https://experienceleague.adobe.com/Is6-9GeRsgT-OURiwEVBQw7dktz0DpBGgs4OIrWbUKc'
+product_v2:
+  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2:
+  - id: c898dfb2-0885-42fb-b2af-b2d756752646
+  - id: ce425a62-d677-4226-bccd-fea5dcf04388
+  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+topic_v2:
+  - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
+  - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
+  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+  - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
+source-git-commit: a62895eac19cd3c94377f96db247ad1a834004c5
 workflow-type: tm+mt
-source-wordcount: '2044'
+source-wordcount: 2044
 ht-degree: 3%
 
 ---
