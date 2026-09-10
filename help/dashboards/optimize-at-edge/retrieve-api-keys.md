@@ -18,7 +18,7 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 5fccad27de627c8685a0cfe51de3ce78205ab8e2
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 332
 ht-degree: 100%
 

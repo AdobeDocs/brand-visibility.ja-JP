@@ -19,9 +19,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 0ddc796d1683e40259ac967afd6ea53969eb3faa
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1252
-ht-degree: 95%
+ht-degree: 100%
 
 ---
 
@@ -80,7 +80,7 @@ Akamai を Edge での最適化用に設定するには、2 つの方法があ�
 
 >[!NOTE]
 >
->ガイド付き設定は、対象アカウントの早期アクセス機能として利用できます。 オンボーディングに関するサポートについては、Adobeのアカウントチームにお問い合わせいただくか、[abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com)まで電子メールでお問い合わせください。
+>ガイド付き設定は、対象アカウントの早期アクセス機能として利用できます。 オンボーディングに関するサポートについて詳しくは、アドビのアカウントチームにお問い合わせいただくか、[abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com) までメールでお問い合わせください。
 
 ## オプション 2：手動設定
 
@@ -135,7 +135,7 @@ Akamai を Edge での最適化用に設定するには、2 つの方法があ�
 ### &#x200B;5. 受信リクエストヘッダーを変更
 
 次の受信リクエストヘッダーを設定します。
-Adobe Brand Visibilityから取得したAPI キーへの`x-edgeoptimize-api-key`
+`x-edgeoptimize-api-key` を Adobe Brand Visibility から取得した API キーに
 `x-edgeoptimize-config` コピー先： `LLMCLIENT=TRUE;`
 `x-edgeoptimize-url` を `{{builtin.AK_URL}}` に
 
@@ -169,14 +169,14 @@ Adobe Brand Visibilityから取得したAPI キーへの`x-edgeoptimize-api-key`
 
 サイトフェイルオーバー設定には、フェイルオーバー動作（メインの optimize-at-edge ルーティングルール内で設定）と、個別のフェイルオーバーテストヘッダールールの 2 つの部分かがあります。
 
-#### 9a. サイト フェールオーバー動作（メインのエッジで最適化ルーティングルール内）
+#### 9a. サイトフェイルオーバー動作（メインの optimize-at-edge ルーティングルール内）
 
 メインの Optimize-at-Edge ルーティングルール内に、**サイトフェイルオーバー動作**&#x200B;という名の子ルールを作成します。 **Match Any** に設定し、次の条件を追加します。
 
 * **応答ステータスコード**&#x200B;は `400` ～ `599` の範囲にあります。
 * **オリジンタイムアウト**&#x200B;は `Yes` です。
 
-サイト フェールオーバー動作と詳細XML スニペットを子ルールに追加します。
+サイトフェイルオーバー動作と詳細な XML スニペットを子ルールに追加します。
 
 >[!IMPORTANT]
 >
@@ -198,7 +198,7 @@ Adobe Brand Visibilityから取得したAPI キーへの`x-edgeoptimize-api-key`
 
 ![フェイルオーバー動作](/help/assets/optimize-at-edge/akamai-step9-failover-behaviors.png)
 
-#### 9b. フェールオーバーテストヘッダールール（兄弟ルール）
+#### 9b. フェイルオーバーテストヘッダールール（兄弟ルール）
 
 >[!IMPORTANT]
 >
