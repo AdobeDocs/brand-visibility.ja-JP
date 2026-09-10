@@ -4,24 +4,15 @@ description: Adobe Brand Visibility の Edge での最適化で、Akamai BYOCDN 
 feature: Opportunities
 autotag-review: '2026-07-15T17:40:02.356Z'
 TQID: 'https://experienceleague.adobe.com/XlHpXbtxqPl-XQQKWeQc3rbsizCT7U0TF1bQkyv0iM8'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3aid: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 0ddc796d1683e40259ac967afd6ea53969eb3faa
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1252
-ht-degree: 95%
+ht-degree: 100%
 
 ---
 
@@ -47,7 +38,7 @@ Akamai を Edge での最適化用に設定するには、2 つの方法があ�
 
 ## オプション 1：Adobe Brand Visibility でのガイド付き設定
 
->[!VIDEO](https://video.tv.adobe.com/v/3497588/?captions=jpn&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3497578/?quality=12&learn=on){transcript=true}
 
 ガイド付き設定には、お客様の Akamai アカウントに EdgeGrid API クライアントが必要です。また、対象プロパティのグループと契約に対する **Property Manager（PAPI）- 読み取り／書き込み**&#x200B;アクセス権、および Akamai のステージング環境と本番環境でプロパティのバージョンをアクティベートする権限が必要です。 Adobe Brand Visibility は、これらの認証情報を設定時にのみ使用し、保存しません。
 
@@ -80,7 +71,7 @@ Akamai を Edge での最適化用に設定するには、2 つの方法があ�
 
 >[!NOTE]
 >
->ガイド付き設定は、対象アカウントの早期アクセス機能として利用できます。 オンボーディングに関するサポートについては、Adobeのアカウントチームにお問い合わせいただくか、[abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com)まで電子メールでお問い合わせください。
+>ガイド付き設定は、対象アカウントの早期アクセス機能として利用できます。 オンボーディングに関するサポートについて詳しくは、アドビのアカウントチームにお問い合わせいただくか、[abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com) までメールでお問い合わせください。
 
 ## オプション 2：手動設定
 
@@ -135,7 +126,7 @@ Akamai を Edge での最適化用に設定するには、2 つの方法があ�
 ### &#x200B;5. 受信リクエストヘッダーを変更
 
 次の受信リクエストヘッダーを設定します。
-Adobe Brand Visibilityから取得したAPI キーへの`x-edgeoptimize-api-key`
+`x-edgeoptimize-api-key` を Adobe Brand Visibility から取得した API キーに
 `x-edgeoptimize-config` コピー先： `LLMCLIENT=TRUE;`
 `x-edgeoptimize-url` を `{{builtin.AK_URL}}` に
 
@@ -169,14 +160,14 @@ Adobe Brand Visibilityから取得したAPI キーへの`x-edgeoptimize-api-key`
 
 サイトフェイルオーバー設定には、フェイルオーバー動作（メインの optimize-at-edge ルーティングルール内で設定）と、個別のフェイルオーバーテストヘッダールールの 2 つの部分かがあります。
 
-#### 9a. サイト フェールオーバー動作（メインのエッジで最適化ルーティングルール内）
+#### 9a. サイトフェイルオーバー動作（メインの optimize-at-edge ルーティングルール内）
 
 メインの Optimize-at-Edge ルーティングルール内に、**サイトフェイルオーバー動作**&#x200B;という名の子ルールを作成します。 **Match Any** に設定し、次の条件を追加します。
 
 * **応答ステータスコード**&#x200B;は `400` ～ `599` の範囲にあります。
 * **オリジンタイムアウト**&#x200B;は `Yes` です。
 
-サイト フェールオーバー動作と詳細XML スニペットを子ルールに追加します。
+サイトフェイルオーバー動作と詳細な XML スニペットを子ルールに追加します。
 
 >[!IMPORTANT]
 >
@@ -198,7 +189,7 @@ Adobe Brand Visibilityから取得したAPI キーへの`x-edgeoptimize-api-key`
 
 ![フェイルオーバー動作](/help/assets/optimize-at-edge/akamai-step9-failover-behaviors.png)
 
-#### 9b. フェールオーバーテストヘッダールール（兄弟ルール）
+#### 9b. フェイルオーバーテストヘッダールール（兄弟ルール）
 
 >[!IMPORTANT]
 >
