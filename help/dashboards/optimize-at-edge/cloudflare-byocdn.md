@@ -79,7 +79,7 @@ Edge での最適化に Cloudflare を設定するには、次の 2 つの方法
 
 ## オプション 1：Adobe Brand Visibility でのガイド付き設定
 
->[!VIDEO](https://video.tv.adobe.com/v/3502223/?quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3502225/?captions=jpn&quality=12&learn=on){transcript=true}
 
 1. 設定する URL の **CDN 設定**&#x200B;を開きます。
 2. **AI エージェントに最適化をデプロイ**&#x200B;で、必要に応じて「**有効**」を選択します。
