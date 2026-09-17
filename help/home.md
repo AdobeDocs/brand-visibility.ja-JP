@@ -285,4 +285,4 @@ CARDS
 
 >[!NOTE]
 >
->AIの回答におけるAI 検索と学習ブランドの可視性に関する簡単で実用的なビデオチュートリアルについては、[Adobe Brand Visibility大学](https://experienceleague.adobe.com/en/docs/brand-visibility-learn/tutorials/overview)を参照してください。
+>AIの回答におけるAI 検索と学習ブランドの可視性に関する簡単で実用的なビデオチュートリアルについては、[Adobe Brand Visibility大学](https://experienceleague.adobe.com/ja/docs/brand-visibility-learn/tutorials/overview)を参照してください。
