@@ -7,9 +7,7 @@ source-git-commit: 7758252b2bbb4acd1b95595996008c348df310a7
 workflow-type: tm+mt
 source-wordcount: '225'
 ht-degree: 100%
-
 ---
-
 
 # Adobe Brand Visibility {#using}
 
@@ -23,7 +21,7 @@ ht-degree: 100%
   + [リリースノート](/help/overview/release-notes.md)
 + ダッシュボード{#dashboards}
   + [ダッシュボードの概要](/help/dashboards/dashboards-overview.md)
-  + [AI 可視性](/help/dashboards/ai-visibility.md)
+  + [AI の可視性](/help/dashboards/ai-visibility.md)
   + [プロンプト管理](/help/dashboards/prompt-management.md)
   + ブランドの可視性{#brand-visibility}
     + [ブランドの可視性の概要](/help/dashboards/brand-visibility-overview.md)

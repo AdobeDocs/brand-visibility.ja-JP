@@ -5,18 +5,20 @@ autotag-review: '2026-09-04T18:59:12.843Z'
 TQID: 'https://experienceleague.adobe.com/lwz9kbu2knkCuvet60Ch8VsC-6VuVucY4m2q3hUqvnI'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
+    internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
 source-git-commit: a62895eac19cd3c94377f96db247ad1a834004c5
 workflow-type: tm+mt
-source-wordcount: 258
+source-wordcount: '258'
 ht-degree: 100%
-
 ---
-
 
 # ブランドプレゼンス（Semrush を活用）
 
