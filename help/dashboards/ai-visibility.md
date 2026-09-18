@@ -715,8 +715,8 @@
 <target xml:lang="en-XX"><ph id="1" ctype="x-STRONG_EMPHASIS">**</ph>追跡<ph id="2" ctype="x-STRONG_EMPHASIS">**</ph> - トピック（そのトピックに含まれるすべてのプロンプト）または個々のプロンプトを、LLM Optimizer でアクティブに監視するプロンプトに追加し、競争上のギャップを継続的なプロンプト戦略の一部にします。</target>
 </trans-unit>
 <trans-unit id="tu178" xml:space="preserve">
-<source xml:lang="en-US">For additional information about the underlying AI visibility methodology and data sources, see the <ph id="1" ctype="x-LINK">[</ph>Semrush Enterprise AIO product overview<ph id="2" ctype="x-LINK">[#$tu179]</ph>.</source>
-<target xml:lang="en-XX">基盤となる AI の可視性の算出方法とデータソースについて詳しくは、<ph id="1" ctype="x-LINK">[</ph>Semrush Enterprise AIO 製品概要<ph id="2" ctype="x-LINK">[#$tu179]</ph>を参照してください。</target>
+<source xml:lang="en-US">For additional information about the underlying AI visibility methodology and data sources, see the <ph id="1" ctype="x-LINK">&lbrack;</ph>Semrush Enterprise AIO product overview<ph id="2" ctype="x-LINK">[#$tu179]</ph>.</source>
+<target xml:lang="en-XX">基盤となる AI の可視性の算出方法とデータソースについて詳しくは、<ph id="1" ctype="x-LINK">&lbrack;</ph>Semrush Enterprise AIO 製品概要<ph id="2" ctype="x-LINK">[#$tu179]</ph>を参照してください。</target>
 </trans-unit>
 </body>
 </file>

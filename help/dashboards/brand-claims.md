@@ -55,8 +55,8 @@
 <target xml:lang="en-XX">主張を最適化戦略や、関連する外部サイトでの改善機会に結び付けることができます。</target>
 </trans-unit>
 <trans-unit id="tu14" xml:space="preserve">
-<source xml:lang="en-US"><ph id="1" ctype="x-regxph" equiv-text="[!NOTE">[!NOTE]</ph></source>
-<target xml:lang="en-XX"><ph id="1" ctype="x-regxph" equiv-text="[!NOTE">[!NOTE]</ph></target>
+<source xml:lang="en-US"><ph id="1" ctype="x-regxph" equiv-text="&lbrack;!NOTE">[!NOTE]</ph></source>
+<target xml:lang="en-XX"><ph id="1" ctype="x-regxph" equiv-text="&lbrack;!NOTE">[!NOTE]</ph></target>
 </trans-unit>
 <trans-unit id="tu15" xml:space="preserve">
 <source xml:lang="en-US">Brand Claims captures <ph id="1" ctype="x-STRONG_EMPHASIS">**</ph>what AI systems say about your brand<ph id="2" ctype="x-STRONG_EMPHASIS">**</ph>. A surfaced claim does not mean that the statement has been independently verified as fact. Review the associated responses and sources when evaluating a claim and determining the appropriate action.</source>
