@@ -6,26 +6,34 @@ autotag-review: '2026-07-15T18:08:26.657Z'
 TQID: 'https://experienceleague.adobe.com/nEVOXJiQZIqfs2Q-tpA3DeiBNwpZAjhMSyIVuNlACdM'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
   - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+    internal-label: Optimize at edge
 subfeature_v2:
   - id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
+    internal-label: Content optimization
   - id: a6256a78-8814-462c-9627-86699b39cee1
+    internal-label: Commerce
   - id: e0ec491f-fe51-42b6-801c-1c0dfcc0e64f
+    internal-label: Technical GEO
   - id: fe92ae96-fc87-4fea-96a0-adc06310d4f4
+    internal-label: Offsite
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 1270
-ht-degree: 100%
-
+    internal-label: Insights
+source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
+workflow-type: tm+mt
+source-wordcount: '1343'
+ht-degree: 77%
 ---
-
 
 # 最適化の機会
 
@@ -56,15 +64,16 @@ ht-degree: 100%
 | [コンテンツの可視性を回復](/help/dashboards/opportunities/recover-content-visibility.md) | テクニカル GEO | 重要なコンテンツが AI エージェントから非表示になっているページにフラグを付けます。 影響を受ける URL と回復可能な予想されるコンテンツを表示します。 | Edge での最適化を使用して CDN レイヤーでページを事前レンダリングすることで、JavaScript を実行せずに AI エージェントがより多くのコンテンツを利用できるようにします。 |
 | [目次を追加](/help/dashboards/opportunities/add-table-of-contents.md) | テクニカル GEO | 明確な構造組織やナビゲーションの見出しがなく、AI エージェントがコンテンツを解析し、ユーザーのクエリにマッピングするのが難しくなるページを検出します。 影響を受ける URL と、構造化された目次の追加が推奨される箇所を表示します。 | ページの主なセクションを反映したアンカーリンク付きの構造化された目次を確認し、Edge での最適化を使用して CDN エッジにデプロイします。これにより、目次が HTML に挿入され、ページ構造が改善されるため、モデルは関連するセクションをより簡単に抽出、対応付け、引用できるようになります。 |
 | [Wikipedia 分析](/help/dashboards/opportunities/wikipedia-analysis.md) | オフサイト | 参照、セクション、コンテンツの長さ、画像、情報ボックスの完成度をまたいで会社の Wikipedia ページを業界の競合他社と比較して分析します。 ページが業界ベンチマークを下回っている具体的なギャップを特定します。 | 参照の追加、情報ボックスの強化、セクションの拡張、記事の品質の向上など、Wikipedia プレゼンスを高めるための AI 生成の戦略的なレコメンデーションを確認します。 |
-| [YouTube のセンチメント分析（Beta）](/help/dashboards/opportunities/youtube-sentiment-analysis.md) | オフサイト、ソーシャル、コミュニティ | ブランド言及、センチメント、シェアオブボイス、繰り返しトピックに対するブランドプレゼンスのプロンプトセットで引用された YouTube ビデオを分析します。 プロンプトセットの引用として YouTube ビデオが検出された場合にのみ表示されます。 | YouTube コンテンツをまたいでブランドイメージを向上させるための優先順位が付けられたレコメンデーションを確認します。レコメンデーションには、候補アクションと、これらの実装を担当するチームが含まれます。 |
-| [Reddit のセンチメント分析（Beta）](/help/dashboards/opportunities/reddit-sentiment-analysis.md) | オフサイト、ソーシャル、コミュニティ | ブランド言及、センチメント、シェアオブボイス、繰り返しトピックに対するブランドプレゼンスのプロンプトセットで引用された Reddit のスレッドを分析します。 プロンプトセットの引用として Reddit のスレッドが検出された場合にのみ表示されます。 | Reddit コンテンツをまたいでブランドイメージを向上させるための優先順位が付けられたレコメンデーションを確認します。レコメンデーションには、候補アクションと、これらの実装を担当するチームが含まれます。 |
-| [引用されたセンチメント分析（Beta）](/help/dashboards/opportunities/cited-sentiment-analysis.md) | オフサイト、ソーシャル、コミュニティ | ブランド言及、センチメント、シェアオブボイス、繰り返しトピックに対するブランドプレゼンスのプロンプトセットで検出された上位の引用 URL を分析します。 | AI システムがブランドに関するプロンプトに応答する際に最も多く引用するページをまたいでブランドイメージを向上させるための優先順位が付けられたレコメンデーションを確認します。 |
+| [引用YouTubeの可視性とレピュテーション分析](/help/dashboards/opportunities/youtube-sentiment-analysis.md) | オフサイト、ソーシャル、コミュニティ | AI エンジンがブランドプレゼンスプロンプトセットに対して引用したYouTubeの動画を分析します。 このオポチュニティは、ブランド言及、センチメント、シェアオブボイス、定期的なトピックをまたいで、市場で自社をどのように言及、表現、他の企業と比較して積み重ねるかを測定します。 YouTube ビデオが引用として検出された場合にのみ表示されます。 | 優先順位の高いレコメンデーションを確認し、AIが引用した動画に自社がどのように映っているかを強化しましょう。また、アクションの提案と責任あるチームが表示されます。 |
+| [引用Redditの可視性とレピュテーション分析](/help/dashboards/opportunities/reddit-sentiment-analysis.md) | オフサイト、ソーシャル、コミュニティ | AI エンジンがブランドプレゼンスプロンプトセットに対して引用するReddit スレッドを分析します。 このオポチュニティは、ブランド言及、センチメント、シェアオブボイス、定期的なトピックをまたいで、市場で自社をどのように言及、表現、他の企業と比較して積み重ねるかを測定します。 Reddit スレッドが引用として検出された場合にのみ表示されます。 | 優先順位の高いレコメンデーションを確認し、AIが引用したスレッドでブランドがどのように表示されるかを、提案されたアクションや責任あるチームと共に強化します。 |
+| [引用Web ソースの可視性とレピュテーション分析](/help/dashboards/opportunities/cited-sentiment-analysis.md) | オフサイト、ソーシャル、コミュニティ | AI エンジンが最も頻繁に言及するweb ページをブランドプレゼンスプロンプトセットとして分析します。 それらのページが自社を十分かつ好意的に表現しているかどうか、また、引用を修正、強化、獲得できる場所を確認します。 ブランド言及、シェアオブボイス、定期的なテーマを、最も権威のある引用ページでレビューします。 | 優先順位の高いレコメンデーションを確認し、AIが引用したページで企業がどのように表示されるかを、アクション候補や責任あるチームとともに強化します。 |
 | [製品カタログを拡充（ベータ版）](/help/dashboards/opportunities/enrich-product-catalog.md) | コンテンツ（オンサイト）、Adobe Commerce | 商品名や説明が一般的すぎる、専門的すぎる、または曖昧なため、LLM が解釈しにくい Commerce カタログの商品を特定します。 評価対象の PDP、エージェントトラフィックのコンテキスト、および AI が生成した説明文の拡充内容を表示します。 | 提案された商品名と商品説明を確認して編集した後、最適化をデプロイして更新内容を Adobe Commerce カタログに直接公開します（修正された提案からロールバックできます）。 |
 | [商品詳細ページを拡充](/help/dashboards/opportunities/enrich-product-detail-pages.md) | GEO の技術的最適化、Adobe Commerce | Adobe Commerce ストアフロントの場合、完全なカタログデータを、AI エージェントが各製品詳細ページ（PDP）でアクセスできるデータと比較します。エージェントトラフィックによって優先順位付けされた、エージェントがアクセスできる HTML からバリアント、仕様、属性、関連カタログフィールドが欠落している PDP を特定します。 | AI エージェントから見えないカタログ情報のうち復元可能なものと、その情報が LLM 主導の商品検索で重要となる理由を示します。Edge での最適化を使用してデプロイすると、CDN エッジで AI エージェント向けに完全に事前レンダリングされた HTML スナップショットがエージェントトラフィックに提供されるため、CMS やカタログを変更することなく、AI エージェントはカタログから豊富な商品情報を取得できます。 |
 
 ## オポチュニティワークスペース
 
-オポチュニティに対応することを決めたら、[オポチュニティワークスペース](/help/dashboards/opportunities/opportunity-workspace.md)で最適化イニシアチブの計画、実行、結果の追跡を行います。関連するオポチュニティを戦略にまとめることで、所有権を割り当て、進捗を監視し、影響測定エンジンで成果を測定できます。
+商談に基づいて行動することを決定したら，
+[商談Workspace](/help/dashboards/opportunities/opportunity-workspace.md)は、結果として生じる最適化イニシアチブを計画、実行、追跡する場所です。 関連する機会をグループ化し、所有権の割り当て、進捗状況の監視、影響測定エンジンによる成果の測定を可能にします。
 
 ## 自動最適化 {#auto-optimization}
 
@@ -78,7 +87,8 @@ As stated above, the content visibility opportunity, flags pages where key conte
 
 ### その他のツール
 
-[LLM 可視性チェッカー](https://chromewebstore.google.com/detail/is-your-webpage-citable/jbjngahjjdgonbeinjlepfamjdmdcbcc)は、LLM が web ページのコンテンツのどの程度にアクセスでき、またどの部分が非表示になっているかを正確に確認できる Chrome 拡張機能です。 無料のスタンドアロン診断ツールとして設計され、製品ライセンスや設定は必要ありません。 ユーザーはシングルクリックで、任意のサイトの機械による読みやすさを評価し、AI エージェントに表示される内容と人間のユーザーに表示される内容を並べて比較表示できます。 また、Adobe Brand Visibility を使用して回復できるコンテンツの量を推定します。
+[LLM表示チェッカー](https://chromewebstore.google.com/detail/is-your-webpage-citable/jbjngahjjdgonbeinjlepfamjdmdcbcc)
+Chromeの拡張機能で、web ページのコンテンツであるLLMがアクセスできる量と非表示になっている部分を正確に確認できます。 無料のスタンドアロン診断ツールとして設計され、製品ライセンスや設定は必要ありません。 ユーザーはシングルクリックで、任意のサイトの機械による読みやすさを評価し、AI エージェントに表示される内容と人間のユーザーに表示される内容を並べて比較表示できます。 また、Adobe Brand Visibility を使用して回復できるコンテンツの量を推定します。
 
 <!--
 | Detect Missing Hreflang | Content (Onsite)| Flags pages missing hreflang attributes. Provides affected URLs and expected coverage by language/region.| Implement hreflang tags to indicate correct localized versions. |
