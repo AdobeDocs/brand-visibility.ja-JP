@@ -38,7 +38,7 @@ Reddit スレッドがブランドプレゼンスダッシュボードプロン�
 - **ブランド言及（スレッド）** - 分析されたスレッドをまたいだブランド言及頻度。
 - **全体的なセンチメント（スレッド数）** - 分析されたスレッドをまたいだブランドに対する集計済みのセンチメント。
 
-![引用Redditの可視性とレピュテーション分析ダッシュボード ](/help/dashboards/opportunities/assets/reddit-sentiment-overview.png)
+![引用Redditの可視性とレピュテーション分析ダッシュボード &#x200B;](/help/dashboards/opportunities/assets/reddit-sentiment-overview.png)
 
 ## 仕組み
 

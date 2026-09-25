@@ -40,7 +40,7 @@ Cited Web Sources Visibility &amp; Reputation Analysisの商談では、ブラ�
 - **ブランド言及数（ページ数）** - 分析されたページをまたいだブランド言及頻度。
 - **全体的なセンチメント（ページ数）** - 分析されたページをまたいだブランドに対する集計済みのセンチメント。
 
-![引用Web ソースの可視性とレピュテーション分析ダッシュボード ](/help/dashboards/opportunities/assets/cited-sentiment-overview.png)
+![引用Web ソースの可視性とレピュテーション分析ダッシュボード &#x200B;](/help/dashboards/opportunities/assets/cited-sentiment-overview.png)
 
 ## 仕組み
 

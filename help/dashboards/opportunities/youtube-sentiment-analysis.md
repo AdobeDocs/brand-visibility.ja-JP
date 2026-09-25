@@ -42,7 +42,7 @@ YouTube は、消費者の認識とブランドイメージを形成する上で
 - **全体的なセンチメント（ビデオ数）** - ビデオコンテンツをまたいだブランドに対する集計済みのセンチメント。
 - **全体的なセンチメント（コメント数）** - コメントをまたいだブランドに対する集計済みのセンチメント。
 
-![引用YouTube Visibility &amp; Reputation Analysis ダッシュボード ](/help/dashboards/opportunities/assets/youtube-sentiment-overview.png)
+![引用YouTube Visibility &amp; Reputation Analysis ダッシュボード &#x200B;](/help/dashboards/opportunities/assets/youtube-sentiment-overview.png)
 
 ## 仕組み
 
