@@ -31,9 +31,9 @@ topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
 source-git-commit: 3876c8fade2e1123a73f90109855030c929df4f9
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '719'
-ht-degree: 95%
+ht-degree: 100%
 ---
 # Adobe Brand Visibility
 
@@ -230,7 +230,7 @@ CARDS
                     <p class="headline is-size-6 has-text-weight-bold">
                         <a href="./dashboards/dashboards-overview.md" target="_blank" rel="referrer" title="ダッシュボードの概要">ダッシュボードの概要</a>
                     </p>
-                    <p class="is-size-6">ダッシュボードを使用して、サイトのインサイトを取得し、レコメンデーションを取得する方法について説明します。</p>
+                    <p class="is-size-6">ダッシュボードを使用して、サイトのインサイトやレコメンデーションを取得する方法について説明します。</p>
                 </div>
                 <a href="./dashboards/dashboards-overview.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">詳細情報</span>
@@ -281,6 +281,6 @@ CARDS
 </div>
 <!-- END CARDS HTML - DO NOT MODIFY BY HAND -->
 
-## 関連資料
+## その他のリソース
 
-AIの回答におけるAI 検索と学習ブランドの可視性に関する簡単で実用的なビデオチュートリアルについては、[Adobe Brand Visibility大学](https://experienceleague.adobe.com/ja/docs/brand-visibility-learn/tutorials/overview)を参照してください。
+AI 検索や、AI 回答でのブランドの可視性の獲得に関する、短い実用的なビデオチュートリアルについて詳しくは、[Adobe Brand Visibility 大学](https://experienceleague.adobe.com/ja/docs/brand-visibility-learn/tutorials/overview)を参照してください。
