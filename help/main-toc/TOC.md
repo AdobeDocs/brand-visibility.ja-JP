@@ -4,9 +4,9 @@ breadcrumb-title: Adobe Brand Visibility
 user-guide-description: Adobe Brand Visibility でブランドを強化します。 言及を追跡し、インサイトを明らかにし、AI 駆動型の検索を活用できます。 可視性を制御して、今すぐ最適化を開始しましょう。
 color: red
 source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '232'
-ht-degree: 95%
+ht-degree: 100%
 ---
 
 # Adobe Brand Visibility {#using}
@@ -43,9 +43,9 @@ ht-degree: 95%
     + [目次の追加](/help/dashboards/opportunities/add-table-of-contents.md)
     + [複雑なコンテンツの簡素化](/help/dashboards/opportunities/simplify-complex-content.md)
     + [Wikipedia 分析](/help/dashboards/opportunities/wikipedia-analysis.md)
-    + [引用YouTubeの可視性とレピュテーション分析](/help/dashboards/opportunities/youtube-sentiment-analysis.md)
-    + [引用Redditの可視性とレピュテーション分析](/help/dashboards/opportunities/reddit-sentiment-analysis.md)
-    + [引用された web ソースの可視性と評価分析](/help/dashboards/opportunities/cited-sentiment-analysis.md)
+    + [YouTube の可視性と評判に関する引用分析](/help/dashboards/opportunities/youtube-sentiment-analysis.md)
+    + [Reddit の可視性と評判に関する引用分析](/help/dashboards/opportunities/reddit-sentiment-analysis.md)
+    + [Web ソースの可視性と評判に関する引用分析](/help/dashboards/opportunities/cited-sentiment-analysis.md)
     + [商品カタログを強化](/help/dashboards/opportunities/enrich-product-catalog.md)
     + [製品詳細ページのエンリッチメント](/help/dashboards/opportunities/enrich-product-detail-pages.md)
   + [ブランド管理](/help/dashboards/brands-management.md)
