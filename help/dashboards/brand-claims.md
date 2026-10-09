@@ -2,9 +2,9 @@
 title: ブランド要求
 description: Adobe Brand Visibility のブランド要求を使用して、AI システムがブランドについてどのように述べているかを把握し、ブランドに対する認識を特定して、要求に優先順位を付け、対応する方法について説明します。
 source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '1236'
-ht-degree: 97%
+ht-degree: 100%
 ---
 
 # ブランド要求 {#brand-claims}
@@ -126,4 +126,4 @@ AI が生成する認識は、組織が所有するプロパティ以外のコ�
 
 ![「オポチュニティあり」プリセットでフィルタリングされ、引用された YouTube 動画の影響を受けた要求が表示された「ブランド要求」リスト](/help/dashboards/assets/brand-claims-offsite-opportunities.png)
 
-例えば、リーチの高いYouTube コンテンツの影響を受けたクレームは、**引用YouTubeの可視性とレピュテーション分析**&#x200B;につながり、優先順位付けされた提案、裏付けとなる証拠、および認識に対応するための推奨アクションを確認できます。
+例えば、リーチの多い YouTube コンテンツの影響を受けた要求から、**YouTube の可視性と評判に関する引用分析**&#x200B;につながる場合があります。そこでは、その認識に対処するための優先順位付けされた提案、裏付けとなるエビデンス、推奨アクションを確認できます。
