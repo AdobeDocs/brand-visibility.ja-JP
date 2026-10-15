@@ -54,7 +54,7 @@ Akamai を Edge での最適化用に設定するには、2 つの方法があ�
 
 ## オプション 1：Adobe Brand Visibility でのガイド付き設定
 
->[!VIDEO](https://video.tv.adobe.com/v/3497578/?quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3497588/?captions=jpn&quality=12&learn=on){transcript=true}
 
 ガイド付き設定には、お客様の Akamai アカウントに EdgeGrid API クライアントが必要です。また、対象プロパティのグループと契約に対する **Property Manager（PAPI）- 読み取り／書き込み**&#x200B;アクセス権、および Akamai のステージング環境と本番環境でプロパティのバージョンをアクティベートする権限が必要です。 Adobe Brand Visibility は、これらの認証情報を設定時にのみ使用し、保存しません。
 
