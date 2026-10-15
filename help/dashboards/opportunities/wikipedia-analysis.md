@@ -6,22 +6,26 @@ autotag-review: '2026-07-15T18:00:40.599Z'
 TQID: 'https://experienceleague.adobe.com/6hIopMgj9ZrnFAV3XqzS1XIotYtBZc4GTKlcLbl8uiU'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
 subfeature_v2:
   - id: fe92ae96-fc87-4fea-96a0-adc06310d4f4
+    internal-label: Offsite
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 984
+workflow-type: tm+mt
+source-wordcount: '984'
 ht-degree: 100%
-
 ---
-
 
 # Wikipedia 分析
 
@@ -41,7 +45,7 @@ Wikipedia 分析のオポチュニティでは、AI を使用して業界の競�
 
 ## 仕組み
 
-Adobe Brand Visibility は、会社の Wikipedia ページをスクレイピングし、ビジネスカテゴリに基づいて自動的に特定された業界の競合他社と比較します。各ディメンションに対して、業界平均とのギャップを計算し、サポートしているデータソースと共に、特定の優先順位が付けられたレコメンデーションを生成します。
+Adobe Brand Visibility は、会社の Wikipedia ページをスクレイピングし、ビジネスカテゴリに基づいて自動的に特定された業界の競合他社と比較します。 各ディメンションに対して、業界平均とのギャップを計算し、サポートしているデータソースと共に、特定の優先順位が付けられたレコメンデーションを生成します。
 
 結果は、「**候補とガイダンス**」タブ、「**マーケット比較**」タブ、「**お客様の記事**」タブの 3 つに表示されます。
 
@@ -125,11 +129,11 @@ Wikipedia ページを改善すると、ChatGPT（無料版と有料版）、Goo
 
 **Wikipedia ページを編集するにはどうすればよいですか？**
 
-Wikipedia の編集は、[編集ガイドライン](https://ja.wikipedia.org/wiki/Wikipedia:%E7%B7%A8%E9%9B%86%E6%96%B9%E9%87%9D)に従って、Wikipedia 上で直接行う必要があります。 Adobe Brand Visibility には、必要な特定のレコメンデーションとデータソースが用意されています。編集自体は Wikipedia 上で行います。記事のトーンに問題があるとフラグが付けられた場合は、変更を行う前に Wikipedia の[中立的な観点に関するポリシー](https://ja.wikipedia.org/wiki/Wikipedia:%E4%B8%AD%E7%AB%8B%E7%9A%84%E3%81%AA%E8%A6%B3%E7%82%B9)を確認してください。
+Wikipedia の編集は、[編集ガイドライン](https://ja.wikipedia.org/wiki/Wikipedia:%E7%B7%A8%E9%9B%86%E6%96%B9%E9%87%9D)に従って、Wikipedia 上で直接行う必要があります。 Adobe Brand Visibility には、必要な特定のレコメンデーションとデータソースが用意されています。編集自体は Wikipedia 上で行います。 記事のトーンに問題があるとフラグが付けられた場合は、変更を行う前に Wikipedia の[中立的な観点に関するポリシー](https://ja.wikipedia.org/wiki/Wikipedia:%E4%B8%AD%E7%AB%8B%E7%9A%84%E3%81%AA%E8%A6%B3%E7%82%B9)を確認してください。
 
 **Adobe Brand Visibility から直接レコメンデーションを適用できますか？**
 
-直接適用できません。Wikipedia の編集は、Wikipedia 自体で行う必要があります。Adobe Brand Visibility は、修正する箇所、修正が必要な理由、変更を裏付けるソースのある場所を正確に示します。
+直接適用できません。Wikipedia の編集は、Wikipedia 自体で行う必要があります。 Adobe Brand Visibility は、修正する箇所、修正が必要な理由、変更を裏付けるソースのある場所を正確に示します。
 
 **分析が更新される頻度はどれくらいですか？**
 

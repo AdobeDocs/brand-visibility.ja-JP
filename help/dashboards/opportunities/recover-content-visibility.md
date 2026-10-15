@@ -6,24 +6,30 @@ autotag-review: '2026-07-15T18:06:12.342Z'
 TQID: 'https://experienceleague.adobe.com/ILtulZHGNjX0Qes77aNZMe-Fs66BLryK3kHcORZ58A8'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
   - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+    internal-label: Optimize at edge
 subfeature_v2:
   - id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
+    internal-label: Content optimization
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 933
+workflow-type: tm+mt
+source-wordcount: '933'
 ht-degree: 100%
-
 ---
-
 
 # コンテンツの可視性を回復
 
@@ -45,7 +51,7 @@ AI エージェントは、アクセスできるコンテンツのみを引用�
 
 ## 仕組み
 
-Adobe Brand Visibility は、AI エージェントがアクセスできる内容と、実際にページ上に存在する内容を比較して、ページを分析します。エージェントトラフィックは多いが、コンテンツの可視性が低いページは、エージェントトラフィック量に基づいて優先順位が付けられ、**候補を含む URL** テーブルに表示されます。
+Adobe Brand Visibility は、AI エージェントがアクセスできる内容と、実際にページ上に存在する内容を比較して、ページを分析します。 エージェントトラフィックは多いが、コンテンツの可視性が低いページは、エージェントトラフィック量に基づいて優先順位が付けられ、**候補を含む URL** テーブルに表示されます。
 
 影響を受ける各 URL について、Adobe Brand Visibility は以下を提供します。
 
@@ -95,15 +101,15 @@ Frescopa デモ環境を使用したコンテンツの可視性を回復の実�
 
 **この最適化は、人間の訪問者または SEO ボットに影響を与えますか？**
 
-いいえ。Edge での最適化は、AI ユーザーエージェントのみをターゲットにしています。 人間の訪問者や SEO ボットは、以前とまったく同じように元のページを受け取り、エクスペリエンスやパフォーマンスに変更はありません。
+いいえ。 Edge での最適化は、AI ユーザーエージェントのみをターゲットにしています。 人間の訪問者や SEO ボットは、以前とまったく同じように元のページを受け取り、エクスペリエンスやパフォーマンスに変更はありません。
 
 **CMS を変更したり、開発者を関与させたりする必要がありますか？**
 
-いいえ。最適化は CDN Edge で適用され、オーサリングの変更、コードのデプロイメント、開発者のエンゲージメントは一切必要ありません。 Edge での最適化にオンボードすると、Adobe Brand Visibility インターフェイスから直接、数分で変更のデプロイとロールバックを行うことができます。
+いいえ。 最適化は CDN Edge で適用され、オーサリングの変更、コードのデプロイメント、開発者のエンゲージメントは一切必要ありません。 Edge での最適化にオンボードすると、Adobe Brand Visibility インターフェイスから直接、数分で変更のデプロイとロールバックを行うことができます。
 
 **デプロイ後にページコンテンツが変更された場合はどうなりますか？**
 
-コンテンツの可視性を回復では、Adobe Brand Visibility はキャッシュの TTL 設定を低く指定し、サイト上のコンテンツが更新されると数分以内に更新がトリガーされます。AI エージェントは、常に最新バージョンのコンテンツを受け取ります。
+コンテンツの可視性を回復では、Adobe Brand Visibility はキャッシュの TTL 設定を低く指定し、サイト上のコンテンツが更新されると数分以内に更新がトリガーされます。 AI エージェントは、常に最新バージョンのコンテンツを受け取ります。
 
 **Edge での最適化を開始するにはどうすればよいですか？**
 

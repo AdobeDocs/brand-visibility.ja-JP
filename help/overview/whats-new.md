@@ -7,25 +7,27 @@ autotag-review: '2026-07-30T20:08:00.803Z'
 TQID: 'https://experienceleague.adobe.com/6U9z42S6oCyMI3Jg8rgUGmpbTxgaOw10jAe7HyaC9l8'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: "Brand Visibility"
 usetq: true
 feature_v2:
   - id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
+    internal-label: Getting started
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
 source-git-commit: 996d3f49558b5955667946722be051805039634f
-workflow-type: ht
-source-wordcount: 459
+workflow-type: tm+mt
+source-wordcount: '459'
 ht-degree: 100%
-
 ---
-
 
 # Adobe Brand Visibility の新機能
 
 LLM Optimizer が Adobe Brand Visibility へと進化し、アドビの最適化機能と Semrush のマーケットインテリジェンスを単一のワークフローでどのように組み合わせたかを説明します。 お客様は、AI における可視性のギャップを把握し、オポチュニティに優先順位を付け、ブランドの可視性を向上させる最適化をデプロイするまでの一連の作業をシームレスに行えるようになりました。
 
->[!VIDEO](https://video.tv.adobe.com/v/3496516/?captions=jpn&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3496515/?learn=on){transcript=true}
 
 ## よくある質問
 

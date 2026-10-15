@@ -6,36 +6,44 @@ autotag-review: '2026-07-15T17:47:22.372Z'
 TQID: 'https://experienceleague.adobe.com/0aPeInYmcNRZLHUdABG2cEpT-dXb6GhEMoNUqMLMusY'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: d1956731-2adb-4bb7-8301-2b239254ac72
+    internal-label: Administration
   - id: e0828736-236a-487b-a478-5a635455eadc
+    internal-label: Traffic analytics
 subfeature_v2:
   - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
+    internal-label: CDN log forwarding
   - id: e69d5a42-0217-4ca5-9396-a9a826a170da
+    internal-label: Configuration
   - id: e06fae5f-830b-4222-a469-b5e148d36465
+    internal-label: Agentic traffic
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
 topic_v2:
   - id: d3cdead0-685a-4489-9250-4bb709942f66
+    internal-label: Data collection
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+    internal-label: Administration
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 473
+workflow-type: tm+mt
+source-wordcount: '473'
 ht-degree: 100%
-
 ---
-
 
 # ログ転送：CloudFront {#log-forwarding-cloudfront}
 
-このページでは、エージェントトラフィックのデータ収集を行うために、CloudFront の CDN ログをアドビの S3 バケットに転送する方法について説明します。 Adobe Brand Visibility にオンボードするには、Adobe Brand Visibility CDN 設定ページを使用します。オンボーディングプロセスが完了したら、このページに記載されている手順に従って、CloudFront ダッシュボードコンソールでログ転送を設定します。
+このページでは、エージェントトラフィックのデータ収集を行うために、CloudFront の CDN ログをアドビの S3 バケットに転送する方法について説明します。 Adobe Brand Visibility にオンボードするには、Adobe Brand Visibility CDN 設定ページを使用します。 オンボーディングプロセスが完了したら、このページに記載されている手順に従って、CloudFront ダッシュボードコンソールでログ転送を設定します。
 
 ## 手順 1：Adobe Brand Visibility でのオンボーディング {#step-1}
 
-Adobe Brand Visibility ページ（[https://abv.adobe.com/](https://abv.adobe.com/)）で、次の操作を行います。
+Adobe Brand Visibility ページ [https://abv.adobe.com/](https://abv.adobe.com/) で、次の操作を行います。
 
-1. 「**ブランド管理**」に移動します。
+1. **ブランド管理**&#x200B;に移動します。
 
 1. **CDN** ラベルをクリックします。
 
@@ -95,7 +103,7 @@ Adobe Brand Visibility ページ（[https://abv.adobe.com/](https://abv.adobe.co
 
 ## クロスアカウント配信の標準ログを有効にする {#cross-account}
 
-（CloudFront ディストリビューションを使用する）**ソースアカウント**&#x200B;は、アクセスログを&#x200B;**宛先アカウント**（Adobe Brand Visibility CDN 設定ページに表示されている S3 バケット）に送信します。両方のアカウントに適切な権限が必要です。
+（CloudFront ディストリビューションを使用する）**ソースアカウント**&#x200B;は、アクセスログを&#x200B;**宛先アカウント**（Adobe Brand Visibility CDN 設定ページに表示されている S3 バケット）に送信します。 両方のアカウントに適切な権限が必要です。
 
 例：ソースアカウント `111111111111` は、宛先アカウント `222222222222` の S3 バケットにログを送信します。 [AWS コマンドラインインターフェイス](https://aws.amazon.com/cli/)を使用できます。
 

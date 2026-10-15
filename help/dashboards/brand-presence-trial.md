@@ -6,23 +6,28 @@ autotag-review: '2026-07-15T17:44:10.254Z'
 TQID: 'https://experienceleague.adobe.com/XBRLNcs-1flf9qdYI93NAwqusTP8i8-1ulTfz-iLD-4'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: ab7fdb62-bd53-4cfd-8c2c-169f7e47f20e
+    internal-label: Brand intelligence
 subfeature_v2:
   - id: f718ad75-b1df-4dc1-89bf-0c3167e83b33
+    internal-label: Brand presence
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
+    internal-label: Reporting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 1364
+workflow-type: tm+mt
+source-wordcount: '1364'
 ht-degree: 100%
-
 ---
-
 
 # ブランドプレゼンス {#brand-presence}
 
@@ -80,7 +85,7 @@ ht-degree: 100%
 
 ## マーケットの追跡 {#market-tracking}
 
-「マーケットの追跡」セクションでは、最大 5 つの他のブランドを選択し、これらの言及や引用を自社ブランドと比較できます。これにより、その他のブランドと比較して、自社のブランドのパフォーマンスを表示およびベンチマークできます。
+「マーケットの追跡」セクションでは、最大 5 つの他のブランドを選択し、これらの言及や引用を自社ブランドと比較できます。 これにより、その他のブランドと比較して、自社のブランドのパフォーマンスを表示およびベンチマークできます。
 
 ![マーケットの追跡](/help/dashboards/assets/other-comparison.png)
 
@@ -88,7 +93,7 @@ ht-degree: 100%
 
 ## センチメント分析 {#sentiment-analysis}
 
-「センチメント分析」セクションでは、サンプリングした AI 回答でブランドがどのように認識されているかを追跡できます。センチメント指標は、肯定的、中立的、否定的のいずれかになります。例えば、回答が製品の品質をハイライト表示している場合は肯定的になり、サービスの低さについて言及している場合は否定的になります。 トレンドグラフには、週ごとのブランドイメージの変化が表示されます。 このセクションは、ブランドが言及された後にのみ入力されます。
+「センチメント分析」セクションでは、サンプリングした AI 回答でブランドがどのように認識されているかを追跡できます。 センチメント指標は、肯定的、中立的、否定的のいずれかになります。 例えば、回答が製品の品質をハイライト表示している場合は肯定的になり、サービスの低さについて言及している場合は否定的になります。 トレンドグラフには、週ごとのブランドイメージの変化が表示されます。 このセクションは、ブランドが言及された後にのみ入力されます。
 
 ![センチメント分析](/help/dashboards/assets/sentiment-trend.png)
 

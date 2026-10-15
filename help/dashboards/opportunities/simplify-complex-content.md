@@ -6,23 +6,28 @@ autotag-review: '2026-07-15T18:04:55.581Z'
 TQID: 'https://experienceleague.adobe.com/uMK9qeAGMNrtvR0TYbeg8SIOKlwKf4L5NIE9ZgsJaUw'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
   - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+    internal-label: Optimize at edge
 subfeature_v2:
   - id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
+    internal-label: Content optimization
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 789
+workflow-type: tm+mt
+source-wordcount: '789'
 ht-degree: 100%
-
 ---
-
 
 # 複雑なコンテンツの簡素化
 
@@ -42,7 +47,7 @@ ht-degree: 100%
 
 ## 仕組み
 
-Adobe Brand Visibility は、エージェントトラフィックの多いページのうち、コンテンツの可読性が基準を下回るページを特定し、文章の改善案を提案します。各ページでは、次のことができます。
+Adobe Brand Visibility は、エージェントトラフィックの多いページのうち、コンテンツの可読性が基準を下回るページを特定し、文章の改善案を提案します。 各ページでは、次のことができます。
 
 **改善されたテキスト** - 既にページ上にある内容に基づいた簡略化されたコンテンツ。
 **プレビュー** - エージェントトラフィックの前後の比較。

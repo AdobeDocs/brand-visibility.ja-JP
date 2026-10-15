@@ -6,24 +6,30 @@ autotag-review: '2026-07-15T16:47:13.112Z'
 TQID: 'https://experienceleague.adobe.com/lsMTVS4cFaGnhZonULQE4MB31bMdkzxoKA62o4IBcz0'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
   - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+    internal-label: Optimize at edge
 subfeature_v2:
   - id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
+    internal-label: Content optimization
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
+    internal-label: Implementation
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 779
+workflow-type: tm+mt
+source-wordcount: '779'
 ht-degree: 100%
-
 ---
-
 
 # マルチメディアトランスクリプトの概要の追加
 
@@ -47,7 +53,7 @@ ht-degree: 100%
 
 ## 仕組み
 
-Adobe Brand Visibility は、設定とページ構造に基づいて、埋め込みメディアに機械可読テキストが欠落している高トラフィックのページをフラグ付けします。影響を受ける URL は、「**現在の提案**」タブの **URL と候補**&#x200B;テーブルに表示されます。このタブでは、行を展開して、各&#x200B;**コンテンツパッチ**、その適用方法、その推奨の理由を調べることができます。
+Adobe Brand Visibility は、設定とページ構造に基づいて、埋め込みメディアに機械可読テキストが欠落している高トラフィックのページをフラグ付けします。 影響を受ける URL は、「**現在の提案**」タブの **URL と候補**&#x200B;テーブルに表示されます。このタブでは、行を展開して、各&#x200B;**コンテンツパッチ**、その適用方法、その推奨の理由を調べることができます。
 
 各ページには、次の要素が含まれます。
 
