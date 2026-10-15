@@ -6,27 +6,36 @@ autotag-review: '2026-07-15T17:43:32.482Z'
 TQID: 'https://experienceleague.adobe.com/-6jlC0LzPlLvJwhl07pgeT3BDbzeP-K7LrfyhepJ5UA'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: c898dfb2-0885-42fb-b2af-b2d756752646
+    internal-label: Best practices
   - id: e0828736-236a-487b-a478-5a635455eadc
+    internal-label: Traffic analytics
 subfeature_v2:
   - id: e06fae5f-830b-4222-a469-b5e148d36465
+    internal-label: Agentic traffic
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
   - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
+    internal-label: Leader
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
+    internal-label: Reporting
   - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
+    internal-label: Accessibility
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
 source-git-commit: 1037f57d6d326d1ea64274af6817e13f8b6994a2
-workflow-type: ht
-source-wordcount: 1725
+workflow-type: tm+mt
+source-wordcount: '1725'
 ht-degree: 100%
-
 ---
-
 
 # Adobe Brand Visibility のベストプラクティス
 
@@ -104,7 +113,7 @@ LLM の可視性は、AI 生成回答にブランドがどのくらいの頻度�
 
 >[!TIP]
 >
->Adobe Brand Visibility では、[オポチュニティ](/help/dashboards/opportunities-overview.md)ダッシュボードでオンサイトおよびオフサイトの最適化のオポチュニティを提案します。これらのオポチュニティは、お客様のサイトに固有のものです。これらの提案の多くは、Adobe Brand Visibility を使用してサイトに直接デプロイできます。
+>Adobe Brand Visibility では、[オポチュニティ](/help/dashboards/opportunities-overview.md)ダッシュボードでオンサイトおよびオフサイトの最適化のオポチュニティを提案します。 これらのオポチュニティは、お客様のサイトに固有のものです。 これらの提案の多くは、Adobe Brand Visibility を使用してサイトに直接デプロイできます。
 
 以下に、最適化のベストプラクティスをいくつか示します。
 
@@ -136,7 +145,7 @@ LLM の可視性は、AI 生成回答にブランドがどのくらいの頻度�
 
 >[!TIP]
 >
->Adobe Brand Visibility では、[オポチュニティ](/help/dashboards/opportunities-overview.md)ダッシュボードでオンサイトおよびオフサイトの最適化のオポチュニティを提案します。これらのオポチュニティは、お客様のサイトに固有のものです。これらの提案の多くは、Adobe Brand Visibility を使用してサイトに直接デプロイできます。
+>Adobe Brand Visibility では、[オポチュニティ](/help/dashboards/opportunities-overview.md)ダッシュボードでオンサイトおよびオフサイトの最適化のオポチュニティを提案します。 これらのオポチュニティは、お客様のサイトに固有のものです。 これらの提案の多くは、Adobe Brand Visibility を使用してサイトに直接デプロイできます。
 
 
 主なオフサイトチャネル：
@@ -150,7 +159,7 @@ LLM の可視性は、AI 生成回答にブランドがどのくらいの頻度�
 ベストプラクティス：
 
 * オフサイトのフットプリントを多様化します。
-* Adobe Brand Visibility を使用して引用を監視します。詳しくは、[ブランドの可視性ビュー](/help/dashboards/brand-visibility-overview.md)を参照してください。
+* Adobe Brand Visibility を使用して引用を監視します。 詳しくは、[ブランドの可視性ビュー](/help/dashboards/brand-visibility-overview.md)を参照してください。
 * 古いコンテンツを更新し、新しいコンテンツを掲載する機会を探します。
 * PR チームおよびソーシャルチームと連携します。
 * 投稿が偏りがなく有益なものであることを確認します。
@@ -175,7 +184,7 @@ AI 生成回答にブランドがどのように表示されるかを理解す�
 進行状況を監視するには、次の手順に従います。
 
 1. 現在の可視性をベンチマークします。
-   * Adobe Brand Visibility で、ブランドが言及および引用される頻度と位置や、センチメントの内容を特定します。詳しくは、[ブランドの可視性ビュー](/help/dashboards/brand-visibility-overview.md)を参照してください。
+   * Adobe Brand Visibility で、ブランドが言及および引用される頻度と位置や、センチメントの内容を特定します。 詳しくは、[ブランドの可視性ビュー](/help/dashboards/brand-visibility-overview.md)を参照してください。
    * ブランドが表示される場所と表示されない場所のプロンプトを分析します。
    * 競合他社を含むその他との可視性を比較します（[顧客設定ダッシュボード](/help/dashboards/customer-configuration.md)の&#x200B;**その他のトラッキング**&#x200B;を参照）。
    * Reddit、Quora、ウィキペディアなどのユーザー生成プラットフォームでレビューの可視性を高めます。 プラットフォーム（ChatGPT、Google AI モードなど）別にセグメント化します
@@ -185,10 +194,10 @@ AI 生成回答にブランドがどのように表示されるかを理解す�
    * 可視性スコアの急増や急減に注意します。
    * センチメントトレンドを分析して、ブランドイメージを理解します。
 1. 可視性とトラフィック、エンゲージメント、コンバージョンを相関させます。
-   * アトリビューション機能を使用して、可視性の向上をトラフィック、エンゲージメント、コンバージョンに結び付けます。 Adobe Brand Visibility のアトリビューション機能は、可視性指標（言及、引用、センチメント）の改善を、サイトトラフィック、ユーザーエンゲージメント、コンバージョンなどの実際のビジネス成果に結び付けるのに役立ちます。これにより、最適化の取り組みに対する ROI が証明されます。
+   * アトリビューション機能を使用して、可視性の向上をトラフィック、エンゲージメント、コンバージョンに結び付けます。 Adobe Brand Visibility のアトリビューション機能は、可視性指標（言及、引用、センチメント）の改善を、サイトトラフィック、ユーザーエンゲージメント、コンバージョンなどの実際のビジネス成果に結び付けるのに役立ちます。 これにより、最適化の取り組みに対する ROI が証明されます。
    * エージェントトラフィックとリファラルトラフィックの変化を追跡して、最適化の ROI を検証します。
 1. コンテンツを改善します。
-   * Adobe Brand Visibility の[オポチュニティダッシュボード](/help/dashboards/opportunities-overview.md)を使用して、サイトに対して特に推奨される即時の変更を行います。詳しくは、[オポチュニティ](/help/dashboards/opportunities-overview.md)を参照（次に、結果を測定）してください。 オポチュニティの節を定期的に参照し、指定されたレコメンデーションに基づいて行動します。
+   * Adobe Brand Visibility の[オポチュニティダッシュボード](/help/dashboards/opportunities-overview.md)を使用して、サイトに対して特に推奨される即時の変更を行います。 詳しくは、[オポチュニティ](/help/dashboards/opportunities-overview.md)を参照（次に、結果を測定）してください。 オポチュニティの節を定期的に参照し、指定されたレコメンデーションに基づいて行動します。
    * 可視性が低下しているページを優先します。
    * Web サイトやその他のコンテンツを更新して、ターゲットにするプロンプトとの関連性を高めます。
    * 人物からよく尋ねられる質問に回答する FAQ をページに追加します。

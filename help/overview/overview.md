@@ -1,26 +1,31 @@
 ---
 title: Adobe Brand Visibility の概要
-description: Adobe Brand Visibility（旧 LLM Optimizer）が、AI を活用した検索でブランドの可視性を高める仕組みについて説明します。言及、引用、インサイトを追跡します。 エンゲージメントと影響力を高めるために、今すぐ最適化を開始しましょう。
+description: Adobe Brand Visibility（旧 LLM Optimizer）が、AI を活用した検索でブランドの可視性を高める仕組みについて説明します。 言及、引用、インサイトを追跡します。 エンゲージメントと影響力を高めるために、今すぐ最適化を開始しましょう。
 feature: Onboarding
 autotag-review: '2026-07-15T18:10:25.350Z'
 TQID: 'https://experienceleague.adobe.com/C-54mDBaDgmIWPOrLhkeUHlK1cXMbX0kRNrJZTC--4c'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: c898dfb2-0885-42fb-b2af-b2d756752646
+    internal-label: Best practices
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
   - id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
+    internal-label: Getting started
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
   - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
+    internal-label: Content strategy
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 671
+workflow-type: tm+mt
+source-wordcount: '681'
 ht-degree: 100%
-
 ---
-
 
 # Adobe Brand Visibility の概要
 
@@ -39,11 +44,11 @@ ht-degree: 100%
 
 >[!NOTE]
 >
-> LLM Optimizer は Adobe Brand Visibility へと進化し、Adobe の最適化機能と Semrush のマーケットインテリジェンスを単一のワークフローに統合しました。お客様は、AI における可視性のギャップを把握し、オポチュニティに優先順位を付け、ブランドの可視性を向上させる最適化をデプロイするまでの一連の作業をシームレスに行えるようになりました。
+> LLM Optimizer は Adobe Brand Visibility へと進化し、Adobe の最適化機能と Semrush のマーケットインテリジェンスを単一のワークフローに統合しました。 お客様は、AI における可視性のギャップを把握し、オポチュニティに優先順位を付け、ブランドの可視性を向上させる最適化をデプロイするまでの一連の作業をシームレスに行えるようになりました。
 
 ## Adobe Brand Visibility とは？
 
-Adobe Brand Visibility は、生成エンジン最適化（回答エンジン最適化とも呼ばれます）用の生成 AI ファーストのアプリケーションであり、AI を活用した検索環境におけるブランドの可視性、正確性、影響力を高めるように設計されています。AI が生成した回答におけるブランドプレゼンスに関するインサイトを提供し、具体的なコンテンツのレコメンデーションを提示するとともに、最適化のための修正を自動化します。
+Adobe Brand Visibility は、生成エンジン最適化（回答エンジン最適化とも呼ばれます）用の生成 AI ファーストのアプリケーションであり、AI を活用した検索環境におけるブランドの可視性、正確性、影響力を高めるように設計されています。 AI が生成した回答におけるブランドプレゼンスに関するインサイトを提供し、具体的なコンテンツのレコメンデーションを提示するとともに、最適化のための修正を自動化します。
 
 ## Adobe Brand Visibility にはどのような機能がありますか？
 
@@ -66,7 +71,7 @@ LLM 最適化は、ますます重要になっています。
 
 ## Adobe Brand Visibility はどのようなユーザーを対象としていますか？
 
-生成エンジン最適化は、その性質上、部門横断的な取り組みです。Adobe Brand Visibility は、この観点から、以下に示す様々なペルソナ向けに設計されています。
+生成エンジン最適化は、その性質上、部門横断的な取り組みです。 Adobe Brand Visibility は、この観点から、以下に示す様々なペルソナ向けに設計されています。
 
 * **マーケティングマネージャー**&#x200B;は、AI 検索でブランドの可視性とキャンペーンの効果を測定します。
 * **SEO アナリスト**&#x200B;は、ブランド言及、引用、その他のインサイトを追跡して、コンテンツ戦略を策定します。

@@ -6,24 +6,30 @@ autotag-review: '2026-07-15T17:50:18.330Z'
 TQID: 'https://experienceleague.adobe.com/UINqU57uqqbNJE3cV6zK56hxCcAmRrMMv-esNEfxqKI'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
   - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+    internal-label: Optimize at edge
 subfeature_v2:
   - id: a6256a78-8814-462c-9627-86699b39cee1
+    internal-label: Commerce
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
+    internal-label: Metadata
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 1216
+workflow-type: tm+mt
+source-wordcount: '1216'
 ht-degree: 100%
-
 ---
-
 
 # 製品詳細ページのエンリッチメント
 
@@ -96,12 +102,12 @@ Commerce ストアフロントは、人間の買い物客向けに構築され�
 
 **この最適化は、人間の訪問者、SEO ボット、またはストアフロントのパフォーマンスに影響しますか？**
 
-いいえ。Edge での最適化は、AI ユーザーエージェントのみをターゲットにしています。 人間の訪問者と SEO ボットには、これまでどおり元の製品ページが提供されるため、ユーザーエクスペリエンス、ページの読み込みパフォーマンス、ストアフロントのデザインに変更はありません。
+いいえ。 Edge での最適化は、AI ユーザーエージェントのみをターゲットにしています。 人間の訪問者と SEO ボットには、これまでどおり元の製品ページが提供されるため、ユーザーエクスペリエンス、ページの読み込みパフォーマンス、ストアフロントのデザインに変更はありません。
 
 **Commerce カタログや CMS を変更したり、開発者に依頼したりする必要はありますか？**
 
-いいえ。この最適化は CDN のエッジレイヤーで適用されるため、Adobe Commerce カタログの変更やコードのデプロイ、開発者による対応は必要ありません。 Edge での最適化にオンボードすると、Adobe Brand Visibility インターフェイスから直接、数分でエンリッチメントのデプロイとロールバックを行うことができます。
+いいえ。 この最適化は CDN のエッジレイヤーで適用されるため、Adobe Commerce カタログの変更やコードのデプロイ、開発者による対応は必要ありません。 Edge での最適化にオンボードすると、Adobe Brand Visibility インターフェイスから直接、数分でエンリッチメントのデプロイとロールバックを行うことができます。
 
 **デプロイ後に製品データが変更された場合はどうなりますか？**
 
-製品詳細ページのエンリッチメントのオポチュニティでは、Adobe Brand Visibility は低いキャッシュ TTL 設定を使用するので、Commerce カタログ内の製品情報が更新されると、数分以内に更新内容が反映されます。AI エージェントは、常に最新の製品データを受け取ります。
+製品詳細ページのエンリッチメントのオポチュニティでは、Adobe Brand Visibility は低いキャッシュ TTL 設定を使用するので、Commerce カタログ内の製品情報が更新されると、数分以内に更新内容が反映されます。 AI エージェントは、常に最新の製品データを受け取ります。

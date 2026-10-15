@@ -6,23 +6,28 @@ autotag-review: '2026-07-15T16:47:24.291Z'
 TQID: 'https://experienceleague.adobe.com/ObmJKEvR9-ovzugCtAsRkcUBemcsMw6cNwizkuKYPcc'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
   - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+    internal-label: Optimize at edge
 subfeature_v2:
   - id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
+    internal-label: Content optimization
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 746
+workflow-type: tm+mt
+source-wordcount: '746'
 ht-degree: 100%
-
 ---
-
 
 # 関連する FAQ を追加
 
@@ -42,7 +47,7 @@ ht-degree: 100%
 
 ## 仕組み
 
-Adobe Brand Visibility は、ブランドのプロンプトセットに基づいて、Q&amp;A コンテンツが欠落しているか、不足している高トラフィックのページを特定します。影響を受ける URL は、「**現在の提案**」タブの **URL と候補**&#x200B;テーブルに表示されます。このタブでは、行を展開して各レコメンデーションを調べることができます。
+Adobe Brand Visibility は、ブランドのプロンプトセットに基づいて、Q&amp;A コンテンツが欠落しているか、不足している高トラフィックのページを特定します。 影響を受ける URL は、「**現在の提案**」タブの **URL と候補**&#x200B;テーブルに表示されます。このタブでは、行を展開して各レコメンデーションを調べることができます。
 
 ![現在の提案の候補を含む URL。FAQ プロンプトと AI 生成の回答を含む行が拡張されました](/help/dashboards/opportunities/assets/add-relevant-faqs-expand.png)
 

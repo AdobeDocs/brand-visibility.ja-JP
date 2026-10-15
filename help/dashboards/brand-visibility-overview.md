@@ -2,12 +2,10 @@
 title: ブランドの可視性の概要
 description: ブランドの可視性が、設定したプロンプト戦略に対して組織の AI の可視性をどのように測定するかを説明します。
 source-git-commit: 996d3f49558b5955667946722be051805039634f
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '771'
 ht-degree: 100%
-
 ---
-
 
 # ブランドの可視性の概要
 

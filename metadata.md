@@ -3,6 +3,7 @@ cloud: Experience Cloud
 solution: Brand Visibility
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: "Brand Visibility"
 usetq: true
 type: Documentation
 description: ブランドの可視性ドキュメント：
@@ -13,11 +14,9 @@ index: true
 recommendations: noDisplay
 source-git-commit: b5b71bffaa355d7e90d640cabf3bec49455aa00e
 workflow-type: tm+mt
-source-wordcount: 72
+source-wordcount: '67'
 ht-degree: 0%
-
 ---
-
 
 # 内部使用のためのメタデータ
 

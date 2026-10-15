@@ -1,15 +1,14 @@
 ---
 source-git-commit: cd6e1b8e3b3c77933ec79da49fb81f459ad528f1
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '159'
 ht-degree: 100%
-
 ---
 # スニペット
 
 ## Adobe Brand Visibility でのルーティングステータスの確認 {#verify-routing-status-in-ui}
 
-トラフィックルーティングのステータスは、Adobe Brand Visibility UI でも確認できます。**顧客設定**&#x200B;に移動し、「**CDN 設定**」タブを選択します。
+トラフィックルーティングのステータスは、Adobe Brand Visibility UI でも確認できます。 **顧客設定**&#x200B;に移動し、「**CDN 設定**」タブを選択します。
 
 ![AI エージェントへ最適化をデプロイ - 完了](/help/assets/optimize-at-edge/byocdn-CDN-traffic-routed-tick.png)
 

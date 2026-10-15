@@ -6,22 +6,26 @@ autotag-review: '2026-07-15T17:49:49.047Z'
 TQID: 'https://experienceleague.adobe.com/icskl9CwYYRbnFNXWLflduAD9Eba1y4xtXTKaebh-hs'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
 subfeature_v2:
   - id: a6256a78-8814-462c-9627-86699b39cee1
+    internal-label: Commerce
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 1270
+workflow-type: tm+mt
+source-wordcount: '1270'
 ht-degree: 100%
-
 ---
-
 
 # 商品カタログを強化
 
@@ -77,7 +81,7 @@ Adobe Commerce Catalog Agent は、商品カタログデータを読み取り、
 
 >[!NOTE]
 >
->カタログのエンリッチメントを行うには、Adobe Brand Visibility を Adobe Commerce に接続する必要があります。Commerce インスタンスがまだ Adobe Brand Visibility に接続されていない場合は、エンリッチメントを適用する前に接続設定に移動します。
+>カタログのエンリッチメントを行うには、Adobe Brand Visibility を Adobe Commerce に接続する必要があります。 Commerce インスタンスがまだ Adobe Brand Visibility に接続されていない場合は、エンリッチメントを適用する前に接続設定に移動します。
 
 ![エンリッチメントの適用ダイアログ](/help/dashboards/opportunities/assets/enrich-product-catalog-deploy.png)
 
@@ -99,7 +103,7 @@ Catalog Agent は、Commerce Catalog 内の価値を左右する属性を使用�
 
 **AI 生成のエンリッチメントを適用する前に編集できますか？**
 
-はい。すべての提案には、製品名と説明の編集可能なプレビューが含まれます。 カタログに適用する前に、ブランドの声に合わせてエンリッチメントを変更したり、不正確な箇所を修正したり、追加のコンテキストを組み込んだりすることができます。
+はい。 すべての提案には、製品名と説明の編集可能なプレビューが含まれます。 カタログに適用する前に、ブランドの声に合わせてエンリッチメントを変更したり、不正確な箇所を修正したり、追加のコンテキストを組み込んだりすることができます。
 
 **エンリッチメントにより、人間の訪問者に対してストアフロントに表示される内容が変更されますか？**
 
@@ -111,4 +115,4 @@ Catalog Agent は、Commerce Catalog 内の価値を左右する属性を使用�
 
 **結果に満足しない場合、エンリッチメントをロールバックできますか？**
 
-はい。適用されたエンリッチメントは、修正された候補ビューからいつでもロールバックし、元の製品名と説明を Adobe Commerce カタログに復元できます。
+はい。 適用されたエンリッチメントは、修正された候補ビューからいつでもロールバックし、元の製品名と説明を Adobe Commerce カタログに復元できます。
