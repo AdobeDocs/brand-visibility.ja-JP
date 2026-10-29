@@ -251,7 +251,7 @@ Adobe Analytics との統合により、AI が生成したトラフィックに�
 
 テーブルの上にある検索フィールドを使用して、名前でタグを検索します。
 
-プロンプト数、マーケット、編集および削除アクションを含むタグとサブタグを一覧表示するブランド管理の「![ タグ」タブ ](/help/dashboards/assets/brands-management-tags-tab.png)
+プロンプト数、マーケット、編集および削除アクションを含むタグとサブタグを一覧表示するブランド管理の「![&#x200B; タグ」タブ &#x200B;](/help/dashboards/assets/brands-management-tags-tab.png)
 
 #### タグを作成 {#create-a-tag}
 
@@ -272,7 +272,7 @@ Adobe Analytics との統合により、AI が生成したトラフィックに�
 
 タグを作成する手順に従い、**親タグ**&#x200B;で、新しいサブタグが属するタグを選択します。
 
-![親タグとして選択された名前のエスプレッソと製品行を含むタグを追加ダイアログ ](/help/dashboards/assets/brands-management-tags-add-sub-tag.png)
+![親タグとして選択された名前のエスプレッソと製品行を含むタグを追加ダイアログ &#x200B;](/help/dashboards/assets/brands-management-tags-add-sub-tag.png)
 
 #### タグ名のルール {#tag-name-rules}
 
@@ -299,7 +299,7 @@ Adobe Analytics との統合により、AI が生成したトラフィックに�
 >
 >**Markets**&#x200B;で市場をクリアすると、その市場でタグとそのサブタグが完全に削除されます。 その市場のプロンプトはタグを失います。 Adobe Brand Visibilityは、市場を取り除く前に確認を求めます。
 
-![ スラッシュで保存される名前がスペースに置き換えられることを示すタグを編集ダイアログ ](/help/dashboards/assets/brands-management-tags-edit-tag.png)
+![&#x200B; スラッシュで保存される名前がスペースに置き換えられることを示すタグを編集ダイアログ &#x200B;](/help/dashboards/assets/brands-management-tags-edit-tag.png)
 
 #### タグの削除 {#delete-a-tag}
 
@@ -317,7 +317,7 @@ Adobe Analytics との統合により、AI が生成したトラフィックに�
 
 プロンプトライブラリでタグを割り当てるには、**プロンプト管理**/**プロンプトライブラリ**&#x200B;に移動し、ブランドと市場を選択します。 **タグ**&#x200B;列には、各プロンプトのタグが表示されます。 プロンプトのタグが列に収まりきらない場合は、**+ more**&#x200B;を選択してすべてを表示します。
 
-![ タグ列、タグフィルター、タグの割り当ておよびタグの削除ボタンを含むプロンプトライブラリ ](/help/dashboards/assets/brands-management-tags-prompt-library.png)
+![&#x200B; タグ列、タグフィルター、タグの割り当ておよびタグの削除ボタンを含むプロンプトライブラリ &#x200B;](/help/dashboards/assets/brands-management-tags-prompt-library.png)
 
 #### 1つのプロンプトにタグを追加 {#add-tags-to-one-prompt}
 
@@ -330,7 +330,7 @@ Adobe Analytics との統合により、AI が生成したトラフィックに�
 
 **プロンプトを追加**&#x200B;してプロンプトを作成する際に、タグを追加することもできます。
 
-![ タグフィールドと2つのタグを選択したプロンプトダイアログを編集](/help/dashboards/assets/brands-management-tags-edit-prompt.png)
+![&#x200B; タグフィールドと2つのタグを選択したプロンプトダイアログを編集](/help/dashboards/assets/brands-management-tags-edit-prompt.png)
 
 #### プロンプトの編集中にタグを作成する {#create-a-tag-while-you-edit-a-prompt}
 
@@ -357,7 +357,7 @@ Adobe Analytics との統合により、AI が生成したトラフィックに�
 
 更新が完了すると、ダイアログには、更新されたプロンプト、変更されていないプロンプト、失敗したプロンプトの数が表示され、失敗したプロンプトとその理由が一覧表示されます。 更新全体が失敗した場合は、**再試行**&#x200B;を選択します。
 
-![4つのプロンプト用に選択されたタグを含むタグの割り当てダイアログ ](/help/dashboards/assets/brands-management-tags-assign-tags.png)
+![4つのプロンプト用に選択されたタグを含むタグの割り当てダイアログ &#x200B;](/help/dashboards/assets/brands-management-tags-assign-tags.png)
 
 ![更新されたタグのダイアログ。更新されたプロンプト、変更されていないプロンプト、失敗したプロンプトの数が表示されます](/help/dashboards/assets/brands-management-tags-assign-tags-result.png)
 
@@ -391,13 +391,13 @@ Adobe Analytics との統合により、AI が生成したトラフィックに�
 1. **表示の概要**、**プロンプトリサーチ**&#x200B;または&#x200B;**市場比較**&#x200B;を開きます。
 1. トピックまたはプロンプト行で、**トラック**&#x200B;を選択します。
 
-   ![各行に「トラック」ボタンが表示されたマーケット比較トピックのテーブル ](/help/dashboards/assets/brands-management-tags-market-comparison-track.png)
+   ![各行に「トラック」ボタンが表示されたマーケット比較トピックのテーブル &#x200B;](/help/dashboards/assets/brands-management-tags-market-comparison-track.png)
 
 1. ダイアログで、追加するプロンプトを選択し、**Brand**、**Market**、**Language**、**Category**&#x200B;を選択します。 ブランドとマーケットを選択すると、**タグ** フィールドが表示されます。
 1. **タグ**&#x200B;で、1つ以上のタグを選択します。 **タグを作成**&#x200B;を選択して、新しいタグを作成することもできます。
 1. 「**プロンプトを追加**」を選択します。
 
-![ タグ フィールドとタグが選択された設定ダイアログにトピックを追加する](/help/dashboards/assets/brands-management-tags-track-dialog.png)
+![&#x200B; タグ フィールドとタグが選択された設定ダイアログにトピックを追加する](/help/dashboards/assets/brands-management-tags-track-dialog.png)
 
 次の点に留意してください。
 
@@ -414,7 +414,7 @@ Adobe Analytics との統合により、AI が生成したトラフィックに�
 | プロンプトごとのタグ | 50で始まり、プロンプトのカテゴリとサブカテゴリが含まれます |
 | 1つのプロンプトライブラリフィルター内のタグ | 50 |
 
-プロンプトライブラリについて詳しくは、[ プロンプトライブラリ ](/help/dashboards/prompt-management.md#prompt-library)を参照してください。
+プロンプトライブラリについて詳しくは、[&#x200B; プロンプトライブラリ &#x200B;](/help/dashboards/prompt-management.md#prompt-library)を参照してください。
 
 ## その他のブランドの追跡 {#track-other-brands}
 
