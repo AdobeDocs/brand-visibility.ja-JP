@@ -19,7 +19,7 @@ ht-degree: 69%
 1. 最適化の実施前と実施後の結果を比較します。
 1. オポチュニティワークスペースで影響分析を生成します。
 
-このワークフローにより、レコメンデーションの提示から影響の測定まで、手作業を最小限に抑えながら、エンドツーエンドの最適化を実現できます。 [&#x200B; デモのチュートリアルを表示](https://experienceleague.adobe.com/en/docs/brand-visibility-learn/tutorials/measurement/how-does-the-impact-measurement-engine-work)。
+このワークフローにより、レコメンデーションの提示から影響の測定まで、手作業を最小限に抑えながら、エンドツーエンドの最適化を実現できます。 [&#x200B; デモのチュートリアルを表示](https://experienceleague.adobe.com/ja/docs/brand-visibility-learn/tutorials/measurement/how-does-the-impact-measurement-engine-work)。
 
 ![完了したコンテンツの可視性を回復戦略の主要な成果と最適化プロセスが表示されたオポチュニティワークスペースの戦略カード](/help/dashboards/opportunities/assets/impact-measurement-engine-overview.png)
 
