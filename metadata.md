@@ -8,11 +8,10 @@ usetq: true
 type: Documentation
 description: ブランドの可視性ドキュメント：
 mini-toc-levels: 2
-feature-set: LLM Optimizer
-git-repo: https://github.com/AdobeDocs/brand-visibility.ja-JP
+git-repo: https://github.com/AdobeDocs/brand-visibility.en
 index: true
 recommendations: noDisplay
-source-git-commit: b5b71bffaa355d7e90d640cabf3bec49455aa00e
+source-git-commit: 5659bb14cb4d2140a780164b8583f99b6260d694
 workflow-type: tm+mt
 source-wordcount: '67'
 ht-degree: 0%
@@ -22,4 +21,4 @@ ht-degree: 0%
 
 metadata.md ファイルには、リポジトリ内のユーザーガイド TOC.md ファイルに渡されるリポジトレベルのメタデータが含まれています。 任意のユーザーガイドのmetadata.md コンテンツを変更する場合は、任意のTOC.md ファイルで変更します。
 
-**solution**、**product**、**type**&#x200B;の有効な値のリストについては、[&#x200B; メタデータ &#x200B;](https://experienceleague.adobe.com/docs/authoring-guide-exl/using/editing/user-guide-setup/metadata.html)を参照してください。
+**solution**、**product**、**type**&#x200B;の有効な値のリストについては、[ メタデータ ](https://experienceleague.adobe.com/docs/authoring-guide-exl/using/editing/user-guide-setup/metadata.html)を参照してください。
