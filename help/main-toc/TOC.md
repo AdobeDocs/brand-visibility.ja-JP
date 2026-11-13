@@ -3,9 +3,9 @@ user-guide-title: Adobe Brand Visibility
 breadcrumb-title: Adobe Brand Visibility
 user-guide-description: Adobe Brand Visibility でブランドを強化します。 言及を追跡し、インサイトを明らかにし、AI 駆動型の検索を活用できます。 可視性を制御して、今すぐ最適化を開始しましょう。
 color: red
-source-git-commit: 51e3a72230d690ae84e92512f4d4272d2ead5d6c
+source-git-commit: 436cbb368799083eadcb0d6a75c42cbd4538d42d
 workflow-type: tm+mt
-source-wordcount: '236'
+source-wordcount: '238'
 ht-degree: 98%
 ---
 
@@ -42,6 +42,7 @@ ht-degree: 98%
     + [マルチメディアトランスクリプトの概要の追加](/help/dashboards/opportunities/add-multimedia-transcript-summaries.md)
     + [目次の追加](/help/dashboards/opportunities/add-table-of-contents.md)
     + [複雑なコンテンツの簡素化](/help/dashboards/opportunities/simplify-complex-content.md)
+    + [コンテンツの鮮度](/help/dashboards/opportunities/content-freshness.md)
     + [Wikipedia 分析](/help/dashboards/opportunities/wikipedia-analysis.md)
     + [YouTube の可視性と評判に関する引用分析](/help/dashboards/opportunities/youtube-sentiment-analysis.md)
     + [Reddit の可視性と評判に関する引用分析](/help/dashboards/opportunities/reddit-sentiment-analysis.md)
