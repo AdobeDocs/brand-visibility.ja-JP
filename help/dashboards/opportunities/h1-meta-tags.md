@@ -19,19 +19,15 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 51e3a72230d690ae84e92512f4d4272d2ead5d6c
+source-git-commit: 88dec749b0c30e7f86b28209f865e5a327788033
 workflow-type: tm+mt
-source-wordcount: '1630'
+source-wordcount: '1613'
 ht-degree: 0%
 ---
 
 # H1 タグとMeta タグ
 
 H1見出し、ページタイトル、メタディスクリプションは、検索エンジンがページの内容を理解するために最初に読み込むものです。 明確でターゲットを絞ったタグにより、ページの重要な検索結果をランク付けし、クリック数を増やすことができます。 ランキングもAIの回答にとって重要です。一部のプロンプトでは、AI回答エンジンが独自のweb検索を実行してソースを見つけるため、それらの検索で上位に表示されるページは見つけやすくなります。 タグが欠如していたり、長すぎて曖昧な場合は、貴重なページを見落とす可能性があります。 H1 &amp; Meta Tagsは、改善の余地が最も多いページを見つけ、タグの書き換えを提案します。 SEO （従来の検索でのランキング）とGEO （生成エンジン最適化：web検索時にAI回答エンジンによって発見される）の両方をサポートしています。
-
->[!NOTE]
->
->この機会は現在ベータ版です。 Adobe Brand Visibilityでは、**[Beta] 「H1とメタタグを最適化**」と表示されます。
 
 ## H1およびMeta タグを使用するための要件
 
