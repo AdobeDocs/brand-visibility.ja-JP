@@ -8,7 +8,7 @@ usetq: true
 type: Documentation
 description: ブランドの可視性ドキュメント：
 mini-toc-levels: 2
-git-repo: https://github.com/AdobeDocs/brand-visibility.en
+git-repo: https://github.com/AdobeDocs/brand-visibility.ja-JP
 index: true
 nudge: true
 recommendations: noDisplay
