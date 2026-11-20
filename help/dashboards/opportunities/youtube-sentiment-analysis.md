@@ -64,7 +64,7 @@ Adobe Brand Visibility では、ブランドプレゼンスダッシュボード
 
 Recommendation インテント ファミリは、推奨事項を目標ごとにグループ化します：**表示**、**評判**&#x200B;または&#x200B;**権限**。 カードは、**可視性の確立**&#x200B;や&#x200B;**レピュテーションの保護**&#x200B;など、特定の意図を示すことができ、複数のファミリーに属することができます。 使用できない分類は、**未分類**&#x200B;と表示される可能性があります。
 
-![おすすめタブ ](/help/dashboards/opportunities/assets/youtube-sentiment-recommendations.png)
+![おすすめタブ &#x200B;](/help/dashboards/opportunities/assets/youtube-sentiment-recommendations.png)
 
 **インテント ファミリー**&#x200B;を使用してレコメンデーションをフィルタリングし、**ブリーフ タイプ**&#x200B;を使用して、一致するブリーフに焦点を当てます。 概要を確認する推奨事項として、**概要を表示**&#x200B;を選択します。 レコメンデーションの合理的なコントロールがある場合は、そのコントロールを使用して、それが重要な理由を確認します。
 
@@ -79,7 +79,7 @@ Recommendation インテント ファミリは、推奨事項を目標ごとに�
 - **優先度** – 推奨される緊急度：高、Medium、低。
 - **ソース** – 可能な場合、概要に関連する証拠を開きます。
 
-![概要テーブル ](/help/dashboards/opportunities/assets/youtube-sentiment-briefs.png)
+![概要テーブル &#x200B;](/help/dashboards/opportunities/assets/youtube-sentiment-briefs.png)
 
 「**ソース**」アイコン（**この概要のソースを表示**）を選択すると、概要の背後にあるYouTube ビデオが表示されます。 テーブルには次のものが含まれます。
 
@@ -90,7 +90,7 @@ Recommendation インテント ファミリは、推奨事項を目標ごとに�
 - **センチメント** - ビデオでのブランドに対する全体的なセンチメント。
 - **AI 引用数** - このビデオを引用した AI 回答の数。
 
-![ ブリーフのソース ](/help/dashboards/opportunities/assets/youtube-sentiment-brief-sources.png)
+![&#x200B; ブリーフのソース &#x200B;](/help/dashboards/opportunities/assets/youtube-sentiment-brief-sources.png)
 
 ### ブリーフの操作
 
@@ -139,13 +139,13 @@ Recommendation インテント ファミリは、推奨事項を目標ごとに�
 
 「**分析**」タブには、**ビデオ**&#x200B;および&#x200B;**トピック** パネルが1つのビューで表示されます（**ビデオ**&#x200B;が選択されています）。 次の図に、ビデオレベルのテーブルと、その下に&#x200B;**トピック**&#x200B;の概要を示します。
 
-Analytics タブの![ ビデオとトピック テーブル ](/help/dashboards/opportunities/assets/youtube-sentiment-videos.png)
+Analytics タブの![&#x200B; ビデオとトピック テーブル &#x200B;](/help/dashboards/opportunities/assets/youtube-sentiment-videos.png)
 
 ### コメント
 
 コメントビューでは、ビデオ テーブルと同じ列を使用して、各ビデオのコメントから派生したインサイトを表示します。
 
-![ コメントテーブル ](/help/dashboards/opportunities/assets/youtube-sentiment-comments.png)
+![&#x200B; コメントテーブル &#x200B;](/help/dashboards/opportunities/assets/youtube-sentiment-comments.png)
 
 ### トピック
 
@@ -155,7 +155,7 @@ Analytics タブの![ ビデオとトピック テーブル ](/help/dashboards/o
 - **ブランド言及数** - トピックに関連するブランド言及数。
 - **センチメント** - トピックに関連する全体的なセンチメント。
 
-**トピック** テーブルは、ビデオテーブルと同じAnalytics ビューに表示されます。上記の[ ビデオ ](#videos) セクションの図を参照してください。
+**トピック** テーブルは、ビデオテーブルと同じAnalytics ビューに表示されます。上記の[&#x200B; ビデオ &#x200B;](#videos) セクションの図を参照してください。
 
 ## 以前の経験
 
