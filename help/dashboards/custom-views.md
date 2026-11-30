@@ -29,7 +29,7 @@ Adobe Brand Visibilityのカスタムビュー機能では、自社に関連す�
 
 カスタムビューページでは、事前設定済みのビューと作成したビューの両方にアクセスできます。
 
-![すべてのタブとお気に入りタブ、検索ビューフィールド、事前設定されたビューのリストを表示するカスタムビューページ ](/help/dashboards/assets/custom-views-list.png)
+![すべてのタブとお気に入りタブ、検索ビューフィールド、事前設定されたビューのリストを表示するカスタムビューページ &#x200B;](/help/dashboards/assets/custom-views-list.png)
 
 ### 使用可能なビューを参照 {#browse}
 
@@ -78,7 +78,7 @@ Adobe Brand Visibilityには、ダッシュボードをゼロから構築する�
 1. 説明を入力します。
 1. 「**作成**」を選択します。
 
-![名前フィールドと説明フィールドを含むビューを作成ダイアログ ](/help/dashboards/assets/custom-views-create-view.png)
+![名前フィールドと説明フィールドを含むビューを作成ダイアログ &#x200B;](/help/dashboards/assets/custom-views-create-view.png)
 
 新しく作成されたビューが開き、空のダッシュボードが表示されます。 **ウィジェットを追加**&#x200B;を選択して、最初のビジュアライゼーションを追加します。
 
