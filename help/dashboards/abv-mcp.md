@@ -51,7 +51,7 @@ Adobe Experience Manager Assetsなら、ドキュメント、PDF、画像をア�
 
 *過去4週間でブランドのシェアオブボイスはどのように変化し、どの競合他社が知名度を上げましたか？*
 
-![ ブランド別のシェアオブボイスとブランドの可視性を示すABVの会話を依頼](/help/dashboards/abv-mcp/assets/abv-mcp-ask-abv.png)
+![&#x200B; ブランド別のシェアオブボイスとブランドの可視性を示すABVの会話を依頼](/help/dashboards/abv-mcp/assets/abv-mcp-ask-abv.png)
 
 #### 独自のドキュメントや画像の操作 {#work-with-your-own-documents-and-images}
 
