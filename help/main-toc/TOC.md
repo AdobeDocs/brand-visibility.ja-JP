@@ -3,10 +3,10 @@ user-guide-title: Adobe Brand Visibility
 breadcrumb-title: Adobe Brand Visibility
 user-guide-description: Adobe Brand Visibility でブランドを強化します。 言及を追跡し、インサイトを明らかにし、AI 駆動型の検索を活用できます。 可視性を制御して、今すぐ最適化を開始しましょう。
 color: red
-source-git-commit: 436cbb368799083eadcb0d6a75c42cbd4538d42d
+source-git-commit: bbcea4183f0383e8131e5786211361cc753efc65
 workflow-type: tm+mt
-source-wordcount: '238'
-ht-degree: 98%
+source-wordcount: '246'
+ht-degree: 95%
 ---
 
 # Adobe Brand Visibility {#using}
@@ -23,6 +23,9 @@ ht-degree: 98%
   + [ダッシュボードの概要](/help/dashboards/dashboards-overview.md)
   + [AI 可視性](/help/dashboards/ai-visibility.md)
   + [プロンプト管理](/help/dashboards/prompt-management.md)
+  + ABV MCP{#mcp}
+    + [ABV MCP](/help/dashboards/abv-mcp.md)
+    + [ABVの実際](/help/dashboards/abv-mcp/ask-abv-in-action.md)
   + ブランドの可視性{#brand-visibility}
     + [ブランドの可視性の概要](/help/dashboards/brand-visibility-overview.md)
     + [ブランドプレゼンス（Semrush を活用）](/help/dashboards/brand-presence-semrush.md)
