@@ -3,10 +3,10 @@ user-guide-title: Adobe Brand Visibility
 breadcrumb-title: Adobe Brand Visibility
 user-guide-description: Adobe Brand Visibility でブランドを強化します。 言及を追跡し、インサイトを明らかにし、AI 駆動型の検索を活用できます。 可視性を制御して、今すぐ最適化を開始しましょう。
 color: red
-source-git-commit: 436cbb368799083eadcb0d6a75c42cbd4538d42d
+source-git-commit: 2ca46fa9167d0a39c25f4f73915f33578efa831b
 workflow-type: tm+mt
-source-wordcount: '238'
-ht-degree: 98%
+source-wordcount: '250'
+ht-degree: 94%
 ---
 
 # Adobe Brand Visibility {#using}
@@ -23,6 +23,10 @@ ht-degree: 98%
   + [ダッシュボードの概要](/help/dashboards/dashboards-overview.md)
   + [AI 可視性](/help/dashboards/ai-visibility.md)
   + [プロンプト管理](/help/dashboards/prompt-management.md)
+  + [概要ダッシュボード](/help/dashboards/overview-dashboard.md)
+  + ABV MCP{#mcp}
+    + [ABV MCP](/help/dashboards/abv-mcp.md)
+    + [ABVの実際](/help/dashboards/abv-mcp/ask-abv-in-action.md)
   + ブランドの可視性{#brand-visibility}
     + [ブランドの可視性の概要](/help/dashboards/brand-visibility-overview.md)
     + [ブランドプレゼンス（Semrush を活用）](/help/dashboards/brand-presence-semrush.md)
@@ -50,6 +54,7 @@ ht-degree: 98%
     + [商品カタログを強化](/help/dashboards/opportunities/enrich-product-catalog.md)
     + [製品詳細ページのエンリッチメント](/help/dashboards/opportunities/enrich-product-detail-pages.md)
     + [H1およびMeta タグ](/help/dashboards/opportunities/h1-meta-tags.md)
+  + [カスタムビュー](/help/dashboards/custom-views.md)
   + [ブランド管理](/help/dashboards/brands-management.md)
   + [顧客設定](/help/dashboards/customer-configuration.md)
   + [コラボレーション](/help/dashboards/collaboration.md)
