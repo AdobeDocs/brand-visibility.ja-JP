@@ -21,10 +21,10 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 4919b6b556b3357a054ae01a3f7c15cfa6821afc
 workflow-type: tm+mt
-source-wordcount: '1270'
-ht-degree: 100%
+source-wordcount: '1288'
+ht-degree: 96%
 ---
 
 # 商品カタログを強化
@@ -39,10 +39,6 @@ LLM は、製品属性を、実際の価値、ユースケース、買い物客�
 - **エージェントトラフィック** — ユーザーの代理で動作する自律型 AI エージェント（LLMを活用したアシスタントやボットなど）によって開始および実行され、コンテンツの検索、取得、エンゲージメントを行うサイトの合計訪問数とインタラクション数。
 
 ![商品カタログダッシュボードの強化](/help/dashboards/opportunities/assets/enrich-product-catalog-overview.png)
-
->[!NOTE]
->
->このオポチュニティは現在ベータ版として提供されており、Adobe Commerce のお客様がアクティベートできます。 ベータ版にアクセスするには、アカウントマネージャーにお問い合わせください。
 
 ## 仕組み
 
@@ -77,11 +73,11 @@ Adobe Commerce Catalog Agent は、商品カタログデータを読み取り、
 
 選択した商品の候補を確認し、オプションで編集したら、**最適化をデプロイ**&#x200B;をクリックして、更新された商品名と説明を Adobe Commerce カタログに公開します。 確認ダイアログには、選択した製品と適用されている変更が表示されます。 確認後、どの製品が正常に更新されたかを結果画面で確認します。
 
-エンリッチメントは Adobe Commerce のカタログに直接適用されるため、更新された製品名と説明は、ストアフロント、広告フィード、ダイレクト LLM製品の統合など、カタログを使用するあらゆるチャネルですぐに利用できます。 これにより、製品が配置されているあらゆる場所において、一貫性のある高品質な情報を確実に提供できます。
+エンリッチメントは Adobe Commerce のカタログに直接適用されるため、更新された製品名と説明は、ストアフロント、広告フィード、ダイレクト LLM製品の統合など、カタログを使用するあらゆるチャネルですぐに利用できます。 これにより、製品が配置されているあらゆる場所において、一貫性のある高品質な情報を確実に提供できます。 Commerce Adminでのカタログのエンリッチメントについて詳しくは、[Adobe Commerce ドキュメント &#x200B;](https://experienceleague.adobe.com/en/docs/commerce/abv-integration/enrich-products/enrich-product-catalog)を参照してください。
 
 >[!NOTE]
 >
->カタログのエンリッチメントを行うには、Adobe Brand Visibility を Adobe Commerce に接続する必要があります。 Commerce インスタンスがまだ Adobe Brand Visibility に接続されていない場合は、エンリッチメントを適用する前に接続設定に移動します。
+>カタログのエンリッチメントを行うには、Adobe Brand Visibility を Adobe Commerce に接続する必要があります。 Commerce インスタンスがまだ Adobe Brand Visibility に接続されていない場合は、エンリッチメントを適用する前に接続設定に移動します。 Adobe Commerce on CloudまたはAdobe Commerce OptimizerをAdobe Brand Visibilityに接続する方法については、[詳細](../adobe-commerce-integration.md)を参照してください。
 
 ![エンリッチメントの適用ダイアログ](/help/dashboards/opportunities/assets/enrich-product-catalog-deploy.png)
 
