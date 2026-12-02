@@ -1,11 +1,11 @@
 ---
 title: Adobe Commerceとの連携
-description: Adobe Commerce Cloudまたはオンプレミス、Adobe Commerce Optimizer、またはサードパーティのカタログを[!DNL Adobe Brand Visibility]に接続する方法について説明します。
+description: Adobe Commerce Cloudまたはオンプレミス、[!DNL Adobe Commerce as a Cloud Service]、Adobe Commerce Optimizer、またはサードパーティのカタログを[!DNL Adobe Brand Visibility]に接続する方法について説明します。
 role: Admin, User
 recommendations: noCatalog
-source-git-commit: 447eb4a4791d1dfca6d378bc4f1e3433fcd2867b
+source-git-commit: d30d8e3a0003dfea811590b3e56868a2b3f1a6cb
 workflow-type: tm+mt
-source-wordcount: '947'
+source-wordcount: '952'
 ht-degree: 2%
 ---
 
@@ -17,7 +17,9 @@ ht-degree: 2%
 
 カタログソースに一致するタスクを使用します。
 
-- [[!DNL Adobe Commerce Cloud]またはオンプレミス デプロイメント](#connect-your-adobe-commerce-cloud-or-on-premises-catalog)
+[!DNL Adobe Commerce]は、クラウド インフラストラクチャまたはオンプレミス カタログ、[!DNL Adobe Commerce Optimizer] カタログ、または[!DNL Adobe Commerce Optimizer]に取り込まれたサードパーティ カタログ上にあります
+
+- [[!DNL Adobe Commerce Cloud]またはオンプレミスのデプロイメントまたは [!DNL Adobe Commerce as a Cloud Service]](#connect-your-adobe-commerce-cloud-or-on-premises-catalog)
 - [[!DNL Adobe Commerce Optimizer]](#connect-your-adobe-commerce-optimizer-or-third-party-commerce-catalog)
 - [サードパーティのコマースプラットフォーム](https://experienceleague.adobe.com/en/docs/commerce/abv-integration/third-party-commerce/third-party-commerce)
 
@@ -31,7 +33,7 @@ ht-degree: 2%
 - サンドボックス環境と実稼動環境のどちらを設定しているかを把握しており、カタログと[!DNL Adobe Brand Visibility]は意図した環境を使用します。
 - Commerce管理者は、アーキテクチャ固有のアクセスの詳細を提供できます。 [!DNL Adobe Commerce Optimizer]の場合は、テクニカルアカウントマネージャーと調整して、テナント接続を完了します。
 
-## Adobe Commerce Cloudまたはオンプレミスのカタログに接続する
+## Adobe Commerce Cloudまたはオンプレミスまたは[!DNL Adobe Commerce as a Cloud Service] カタログに接続します {#connect-your-adobe-commerce-cloud-or-on-premises-catalog}
 
 [!DNL Adobe Brand Visibility]が[!DNL Adobe Commerce] カタログにアクセスできるように、ストアビュー接続を設定します。 ストアビューのURL、環境ID、web サイトコード、ストアコード、ストアビューコードの準備が整っています。
 
@@ -140,7 +142,7 @@ ht-degree: 2%
 
 ## 次の手順
 
-クラウドまたはオンプレミスの[!DNL Adobe Commerce]、[!DNL Adobe Commerce Optimizer]、またはサードパーティのカタログを[!DNL Adobe Brand Visibility]に接続すると、カタログと製品ページのリストの機会のロックを解除できます。
+クラウドまたはオンプレミスの[!DNL Adobe Commerce]、[!DNL Adobe Commerce as a Cloud Service]、[!DNL Adobe Commerce Optimizer]、またはサードパーティのカタログを[!DNL Adobe Brand Visibility]に接続すると、カタログと製品ページのリストの機会のロックを解除できます。
 
 - [カタログ強化の機会](./opportunities/enrich-product-catalog.md)
 - [製品詳細ページ商談](./opportunities/enrich-product-detail-pages.md)
