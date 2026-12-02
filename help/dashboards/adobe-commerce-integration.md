@@ -1,11 +1,11 @@
 ---
 title: Adobe Commerceとの連携
-description: Adobe Commerce Cloudまたはオンプレミス、Adobe Commerce Optimizer、またはサードパーティのカタログを[!DNL Adobe Brand Visibility]に接続する方法について説明します。
+description: Adobe Commerce Cloudまたはオンプレミス、[!DNL Adobe Commerce as a Cloud Service]、Adobe Commerce Optimizer、またはサードパーティのカタログを[!DNL Adobe Brand Visibility]に接続する方法について説明します。
 role: Admin, User
 recommendations: noCatalog
-source-git-commit: 447eb4a4791d1dfca6d378bc4f1e3433fcd2867b
+source-git-commit: d30d8e3a0003dfea811590b3e56868a2b3f1a6cb
 workflow-type: tm+mt
-source-wordcount: '947'
+source-wordcount: '952'
 ht-degree: 2%
 ---
 
@@ -17,7 +17,9 @@ ht-degree: 2%
 
 カタログソースに一致するタスクを使用します。
 
-- [[!DNL Adobe Commerce Cloud]またはオンプレミス デプロイメント](#connect-your-adobe-commerce-cloud-or-on-premises-catalog)
+[!DNL Adobe Commerce]は、クラウド インフラストラクチャまたはオンプレミス カタログ、[!DNL Adobe Commerce Optimizer] カタログ、または[!DNL Adobe Commerce Optimizer]に取り込まれたサードパーティ カタログ上にあります
+
+- [[!DNL Adobe Commerce Cloud]またはオンプレミスのデプロイメントまたは [!DNL Adobe Commerce as a Cloud Service]](#connect-your-adobe-commerce-cloud-or-on-premises-catalog)
 - [[!DNL Adobe Commerce Optimizer]](#connect-your-adobe-commerce-optimizer-or-third-party-commerce-catalog)
 - [サードパーティのコマースプラットフォーム](https://experienceleague.adobe.com/en/docs/commerce/abv-integration/third-party-commerce/third-party-commerce)
 
@@ -31,19 +33,19 @@ ht-degree: 2%
 - サンドボックス環境と実稼動環境のどちらを設定しているかを把握しており、カタログと[!DNL Adobe Brand Visibility]は意図した環境を使用します。
 - Commerce管理者は、アーキテクチャ固有のアクセスの詳細を提供できます。 [!DNL Adobe Commerce Optimizer]の場合は、テクニカルアカウントマネージャーと調整して、テナント接続を完了します。
 
-## Adobe Commerce Cloudまたはオンプレミスのカタログに接続する
+## Adobe Commerce Cloudまたはオンプレミスまたは[!DNL Adobe Commerce as a Cloud Service] カタログに接続します {#connect-your-adobe-commerce-cloud-or-on-premises-catalog}
 
 [!DNL Adobe Brand Visibility]が[!DNL Adobe Commerce] カタログにアクセスできるように、ストアビュー接続を設定します。 ストアビューのURL、環境ID、web サイトコード、ストアコード、ストアビューコードの準備が整っています。
 
 1. [!DNL Adobe Brand Visibility]の左側のパネルで、**[!UICONTROL 設定]** > **[!UICONTROL ブランド管理]**&#x200B;に移動します。
 1. 設定するブランドを見つけて、その鉛筆アイコンをクリックします。
 
-   鉛筆の編集アイコンがハイライト表示されたブランド管理の![&#x200B; ブランドカード &#x200B;](assets/brand-management-edit-icon.png)
+   鉛筆の編集アイコンがハイライト表示されたブランド管理の![ ブランドカード ](assets/brand-management-edit-icon.png)
 
 1. 「**[!UICONTROL 接続を管理]**」をクリックします。
 1. 「**[!UICONTROL Commerce]**」タブをSelectし、**[!UICONTROL ストアビューを追加]**&#x200B;をクリックします。
 
-   ![&#x200B; ストアビューのURL、Environment ID、Web サイトのコード、ストアコード、ストアビューのコードフィールドが必要なCommerce設定フォーム &#x200B;](assets/abv-commerce-paas-config.png)
+   ![ ストアビューのURL、Environment ID、Web サイトのコード、ストアコード、ストアビューのコードフィールドが必要なCommerce設定フォーム ](assets/abv-commerce-paas-config.png)
 
 1. 必要な&#x200B;**[!UICONTROL ストアビューURL]**&#x200B;を入力します。
 
@@ -69,13 +71,13 @@ ht-degree: 2%
 
 | フィールド | 説明 |
 | --- | --- |
-| [!UICONTROL &#x200B; ストアビューURL] | 必須。 ロケールまたはパスのプレフィックスを含む、ストアビューに対応するURL。 |
+| [!UICONTROL  ストアビューURL] | 必須。 ロケールまたはパスのプレフィックスを含む、ストアビューに対応するURL。 |
 | [!UICONTROL 環境ID] | 必須。 接続がアクセスする[!DNL Adobe Commerce]環境の一意の識別子。 |
-| [!UICONTROL Web サイト コード &#x200B;] | 必須。 [!DNL Adobe Commerce] web サイトのコード。 |
-| [!UICONTROL &#x200B; ストアコード &#x200B;] | 必須。 [!DNL Adobe Commerce] ストアのコード。 |
-| [!UICONTROL &#x200B; ストアビューコード &#x200B;] | 必須。 [!DNL Adobe Commerce] ストアビューのコード。 |
-| [!UICONTROL &#x200B; ホスト名] | [!DNL Adobe Commerce] インスタンスのホスト名。 |
-| [!UICONTROL Adobe Commerce エンドポイント &#x200B;] | [!DNL Adobe Commerce] インスタンスのURL。 |
+| [!UICONTROL Web サイト コード ] | 必須。 [!DNL Adobe Commerce] web サイトのコード。 |
+| [!UICONTROL  ストアコード ] | 必須。 [!DNL Adobe Commerce] ストアのコード。 |
+| [!UICONTROL  ストアビューコード ] | 必須。 [!DNL Adobe Commerce] ストアビューのコード。 |
+| [!UICONTROL  ホスト名] | [!DNL Adobe Commerce] インスタンスのホスト名。 |
+| [!UICONTROL Adobe Commerce エンドポイント ] | [!DNL Adobe Commerce] インスタンスのURL。 |
 | [!UICONTROL API キー] | [!DNL Adobe Commerce] APIへのアクセスに使用される認証キー。 |
 
 ストアビュー設定を削除するには、そのエントリを開き、**[!UICONTROL 削除]**&#x200B;をクリックします。
@@ -98,7 +100,7 @@ ht-degree: 2%
 1. [!DNL Adobe Brand Visibility]の左側のパネルで、**[!UICONTROL 設定]** > **[!UICONTROL ブランド管理]**&#x200B;に移動します。
 1. 設定するブランドを見つけて、その鉛筆アイコンをクリックします。
 
-   鉛筆の編集アイコンがハイライト表示されたブランド管理の![&#x200B; ブランドカード &#x200B;](assets/brand-management-edit-icon.png)
+   鉛筆の編集アイコンがハイライト表示されたブランド管理の![ ブランドカード ](assets/brand-management-edit-icon.png)
 
 1. 「**[!UICONTROL 接続を管理]**」をクリックします。
 1. 「**[!UICONTROL Commerce]**」タブをSelectし、**[!UICONTROL ストアビューを追加]**&#x200B;をクリックします。
@@ -122,7 +124,7 @@ ht-degree: 2%
 
 | フィールド | 説明 |
 | --- | --- |
-| [!UICONTROL &#x200B; ストアビューURL] | ストアビュー[!DNL Adobe Brand Visibility]のパブリック URLは、カタログおよび監査ワークフローのスコープ内と同様に扱う必要があります。 |
+| [!UICONTROL  ストアビューURL] | ストアビュー[!DNL Adobe Brand Visibility]のパブリック URLは、カタログおよび監査ワークフローのスコープ内と同様に扱う必要があります。 |
 | [!UICONTROL 環境ID] | 接続がアクセスする[!DNL Adobe Commerce]環境の一意の識別子。 |
 | 製品名の文字制限 | 生成される製品名の候補に対するオプションの最大文字数。 |
 | 製品説明の文字制限 | 生成された製品説明の提案のオプションの最大文字数。 |
@@ -140,7 +142,7 @@ ht-degree: 2%
 
 ## 次の手順
 
-クラウドまたはオンプレミスの[!DNL Adobe Commerce]、[!DNL Adobe Commerce Optimizer]、またはサードパーティのカタログを[!DNL Adobe Brand Visibility]に接続すると、カタログと製品ページのリストの機会のロックを解除できます。
+クラウドまたはオンプレミスの[!DNL Adobe Commerce]、[!DNL Adobe Commerce as a Cloud Service]、[!DNL Adobe Commerce Optimizer]、またはサードパーティのカタログを[!DNL Adobe Brand Visibility]に接続すると、カタログと製品ページのリストの機会のロックを解除できます。
 
 - [カタログ強化の機会](./opportunities/enrich-product-catalog.md)
 - [製品詳細ページ商談](./opportunities/enrich-product-detail-pages.md)
