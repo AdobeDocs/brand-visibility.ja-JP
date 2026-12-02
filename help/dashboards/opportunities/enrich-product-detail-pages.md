@@ -25,10 +25,10 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 2d7e602237eaca26edfca66190c0afac2302bcbe
 workflow-type: tm+mt
-source-wordcount: '1216'
-ht-degree: 100%
+source-wordcount: '1234'
+ht-degree: 98%
 ---
 
 # 製品詳細ページのエンリッチメント
@@ -78,7 +78,7 @@ Adobe Commerce Catalog Agent は、バリエーション、より詳細な商品
 >
 >最適化をデプロイするには、（1）Adobe Brand Visibility を Adobe Commerce に接続し、（2）Edge での最適化のオンボーディングプロセスを完了する必要があります。
 
-Commerce インスタンスがまだ Adobe Brand Visibility に接続されていない場合は、エンリッチメントを適用する前に接続設定に移動します。
+Commerce インスタンスがまだ Adobe Brand Visibility に接続されていない場合は、エンリッチメントを適用する前に接続設定に移動します。 Adobe Commerce on CloudまたはAdobe Commerce OptimizerをAdobe Brand Visibilityに接続する方法については、[詳細](../adobe-commerce-integration.md)を参照してください。
 
 まだオンボードしていない場合は、「**最適化をデプロイ**」をクリックすると、オンボーディングプロセスに移動します。 Edge での最適化の仕組み、サポートされている CDNプロバイダー、オンボーディングプロセスについて詳しくは、[Edge での最適化](https://experienceleague.adobe.com/ja/docs/llm-optimizer/using/resources/optimize-at-edge/overview#what-is-optimize-at-edge)ページを参照してください。
 
