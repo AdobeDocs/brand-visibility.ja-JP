@@ -21,18 +21,13 @@ topic_v2:
     internal-label: Insights
   - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
     internal-label: Content strategy
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: f498e583c354701acc33f9a8a4208c1f3711e7f5
 workflow-type: tm+mt
 source-wordcount: '681'
 ht-degree: 100%
 ---
 
 # Adobe Brand Visibility の概要
-
-<!--
->[!VIDEO](https://video.tv.adobe.com/v/3492472/?captions=jpn&learn=on){transcript=true}
-
--->
 
 このページでは、Adobe Brand Visibility の使用を開始する前に知っておく必要があるすべての情報について説明します。
 
