@@ -27,7 +27,7 @@ ht-degree: 96%
 
 このビデオでは、プロンプト戦略とは何か、合成プロンプトセットをゼロから構築する代わりにブランドの可視性のプロンプト戦略を活用する方法、Adobe Brand Visibilityでプロンプト戦略を使用する方法について説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3507102/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3507128/?captions=jpn&learn=on){transcript=true}
 
 ## プロンプト管理機能 {#capabilities}
 

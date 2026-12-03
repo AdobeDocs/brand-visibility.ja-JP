@@ -37,7 +37,7 @@ ht-degree: 100%
 ---
 # Adobe Brand Visibility
 
->[!VIDEO](https://video.tv.adobe.com/v/3507100/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3507103/?captions=jpn&learn=on){transcript=true}
 
 Adobe Brand Visibility は、生成エンジン最適化用の生成 AI ファーストのアプリケーションであり、AI を活用した検索環境におけるブランドの可視性、正確性、影響力を高めるように設計されています。 AI が生成した回答におけるブランドプレゼンスに関するインサイトを提供し、具体的なコンテンツのレコメンデーションを提示するとともに、最適化のための修正を自動化します。
 
