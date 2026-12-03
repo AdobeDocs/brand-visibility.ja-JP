@@ -1,10 +1,10 @@
 ---
 title: プロンプト管理
 description: Adobe Brand Visibility（旧 LLM Optimizer）では、プロンプト管理を使用して、AI プラットフォーム全体でのブランドの可視性の測定に使用するプロンプトを定義、整理、維持する方法について説明します。
-source-git-commit: 63b6d18ba7584e9a822aabeabe6f3f21c2c7a4fe
+source-git-commit: c89be284f69762d1c0c5b394bb5a87427c74c85e
 workflow-type: tm+mt
-source-wordcount: '1249'
-ht-degree: 100%
+source-wordcount: '1288'
+ht-degree: 96%
 ---
 
 # プロンプト管理 {#prompt-management}
@@ -22,6 +22,12 @@ ht-degree: 100%
 * プロンプト戦略の構築と改善。
 * 可視性の測定に使用するプロンプトを管理。
 * カテゴリ、インテント、追跡対象 URL を横断してプロンプトカバレッジを監視します。
+
+## プロンプト戦略 – 推測をスキップ
+
+このビデオでは、プロンプト戦略とは何か、合成プロンプトセットをゼロから構築する代わりにブランドの可視性のプロンプト戦略を活用する方法、Adobe Brand Visibilityでプロンプト戦略を使用する方法について説明します。
+
+>[!VIDEO](https://video.tv.adobe.com/v/3507102/?learn=on){transcript=true}
 
 ## プロンプト管理機能 {#capabilities}
 

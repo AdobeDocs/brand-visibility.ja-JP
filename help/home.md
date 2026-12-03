@@ -30,15 +30,16 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3876c8fade2e1123a73f90109855030c929df4f9
+source-git-commit: f498e583c354701acc33f9a8a4208c1f3711e7f5
 workflow-type: tm+mt
 source-wordcount: '719'
 ht-degree: 100%
 ---
 # Adobe Brand Visibility
 
-Adobe Brand Visibility は、生成エンジン最適化用の生成 AI ファーストのアプリケーションであり、AI を活用した検索環境におけるブランドの可視性、正確性、影響力を高めるように設計されています。 AI が生成した回答におけるブランドプレゼンスに関するインサイトを提供し、具体的なコンテンツのレコメンデーションを提示するとともに、最適化のための修正を自動化します。
+>[!VIDEO](https://video.tv.adobe.com/v/3507100/?learn=on){transcript=true}
 
+Adobe Brand Visibility は、生成エンジン最適化用の生成 AI ファーストのアプリケーションであり、AI を活用した検索環境におけるブランドの可視性、正確性、影響力を高めるように設計されています。 AI が生成した回答におけるブランドプレゼンスに関するインサイトを提供し、具体的なコンテンツのレコメンデーションを提示するとともに、最適化のための修正を自動化します。
 
 >[!NOTE]
 >

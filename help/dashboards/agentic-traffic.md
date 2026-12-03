@@ -21,10 +21,10 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 6564f05c06d147d2d0535c02899bc0cd673f8866
 workflow-type: tm+mt
-source-wordcount: '1253'
-ht-degree: 100%
+source-wordcount: '1298'
+ht-degree: 96%
 ---
 
 # エージェントトラフィック {#agentic-traffic}
@@ -41,6 +41,12 @@ ht-degree: 100%
 * [エージェントトラフィックのトレンド](#agentic-trends)
 * [上位と下位のムーバー](#top-bottom-movers)
 * [ユーザーエージェントと URL パフォーマンス分析](#user-url-performance)
+
+## マーケターにとってCDN ログ転送が重要な理由
+
+このビデオでは、ボットとAI エージェントが人間のようにページを読めない理由、CDN ログ転送がエージェント/AI トラフィックの可視性を引き出す理由、その可視性がEdgeでの最適化をどのように可能にするかを理解するのに役立ちます。
+
+>[!VIDEO](https://video.tv.adobe.com/v/3507101/?learn=on){transcript=true}
 
 ## CDN ログ転送 {#cdn-setup}
 
