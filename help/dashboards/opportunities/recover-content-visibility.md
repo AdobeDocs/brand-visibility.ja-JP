@@ -25,10 +25,10 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: b7b137f02dfeec2c57c03d8aef961b56370d71f9
 workflow-type: tm+mt
-source-wordcount: '933'
-ht-degree: 100%
+source-wordcount: '971'
+ht-degree: 95%
 ---
 
 # コンテンツの可視性を回復
@@ -45,7 +45,7 @@ AI エージェントは、アクセスできるコンテンツのみを引用�
 
 ![コンテンツの可視性を回復ダッシュボード](/help/dashboards/opportunities/assets/recover-content-visibility-overview.png)
 
-このオポチュニティの概要をビデオで視聴する場合は、[コンテンツの可視性を回復](https://www.youtube.com/watch?v=BigPyJssFCw)をご覧ください。
+このオポチュニティの概要をビデオで視聴する場合は、[コンテンツの可視性を回復](https://experienceleague.adobe.com/en/docs/brand-visibility-learn/tutorials/technical/what-is-optimize-at-the-edge)をご覧ください。
 
 このオポチュニティは、[Edge での最適化](/help/dashboards/optimize-at-edge/overview.md)を使用することで最適化できます。 最適化は、人間の訪問者に影響を与えることなく、AI エージェントにのみ配信されます（ボットのみの配信）。 その後、最適化は、CDN レイヤーで適用され、CMS の変更は不要で、開発者のエンゲージメントなしに数分で有効になるので、迅速で低リスクなデプロイメントが可能です。
 
@@ -86,6 +86,12 @@ Adobe Brand Visibility は、AI エージェントがアクセスできる内容
 >最適化をデプロイするには、Edge での最適化のオンボーディングプロセスを完了する必要があります。 まだオンボードしていない場合は、「**最適化をデプロイ**」をクリックすると、オンボーディングプロセスに移動します。 Edge での最適化の仕組み、サポートされている CDNプロバイダー、オンボーディングプロセスについて詳しくは、[Edge での最適化](/help/dashboards/optimize-at-edge/overview.md)ページを参照してください。
 
 ![Edge にデプロイダイアログ](/help/dashboards/opportunities/assets/recover-content-visibility-deploy.png)
+
+## コンテンツの可視性の回復 – 適切なページの選択
+
+このビデオでは、Recover Visibilityがボリューム（20以上のURL）を必要とする理由と、それを正しく設定する方法について説明します。
+
+>[!VIDEO](https://video.tv.adobe.com/v/3509011/?learn=on){transcript=true}
 
 ## デモで試す
 
