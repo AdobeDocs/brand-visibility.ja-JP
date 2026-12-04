@@ -2,6 +2,7 @@
 title: コンテンツの可視性を回復
 description: Adobe Brand Visibility が、AI エージェントから重要なコンテンツが隠れているページを特定し、Edge ベースの最適化を使用してその可視性を回復させる方法について説明します。
 feature: Opportunities
+nudge: edit
 autotag-review: '2026-07-15T18:06:12.342Z'
 TQID: 'https://experienceleague.adobe.com/ILtulZHGNjX0Qes77aNZMe-Fs66BLryK3kHcORZ58A8'
 product_v2:
@@ -25,7 +26,7 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: b7b137f02dfeec2c57c03d8aef961b56370d71f9
+source-git-commit: 48f036b083651e9e05d7f931106306a7e50a42e0
 workflow-type: tm+mt
 source-wordcount: '971'
 ht-degree: 95%
@@ -45,7 +46,7 @@ AI エージェントは、アクセスできるコンテンツのみを引用�
 
 ![コンテンツの可視性を回復ダッシュボード](/help/dashboards/opportunities/assets/recover-content-visibility-overview.png)
 
-このオポチュニティの概要をビデオで視聴する場合は、[コンテンツの可視性を回復](https://experienceleague.adobe.com/ja/docs/brand-visibility-learn/tutorials/technical/what-is-optimize-at-the-edge)をご覧ください。
+このオポチュニティの概要をビデオで視聴する場合は、[コンテンツの可視性を回復](https://experienceleague.adobe.com/en/docs/brand-visibility-learn/tutorials/technical/what-is-optimize-at-the-edge)をご覧ください。
 
 このオポチュニティは、[Edge での最適化](/help/dashboards/optimize-at-edge/overview.md)を使用することで最適化できます。 最適化は、人間の訪問者に影響を与えることなく、AI エージェントにのみ配信されます（ボットのみの配信）。 その後、最適化は、CDN レイヤーで適用され、CMS の変更は不要で、開発者のエンゲージメントなしに数分で有効になるので、迅速で低リスクなデプロイメントが可能です。
 
@@ -91,7 +92,7 @@ Adobe Brand Visibility は、AI エージェントがアクセスできる内容
 
 このビデオでは、Recover Visibilityがボリューム（20以上のURL）を必要とする理由と、それを正しく設定する方法について説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3509013/?captions=jpn&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3509011/?learn=on){transcript=true}
 
 ## デモで試す
 
