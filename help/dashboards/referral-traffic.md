@@ -23,10 +23,10 @@ topic_v2:
     internal-label: Insights
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 3877e274f257e284b62a9623202f0d5b3d5cf059
+source-git-commit: 4a47e88d009cd24d87cd9940ca4278ec10cf7026
 workflow-type: tm+mt
-source-wordcount: '741'
-ht-degree: 100%
+source-wordcount: '743'
+ht-degree: 97%
 ---
 
 # リファラルトラフィック
@@ -90,7 +90,7 @@ ht-degree: 100%
 
 ダッシュボードには、次を含む主要指標が表示され、全体的なリファラルパフォーマンスがハイライト表示されます。
 
-* **LLM からのリファラルトラフィック** - AI が生成した回答内の引用リンクをクリックした人間のユーザーからの総トラフィック。
+* **LLMからのリファラルトラフィック** - AIが生成した回答の引用リンクまたは広告をクリックした人間ユーザーからの総トラフィック。
 * **同意率** - 同意プロンプトを受け入れる訪問者の割合。
 * **バウンス率** - エンゲージメントイベントが発生しなかったリファラルソースからのセッションの割合。
 
