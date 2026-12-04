@@ -46,7 +46,7 @@ AI エージェントは、アクセスできるコンテンツのみを引用�
 
 ![コンテンツの可視性を回復ダッシュボード](/help/dashboards/opportunities/assets/recover-content-visibility-overview.png)
 
-このオポチュニティの概要をビデオで視聴する場合は、[コンテンツの可視性を回復](https://experienceleague.adobe.com/en/docs/brand-visibility-learn/tutorials/technical/what-is-optimize-at-the-edge)をご覧ください。
+このオポチュニティの概要をビデオで視聴する場合は、[コンテンツの可視性を回復](https://experienceleague.adobe.com/ja/docs/brand-visibility-learn/tutorials/technical/what-is-optimize-at-the-edge)をご覧ください。
 
 このオポチュニティは、[Edge での最適化](/help/dashboards/optimize-at-edge/overview.md)を使用することで最適化できます。 最適化は、人間の訪問者に影響を与えることなく、AI エージェントにのみ配信されます（ボットのみの配信）。 その後、最適化は、CDN レイヤーで適用され、CMS の変更は不要で、開発者のエンゲージメントなしに数分で有効になるので、迅速で低リスクなデプロイメントが可能です。
 
