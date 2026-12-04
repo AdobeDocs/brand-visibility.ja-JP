@@ -92,7 +92,7 @@ Adobe Brand Visibility は、AI エージェントがアクセスできる内容
 
 このビデオでは、Recover Visibilityがボリューム（20以上のURL）を必要とする理由と、それを正しく設定する方法について説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3509011/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3509013/?captions=jpn&learn=on){transcript=true}
 
 ## デモで試す
 
