@@ -73,7 +73,7 @@ Adobe Commerce Catalog Agent は、商品カタログデータを読み取り、
 
 選択した商品の候補を確認し、オプションで編集したら、**最適化をデプロイ**&#x200B;をクリックして、更新された商品名と説明を Adobe Commerce カタログに公開します。 確認ダイアログには、選択した製品と適用されている変更が表示されます。 確認後、どの製品が正常に更新されたかを結果画面で確認します。
 
-エンリッチメントは Adobe Commerce のカタログに直接適用されるため、更新された製品名と説明は、ストアフロント、広告フィード、ダイレクト LLM製品の統合など、カタログを使用するあらゆるチャネルですぐに利用できます。 これにより、製品が配置されているあらゆる場所において、一貫性のある高品質な情報を確実に提供できます。 Commerce Adminでのカタログのエンリッチメントについて詳しくは、[Adobe Commerce ドキュメント &#x200B;](https://experienceleague.adobe.com/en/docs/commerce/abv-integration/enrich-products/enrich-product-catalog)を参照してください。
+エンリッチメントは Adobe Commerce のカタログに直接適用されるため、更新された製品名と説明は、ストアフロント、広告フィード、ダイレクト LLM製品の統合など、カタログを使用するあらゆるチャネルですぐに利用できます。 これにより、製品が配置されているあらゆる場所において、一貫性のある高品質な情報を確実に提供できます。 Commerce Adminでのカタログのエンリッチメントについて詳しくは、[Adobe Commerce ドキュメント &#x200B;](https://experienceleague.adobe.com/ja/docs/commerce/abv-integration/enrich-products/enrich-product-catalog)を参照してください。
 
 >[!NOTE]
 >
