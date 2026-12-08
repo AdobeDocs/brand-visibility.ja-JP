@@ -3,9 +3,9 @@ title: Adobe Commerceとの連携
 description: Adobe Commerce Cloudまたはオンプレミス、[!DNL Adobe Commerce as a Cloud Service]、Adobe Commerce Optimizer、またはサードパーティのカタログを[!DNL Adobe Brand Visibility]に接続する方法について説明します。
 role: Admin, User
 recommendations: noCatalog
-source-git-commit: d30d8e3a0003dfea811590b3e56868a2b3f1a6cb
+source-git-commit: 957b4455fa1fa01ac788bc92fa688426513b79b6
 workflow-type: tm+mt
-source-wordcount: '952'
+source-wordcount: '947'
 ht-degree: 2%
 ---
 
@@ -21,7 +21,7 @@ ht-degree: 2%
 
 - [[!DNL Adobe Commerce Cloud]またはオンプレミスのデプロイメントまたは [!DNL Adobe Commerce as a Cloud Service]](#connect-your-adobe-commerce-cloud-or-on-premises-catalog)
 - [[!DNL Adobe Commerce Optimizer]](#connect-your-adobe-commerce-optimizer-or-third-party-commerce-catalog)
-- [サードパーティのコマースプラットフォーム](https://experienceleague.adobe.com/en/docs/commerce/abv-integration/third-party-commerce/third-party-commerce)
+- [サードパーティのコマースプラットフォーム](https://experienceleague.adobe.com/ja/docs/commerce/abv-integration/overview)
 
 ## 一般的な前提条件
 
