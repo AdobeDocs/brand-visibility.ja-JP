@@ -21,7 +21,7 @@ ht-degree: 2%
 
 - [[!DNL Adobe Commerce Cloud]またはオンプレミスのデプロイメントまたは [!DNL Adobe Commerce as a Cloud Service]](#connect-your-adobe-commerce-cloud-or-on-premises-catalog)
 - [[!DNL Adobe Commerce Optimizer]](#connect-your-adobe-commerce-optimizer-or-third-party-commerce-catalog)
-- [サードパーティのコマースプラットフォーム](https://experienceleague.adobe.com/en/docs/commerce/abv-integration/overview)
+- [サードパーティのコマースプラットフォーム](https://experienceleague.adobe.com/ja/docs/commerce/abv-integration/overview)
 
 ## 一般的な前提条件
 
