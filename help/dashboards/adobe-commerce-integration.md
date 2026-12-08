@@ -40,12 +40,12 @@ ht-degree: 2%
 1. [!DNL Adobe Brand Visibility]の左側のパネルで、**[!UICONTROL 設定]** > **[!UICONTROL ブランド管理]**&#x200B;に移動します。
 1. 設定するブランドを見つけて、その鉛筆アイコンをクリックします。
 
-   鉛筆の編集アイコンがハイライト表示されたブランド管理の![ ブランドカード ](assets/brand-management-edit-icon.png)
+   鉛筆の編集アイコンがハイライト表示されたブランド管理の![&#x200B; ブランドカード &#x200B;](assets/brand-management-edit-icon.png)
 
 1. 「**[!UICONTROL 接続を管理]**」をクリックします。
 1. 「**[!UICONTROL Commerce]**」タブをSelectし、**[!UICONTROL ストアビューを追加]**&#x200B;をクリックします。
 
-   ![ ストアビューのURL、Environment ID、Web サイトのコード、ストアコード、ストアビューのコードフィールドが必要なCommerce設定フォーム ](assets/abv-commerce-paas-config.png)
+   ![&#x200B; ストアビューのURL、Environment ID、Web サイトのコード、ストアコード、ストアビューのコードフィールドが必要なCommerce設定フォーム &#x200B;](assets/abv-commerce-paas-config.png)
 
 1. 必要な&#x200B;**[!UICONTROL ストアビューURL]**&#x200B;を入力します。
 
@@ -71,13 +71,13 @@ ht-degree: 2%
 
 | フィールド | 説明 |
 | --- | --- |
-| [!UICONTROL  ストアビューURL] | 必須。 ロケールまたはパスのプレフィックスを含む、ストアビューに対応するURL。 |
+| [!UICONTROL &#x200B; ストアビューURL] | 必須。 ロケールまたはパスのプレフィックスを含む、ストアビューに対応するURL。 |
 | [!UICONTROL 環境ID] | 必須。 接続がアクセスする[!DNL Adobe Commerce]環境の一意の識別子。 |
-| [!UICONTROL Web サイト コード ] | 必須。 [!DNL Adobe Commerce] web サイトのコード。 |
-| [!UICONTROL  ストアコード ] | 必須。 [!DNL Adobe Commerce] ストアのコード。 |
-| [!UICONTROL  ストアビューコード ] | 必須。 [!DNL Adobe Commerce] ストアビューのコード。 |
-| [!UICONTROL  ホスト名] | [!DNL Adobe Commerce] インスタンスのホスト名。 |
-| [!UICONTROL Adobe Commerce エンドポイント ] | [!DNL Adobe Commerce] インスタンスのURL。 |
+| [!UICONTROL Web サイト コード &#x200B;] | 必須。 [!DNL Adobe Commerce] web サイトのコード。 |
+| [!UICONTROL &#x200B; ストアコード &#x200B;] | 必須。 [!DNL Adobe Commerce] ストアのコード。 |
+| [!UICONTROL &#x200B; ストアビューコード &#x200B;] | 必須。 [!DNL Adobe Commerce] ストアビューのコード。 |
+| [!UICONTROL &#x200B; ホスト名] | [!DNL Adobe Commerce] インスタンスのホスト名。 |
+| [!UICONTROL Adobe Commerce エンドポイント &#x200B;] | [!DNL Adobe Commerce] インスタンスのURL。 |
 | [!UICONTROL API キー] | [!DNL Adobe Commerce] APIへのアクセスに使用される認証キー。 |
 
 ストアビュー設定を削除するには、そのエントリを開き、**[!UICONTROL 削除]**&#x200B;をクリックします。
@@ -100,7 +100,7 @@ ht-degree: 2%
 1. [!DNL Adobe Brand Visibility]の左側のパネルで、**[!UICONTROL 設定]** > **[!UICONTROL ブランド管理]**&#x200B;に移動します。
 1. 設定するブランドを見つけて、その鉛筆アイコンをクリックします。
 
-   鉛筆の編集アイコンがハイライト表示されたブランド管理の![ ブランドカード ](assets/brand-management-edit-icon.png)
+   鉛筆の編集アイコンがハイライト表示されたブランド管理の![&#x200B; ブランドカード &#x200B;](assets/brand-management-edit-icon.png)
 
 1. 「**[!UICONTROL 接続を管理]**」をクリックします。
 1. 「**[!UICONTROL Commerce]**」タブをSelectし、**[!UICONTROL ストアビューを追加]**&#x200B;をクリックします。
@@ -124,7 +124,7 @@ ht-degree: 2%
 
 | フィールド | 説明 |
 | --- | --- |
-| [!UICONTROL  ストアビューURL] | ストアビュー[!DNL Adobe Brand Visibility]のパブリック URLは、カタログおよび監査ワークフローのスコープ内と同様に扱う必要があります。 |
+| [!UICONTROL &#x200B; ストアビューURL] | ストアビュー[!DNL Adobe Brand Visibility]のパブリック URLは、カタログおよび監査ワークフローのスコープ内と同様に扱う必要があります。 |
 | [!UICONTROL 環境ID] | 接続がアクセスする[!DNL Adobe Commerce]環境の一意の識別子。 |
 | 製品名の文字制限 | 生成される製品名の候補に対するオプションの最大文字数。 |
 | 製品説明の文字制限 | 生成された製品説明の提案のオプションの最大文字数。 |
