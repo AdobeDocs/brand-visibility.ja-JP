@@ -41,7 +41,7 @@ LinkedInでの自社の認知度、評判、信頼性を向上させるための
 
 推奨事項は、次の目標でグループ化されます：**表示**、**評判**&#x200B;または&#x200B;**権限**。 カードは、**可視性の確立**&#x200B;や&#x200B;**レピュテーションの保護**&#x200B;など、特定の意図を示すことができ、複数のファミリーに属することができます。 使用できない分類は&#x200B;**未分類**&#x200B;と表示されます。
 
-![おすすめタブ ](/help/dashboards/opportunities/assets/linkedin-sentiment-recommendations.png)
+![おすすめタブ &#x200B;](/help/dashboards/opportunities/assets/linkedin-sentiment-recommendations.png)
 
 **インテント ファミリー**&#x200B;を使用してレコメンデーションをフィルタリングし、**ブリーフ タイプ**&#x200B;を使用して、一致するブリーフに焦点を当てます。 Select **概要を確認するための推奨事項**&#x200B;を表示します。 レコメンデーションの合理的な管理（利用可能な場合）を使用して、重要な理由を確認します。
 
@@ -56,7 +56,7 @@ LinkedInでの自社の認知度、評判、信頼性を向上させるための
 - **優先度** – 推奨される緊急度：高、Medium、低。
 - **ソース** – 可能な場合、概要に関連する証拠を開きます。
 
-![概要テーブル ](/help/dashboards/opportunities/assets/linkedin-sentiment-briefs.png)
+![概要テーブル &#x200B;](/help/dashboards/opportunities/assets/linkedin-sentiment-briefs.png)
 
 **ソース** アイコン（**この概要のソースを表示**）をSelectすると、概要の背後にあるLinkedInの投稿が表示されます。 テーブルには次のものが含まれます。
 
@@ -66,7 +66,7 @@ LinkedInでの自社の認知度、評判、信頼性を向上させるための
 - **センチメント** – 投稿での自社に対する全体的なセンチメント。
 - **AI Citations** – この投稿を引用したAI回答の数。
 
-![ ブリーフのソース ](/help/dashboards/opportunities/assets/linkedin-sentiment-brief-sources.png)
+![&#x200B; ブリーフのソース &#x200B;](/help/dashboards/opportunities/assets/linkedin-sentiment-brief-sources.png)
 
 ### ブリーフの操作
 
@@ -111,7 +111,7 @@ LinkedInでの自社の認知度、評判、信頼性を向上させるための
 - **センチメント** – 投稿での自社に対する全体的なセンチメント。
 - **AI Citations** – この投稿を引用したAI回答の数。
 
-![ テーブルを投稿](/help/dashboards/opportunities/assets/linkedin-sentiment-posts.png)
+![&#x200B; テーブルを投稿](/help/dashboards/opportunities/assets/linkedin-sentiment-posts.png)
 
 ### トピック
 
