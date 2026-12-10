@@ -121,7 +121,7 @@ ABVに保存したスキルにアクセスするには、**マイスキル**&#x2
 
 スキルを実行するたびに、Ask ABVは、スキルで定義された分析要件を保持しながら、利用可能な最新のデータを使用します。
 
-![実行と削除のオプションを含む保存されたスキルを示すABVの自分のスキルパネル ](/help/dashboards/abv-mcp/assets/ask-abv-my-skills.png)
+![実行と削除のオプションを含む保存されたスキルを示すABVの自分のスキルパネル &#x200B;](/help/dashboards/abv-mcp/assets/ask-abv-my-skills.png)
 
 ### ユースケース：毎週実施するGEO リーダーシップブリーフの作成 {#use-case-weekly-briefing}
 
