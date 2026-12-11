@@ -60,7 +60,7 @@ Adobe Brand Visibility は、ブランドプレゼンスダッシュボードの
 
 Recommendation インテント ファミリは、推奨事項を目標ごとにグループ化します：**表示**、**評判**&#x200B;または&#x200B;**権限**。 カードは、**可視性の確立**&#x200B;や&#x200B;**レピュテーションの保護**&#x200B;など、特定の意図を示すことができ、複数のファミリーに属することができます。 使用できない分類は、**未分類**&#x200B;と表示される可能性があります。
 
-![おすすめタブ ](/help/dashboards/opportunities/assets/reddit-sentiment-recommendations.png)
+![おすすめタブ &#x200B;](/help/dashboards/opportunities/assets/reddit-sentiment-recommendations.png)
 
 **インテント ファミリー**&#x200B;を使用してレコメンデーションをフィルタリングし、**ブリーフ タイプ**&#x200B;を使用して、一致するブリーフに焦点を当てます。 Select **概要を確認するための推奨事項**&#x200B;を表示します。 レコメンデーションの合理的なコントロールがある場合は、そのコントロールを使用して、それが重要な理由を確認します。
 
@@ -75,7 +75,7 @@ Recommendation インテント ファミリは、推奨事項を目標ごとに�
 - **優先度** – 推奨される緊急度：高、Medium、低。
 - **ソース** – 可能な場合、概要に関連する証拠を開きます。
 
-![概要テーブル ](/help/dashboards/opportunities/assets/reddit-sentiment-briefs.png)
+![概要テーブル &#x200B;](/help/dashboards/opportunities/assets/reddit-sentiment-briefs.png)
 
 **ソース** アイコン（**このブリーフのソースを表示**）をSelectして、ブリーフの背後にあるReddit スレッドを表示します。 テーブルには次のものが含まれます。
 
@@ -86,7 +86,7 @@ Recommendation インテント ファミリは、推奨事項を目標ごとに�
 - **センチメント** - スレッドでのブランドに対する全体的なセンチメント。
 - **AI 引用数** - このスレッドを引用した AI 回答の数。
 
-![ ブリーフのソース ](/help/dashboards/opportunities/assets/reddit-sentiment-brief-sources.png)
+![&#x200B; ブリーフのソース &#x200B;](/help/dashboards/opportunities/assets/reddit-sentiment-brief-sources.png)
 
 ### ブリーフの操作
 
@@ -132,7 +132,7 @@ Recommendation インテント ファミリは、推奨事項を目標ごとに�
 - **センチメント** - スレッドでのブランドに対する全体的なセンチメント。
 - **AI 引用数** - このスレッドを引用した AI 回答の数。
 
-![Threads テーブル ](/help/dashboards/opportunities/assets/reddit-sentiment-threads.png)
+![Threads テーブル &#x200B;](/help/dashboards/opportunities/assets/reddit-sentiment-threads.png)
 
 ### トピック
 
