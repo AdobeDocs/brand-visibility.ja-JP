@@ -10,9 +10,9 @@ description: ブランドの可視性ドキュメント：
 mini-toc-levels: 2
 git-repo: https://github.com/AdobeDocs/brand-visibility.ja-JP
 index: true
-nudge: republish
+nudge: mirror
 recommendations: noDisplay
-source-git-commit: d1465a0441dfff209a199029d17dde09f01f66b0
+source-git-commit: 022f3417bcf61ef2f4aab3e4e0ff4beb2881193c
 workflow-type: tm+mt
 source-wordcount: '67'
 ht-degree: 0%
