@@ -1,9 +1,8 @@
 ---
-source-git-commit: c3a7d248d37a6ce4b2c7e4c5ae99dac8f557884e
+source-git-commit: c04b1deaea34b079c6e8ef058111d3b30116d2f4
 workflow-type: tm+mt
-source-wordcount: '300'
+source-wordcount: '293'
 ht-degree: 1%
-
 ---
 # 貢献
 
@@ -19,7 +18,7 @@ ht-degree: 1%
 
 ## Contributor Guide Documentation
 
-[&#x200B; コントリビューターガイド &#x200B;](https://experienceleague.adobe.com/docs/contributor/contributor-guide/introduction.html?lang=ja)を参照してください。
+[ コントリビューターガイド ](/guidelines.md)を参照してください。
 
 ## よくある質問と？
 
@@ -57,4 +56,4 @@ submitting a pull request!
 
 ## セキュリティの問題
 
-セキュリティ上の問題は、この問題トラッカーで報告しないでください。 代わりに、[&#x200B; セキュリティのエキスパートに問題を報告してください](https://helpx.adobe.com/jp/security/alertus.html)
+セキュリティ上の問題は、この問題トラッカーで報告しないでください。 代わりに、[ セキュリティのエキスパートに問題を報告してください](https://helpx.adobe.com/jp/security/alertus.html)
