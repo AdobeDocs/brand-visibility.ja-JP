@@ -21,10 +21,10 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 6564f05c06d147d2d0535c02899bc0cd673f8866
+source-git-commit: 751fa85eedd6c8c27caeb31a084e503e0bb39368
 workflow-type: tm+mt
-source-wordcount: '1298'
-ht-degree: 96%
+source-wordcount: '1347'
+ht-degree: 93%
 ---
 
 # エージェントトラフィック {#agentic-traffic}
@@ -47,6 +47,12 @@ ht-degree: 96%
 このビデオでは、ボットとAI エージェントが人間のようにページを読めない理由、CDN ログ転送がエージェント/AI トラフィックの可視性を引き出す理由、その可視性がEdgeでの最適化をどのように可能にするかを理解するのに役立ちます。
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507112/?captions=jpn&learn=on){transcript=true}
+
+## CDNのログ転送がIT担当者にとって重要な理由
+
+このビデオでは、Adobe Brand VisibilityがCDN ログから収集するデータ（および収集しないデータ）について説明し、CDN ログ転送の設定を説明します。これにより、データを管理しながらAI トラフィックインサイトを有効にできます。
+
+>[!VIDEO](https://video.tv.adobe.com/v/3510623/?learn=on){transcript=true}
 
 ## CDN ログ転送 {#cdn-setup}
 
