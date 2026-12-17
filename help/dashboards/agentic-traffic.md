@@ -46,7 +46,7 @@ ht-degree: 93%
 
 このビデオでは、ボットとAI エージェントが人間のようにページを読めない理由、CDN ログ転送がエージェント/AI トラフィックの可視性を引き出す理由、その可視性がEdgeでの最適化をどのように可能にするかを理解するのに役立ちます。
 
->[!VIDEO](https://video.tv.adobe.com/v/3507101/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3507112/?captions=jpn&learn=on){transcript=true}
 
 ## CDNのログ転送がIT担当者にとって重要な理由
 
