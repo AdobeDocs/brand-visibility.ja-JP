@@ -59,9 +59,9 @@ ht-degree: 86%
 
 >[!NOTE]
 >
->カスタムタグは、有料（Semrushを搭載）のお客様向けに一般公開されました。 カスタムタグは、プロンプトを整理およびグループ化し、従来のカテゴリやサブカテゴリに置き換える際に推奨されるアプローチです。 詳しくは、[ カスタムタグの管理](/help/dashboards/brands-management.md#manage-custom-tags)を参照してください。
+>カスタムタグは、有料（Semrushを搭載）のお客様向けに一般公開されました。 カスタムタグは、プロンプトを整理およびグループ化し、従来のカテゴリやサブカテゴリに置き換える際に推奨されるアプローチです。 詳しくは、[&#x200B; カスタムタグの管理](/help/dashboards/brands-management.md#manage-custom-tags)を参照してください。
 
-[[!UICONTROL  ブランド管理]](/help/dashboards/brands-management.md) ダッシュボードでは、Adobe Brand Visibility プラットフォーム内でのブランドの監視および分析方法を定義します。
+[[!UICONTROL &#x200B; ブランド管理]](/help/dashboards/brands-management.md) ダッシュボードでは、Adobe Brand Visibility プラットフォーム内でのブランドの監視および分析方法を定義します。
 
 ここでは、カテゴリ（ビジネスユニットや製品ラインなど）をカスタマイズしたり、その他のブランドを追跡したり、ブランドの言及エイリアスを追加して、プロンプト全体でブランドのあらゆるバリエーションを把握したりできます。 この設定により、プラットフォームはビジネスコンテキストに合わせてインサイトを調整し、正確な可視性、トラフィック、オポチュニティの分析ができるようになります。
 
@@ -132,7 +132,7 @@ LLM ツールでの AI 検索とプロンプト行動に関する顧客トレン
 
 >[!NOTE]
 >
->有料（Semrushを搭載）のお客様の場合、カスタムタグは一般に使用でき、プロンプトの整理とグループ化、従来のカテゴリとサブカテゴリの置き換えに推奨されるアプローチです。 詳しくは、[ カスタムタグの管理](/help/dashboards/brands-management.md#manage-custom-tags)を参照してください。
+>有料（Semrushを搭載）のお客様の場合、カスタムタグは一般に使用でき、プロンプトの整理とグループ化、従来のカテゴリとサブカテゴリの置き換えに推奨されるアプローチです。 詳しくは、[&#x200B; カスタムタグの管理](/help/dashboards/brands-management.md#manage-custom-tags)を参照してください。
 
 次に、実行できるアプローチのタイプと、特定のアプローチを選択するタイミングの概要を示します。
 
@@ -240,7 +240,7 @@ LLM ツールでの AI 検索とプロンプト行動に関する顧客トレン
 ## 詳細情報
 
 * [ブランド管理](/help/dashboards/brands-management.md)では、カテゴリや追跡するその他のブランドを設定します。
-* [ カスタムタグの管理](/help/dashboards/brands-management.md#manage-custom-tags)では、有料顧客がカスタムタグを作成して割り当て、整理およびグループ化プロンプトを作成する方法について説明します。
-* [ プロンプト管理](/help/dashboards/prompt-management.md)では、トピックとプロンプトを設定します。
+* [&#x200B; カスタムタグの管理](/help/dashboards/brands-management.md#manage-custom-tags)では、有料顧客がカスタムタグを作成して割り当て、整理およびグループ化プロンプトを作成する方法について説明します。
+* [&#x200B; プロンプト管理](/help/dashboards/prompt-management.md)では、トピックとプロンプトを設定します。
 * [Adobe Brand Visibility ベストプラクティス](/help/tutorials/best-practices.md)では、LLM 最適化に関するベストプラクティスについて説明します。
 
