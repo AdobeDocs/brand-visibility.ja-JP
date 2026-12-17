@@ -22,7 +22,7 @@ ht-degree: 5%
 
 # ブランドプレゼンス（Semrush を活用）
 
-Semrushを活用したブランドプレゼンスにより、[ プロンプトライブラリ ](/help/dashboards/prompt-management.md)で設定されたプロンプトに対して、AIが生成した回答の中でブランドの認知度を継続的にモニターできます。
+Semrushを活用したブランドプレゼンスにより、[&#x200B; プロンプトライブラリ &#x200B;](/help/dashboards/prompt-management.md)で設定されたプロンプトに対して、AIが生成した回答の中でブランドの認知度を継続的にモニターできます。
 
 ダッシュボードは、定期的なプロンプト実行データとSemrushを活用したインサイトを組み合わせて、AI プラットフォーム、競争力のあるベンチマーキング、センチメント分析、詳細なプロンプトレベルのインサイトをまたいで集約された可視性を提供します。
 
@@ -52,11 +52,11 @@ Semrushを活用したブランドプレゼンスにより、[ プロンプト�
 | **プラットフォーム** | サポートされている1つ以上のAI プラットフォームのパフォーマンスを分析する。 |
 | **プロンプトインテント** | 関連するインテント分類にもとづいて、プロンプトをフィルタリングします。 |
 | **市場** | US-enやUS-esなどの市場言語の組み合わせをまたいでパフォーマンスを分析できます。 |
-| **カテゴリ/サブカテゴリ** | プロンプトライブラリで、ユーザー定義の[ カテゴリとサブカテゴリ ](/help/dashboards/brands-management.md#manage-categories)によってプロンプトをフィルタリングします。 |
+| **カテゴリ/サブカテゴリ** | プロンプトライブラリで、ユーザー定義の[&#x200B; カテゴリとサブカテゴリ &#x200B;](/help/dashboards/brands-management.md#manage-categories)によってプロンプトをフィルタリングします。 |
 | **プロンプトブランディング** | ブランド化されたプロンプトやブランド化されていないプロンプトを分析。 |
 | **プロンプトの発信元** | 生成元にもとづいてプロンプトをフィルタリングします。 |
 | **Sourceに対するプロンプト** | Semrushや設定済みのプロンプトなど、ソースにもとづいてプロンプトをフィルタリングできます。 |
-| **タグ** | プロンプトライブラリで割り当てられた[ タグ ](/help/dashboards/brands-management.md#manage-custom-tags)に基づいて、プロンプトをフィルタリングします。 |
+| **タグ** | プロンプトライブラリで割り当てられた[&#x200B; タグ &#x200B;](/help/dashboards/brands-management.md#manage-custom-tags)に基づいて、プロンプトをフィルタリングします。 |
 
 ### フィルターを結合 {#combine-filters}
 
@@ -199,13 +199,13 @@ Select **エクスポート**&#x200B;を使用してトレンド データをエ
 
 このビューを使用して、ブランドが強い可視性を持つプロンプトを特定し、可視性のギャップを発見し、さらに調査すべき領域に優先順位を付けます。
 
-監視対象のプロンプトとそのパフォーマンス指標を表示する![ データインサイトタブ ](/help/dashboards/assets/brand-presence-semrush-data-insights.png)
+監視対象のプロンプトとそのパフォーマンス指標を表示する![&#x200B; データインサイトタブ &#x200B;](/help/dashboards/assets/brand-presence-semrush-data-insights.png)
 
 ### グループプロンプト {#group-prompts}
 
 Select **次のいずれかのオプションを使用して、監視対象プロンプトを整理するように**&#x200B;でプロンプトをグループ化します。
 
-![ データインサイト タブのオプションでプロンプトをグループ化](/help/dashboards/assets/brand-presence-semrush-group-prompts.png)
+![&#x200B; データインサイト タブのオプションでプロンプトをグループ化](/help/dashboards/assets/brand-presence-semrush-group-prompts.png)
 
 | グループ化 | 説明 |
 |---|---|
@@ -267,7 +267,7 @@ Select **フィルターをリセット**&#x200B;して、適用されたテー�
 
 詳細な分析のためにデータをエクスポートするSelect **エクスポート**。
 
-個別プロンプトで[ プロンプト実行の詳細](#prompt-execution-details)を開くための&#x200B;**アクション**&#x200B;列のSelect **詳細**。
+個別プロンプトで[&#x200B; プロンプト実行の詳細](#prompt-execution-details)を開くための&#x200B;**アクション**&#x200B;列のSelect **詳細**。
 
 ## マーケット比較 {#market-comparison}
 
@@ -277,7 +277,7 @@ Select **フィルターをリセット**&#x200B;して、適用されたテー�
 
 各プロンプトについて、選択した指標の最もパフォーマンスの高いブランドとそれに対応する値が表に表示されます。
 
-![ プロンプトとマーケットごとに上位のブランドを表示する「市場比較」タブ ](/help/dashboards/assets/brand-presence-semrush-market-comparison.png)
+![&#x200B; プロンプトとマーケットごとに上位のブランドを表示する「市場比較」タブ &#x200B;](/help/dashboards/assets/brand-presence-semrush-market-comparison.png)
 
 ブランドを比較するには、次の指標を切り替えます。
 
@@ -313,7 +313,7 @@ Select **フィルターをリセット**&#x200B;して適用されたテーブ�
 
 「**データインサイト**」タブで、Semrush トピックのプロンプトを&#x200B;**トピック**&#x200B;でグループ化し、**トピックの詳細**&#x200B;を開いて、関連するプロンプトをまたいでブランドの集計パフォーマンスを調査します。
 
-![ トピックレベルの指標、プロンプト、引用を表示するトピックの詳細ビュー](/help/dashboards/assets/brand-presence-semrush-topic-details.png)
+![&#x200B; トピックレベルの指標、プロンプト、引用を表示するトピックの詳細ビュー](/help/dashboards/assets/brand-presence-semrush-topic-details.png)
 
 **指標** セクションには、次のトピックレベルのインサイトが表示されます。
 
@@ -349,7 +349,7 @@ Select **フィルターをリセット**&#x200B;して適用されたテーブ�
 
 ビューには、レポート期間、マーケット、選択したAI プラットフォームが表示されます。 **Platform** セレクターを使用して、様々なAI プラットフォームからの応答を調査します。
 
-![ プロンプト実行の詳細ビュー。プロンプトの指標、実行、および引用が表示されます](/help/dashboards/assets/brand-presence-semrush-prompt-execution-details.png)
+![&#x200B; プロンプト実行の詳細ビュー。プロンプトの指標、実行、および引用が表示されます](/help/dashboards/assets/brand-presence-semrush-prompt-execution-details.png)
 
 ### 指標と実行 {#metrics-and-executions}
 
